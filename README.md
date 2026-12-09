@@ -8,6 +8,8 @@ TrueTrace treats every conclusion as a claim that must be supported by observabl
 
 The platform began with the practical problem of analyzing a large digital movie library: identifying mislabeled files, distinguishing separate cuts, detecting duplicates, comparing versions, and producing safe correction plans. Its architecture is now being generalized for a much broader range of artifacts.
 
+> **Repository availability (2026-12-08):** The canonical GitHub repository currently contains documentation only; the historical media implementation described below is not yet tracked here.
+
 ## Why TrueTrace exists
 
 Most software trusts the description attached to an object. TrueTrace examines the object itself.
