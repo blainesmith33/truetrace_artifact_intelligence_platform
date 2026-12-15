@@ -1,0 +1,6 @@
+{
+  "action": "NOOP_PLACEHOLDER",
+  "target_ids": [plan_id],
+  "reversible": True,
+  "notes": "SafetyPlanSchema:1 contains IDs only; evaluator did not derive executable actions."
+}
