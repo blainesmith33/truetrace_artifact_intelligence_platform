@@ -259,3 +259,8 @@ Conversation-level recovery is complete: 48/48 source conversations have recover
 A structural audit has now parsed all 48 matching raw JSON exports: 23,992,570 characters and 6,017 message records (2,278 user, 3,600 assistant, 139 tool). The Markdown exports contain 2,203 user and 2,049 assistant role headers. These counts are not interchangeable: raw exports include internal message types, code, tool and multimodal records; count differences require message-level mapping and must not be described as proven data loss. See [raw JSON full inventory](reconciliation/RAW_JSON_FULL_INVENTORY_v0.1.md).
 
 The current repository still contains no original application source or test suite. Artifact-level extraction, message/attachment reconciliation, historical version ledger, source recovery and implementation verification remain outstanding. Do not treat the 48 recovery directories as completion of artifact-level recovery.
+
+
+## Raw artifact extraction checkpoint (2026-12-14)
+
+All 48 raw JSON conversation exports have been structurally parsed, and 3,342 visible fenced payloads have been extracted with source message provenance under `reconciliation/payload-extraction/`. The original exports remain unchanged. Extracted payloads are candidates, not automatically complete files or current implementation. A limited credential-pattern scan found no matches in these fenced payload bodies; non-fenced text and attachments still require review. See `reconciliation/payload-extraction/INDEX_v0.1.md`.
