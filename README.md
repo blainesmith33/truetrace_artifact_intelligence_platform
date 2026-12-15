@@ -8,7 +8,7 @@ TrueTrace treats every conclusion as a claim that must be supported by observabl
 
 The platform began with the practical problem of analyzing a large digital movie library: identifying mislabeled files, distinguishing separate cuts, detecting duplicates, comparing versions, and producing safe correction plans. Its architecture is now being generalized for a much broader range of artifacts.
 
-> **Repository availability (2026-12-08):** The canonical GitHub repository currently contains documentation only; the historical media implementation described below is not yet tracked here.
+> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. Selected passages from 41 conversations (subsystems 1–9) have been reviewed; seven conversations and the raw JSON remain unreconciled.
 
 ## Why TrueTrace exists
 
@@ -125,7 +125,7 @@ The first substantial TrueTrace implementation focuses on movie and digital-medi
 - Explicit handling of unreadable, incomplete, contradictory, or unresolved evidence
 - Human-approved corrective action
 
-This reference domain proves the platform model against a difficult real-world problem while providing the foundation for additional artifact types.
+This reference domain provides substantial historical evidence of the platform model against a difficult real-world problem, but does not yet establish complete end-to-end implementation or generalization to other artifact types.
 
 ## Authoritative analysis and advisory intelligence
 
@@ -143,38 +143,74 @@ Advisory intelligence cannot:
 
 This makes AI useful without allowing it to become an untraceable source of truth.
 
+## Historical architecture and implementation
+
+The original Aletheia Forensis (Reel Forensics Engine) development history establishes nine reviewed subsystems. Their contracts and historical implementations form the basis of TrueTrace; the following is not a certification of current source availability.
+
+| Subsystem | Historical implementation and remaining limitations |
+| --- | --- |
+| 1. Evidence & Fingerprinting | BLAKE3 identifiers, canonical serialization, EvidenceObject, EvidenceGap, EvidenceSnapshot, PolicySnapshot and persistence; full extraction catalog not established. |
+| 2. Identity Resolution & Cut Logic | IdentityObject, CutDescriptor, deterministic IDs and invariant validation; comprehensive content identity resolution remains unverified. |
+| 3. Quality Assessment (PQ / EC) | Quality records, policy penalties, comparison, persistence and snapshot runner; operational ranking of alternate media encodings not demonstrated across the library. EC terminology and semantics require reconciliation. |
+| 4. Duplicate & Mislabel Detection | Byte-identical, stream-identical and content-equivalent tiers, relationship objects, clustering and correction planning; exact duplicates demonstrated at scale, broader equivalence and mislabel coverage unverified. |
+| 5. Safety, Dry-Run & Human Approval | Plan, dry-run, approval, rejection and scope-binding contracts; complete execution-time enforcement and non-bypassability not established. |
+| 6. Archive & Catalog Generator | Archive and unresolved records, catalog assembly, claim dependencies, evidence admissibility and termination contracts; complete operational enforcement unverified. |
+| 7. Naming Conventions & Presentation | Deterministic naming templates, presentation profiles, sanitization and toolchain references; historical schema compatibility requires review. |
+| 8. Advisory Intelligence | AdvisoryPacket and RetrievalSet contracts, validation and import-boundary tests; actual local model integration not established in reviewed history. |
+| 9. AI Operator / Library Doctor | Real media scanning, DoctorReports, physical occurrence indexing, correction planning and partial corrective execution; unified governed lifecycle and production closure remain unverified. |
+
+Content identity and physical occurrence identity are distinct: identical bytes can exist at multiple paths, and a corrective operation must identify the specific occurrence it targets. Factual conclusions and permission to act are also separate. A valid finding does not itself authorize a filesystem change.
+
+## Historical real-world validation
+
+Conversations 9o and 9p record a full-library forensic scan lasting approximately 24 hours:
+
+| Metric | Recorded result |
+| --- | ---: |
+| Media data processed | Approximately 7.8 TB |
+| Media files enumerated | 5,870 |
+| Persisted DoctorReport findings | 1,116 |
+| Exact duplicate content groups | 523 |
+| Possible same-runtime groups | 592 |
+| Aggregate possible episodic-content findings | 1 |
+| Episodic candidate references | 4,809 |
+| Estimated potential reclaimable storage | 2,255.82 GiB (approximately 2.20 TiB) |
+
+The historical EvidenceSnapshot is `blake3:9508aea26d0f15d7a233045a15e44eecff85c97fe4f2d560e92e18f26bde4e2c`. The DoctorReport is `dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e`.
+
+These are recorded historical results, not independently reproduced measurements. The scan persisted its evidence and report before a final harness assertion failed. A category-deduplication repair was proposed, but clean full-run termination after repair is not established. The subsequent report inspection found 523 duplicate findings marked BLOCKED_HUMAN; report-level RESOLVED closure was not established. Runtime similarity and episodic candidates are not proven duplicates or mislabels. The storage figure is an estimate, not actual recovered capacity. Comprehensive alternate-version quality ranking and approved bulk correction were not demonstrated.
+
 ## Project status
 
-TrueTrace is under active development. The project is more mature than a concept, but the generalized platform is not yet a finished product.
+TrueTrace is under active development. It has a substantial historical media-domain implementation and a generalized platform architecture, but is not a verified release.
 
-| Area | Current state |
+| Area | Current assessment |
 | --- | --- |
-| Governance model and system architecture | Mature and extensively defined |
-| Artifact contracts and deterministic result model | Mature in the initial implementation |
-| Media evidence, identity, quality, and duplicate analysis | Substantially implemented and historically tested |
-| Safety, dry-run, approval, termination, and archive layers | Substantially implemented in the initial domain |
-| Canonical TrueTrace repository consolidation | In progress |
-| Generalized multi-domain artifact model | In design and refactoring |
-| Operator workflow and end-to-end orchestration | Partially implemented; requires verification and hardening |
-| Advisory AI and retrieval integration | Foundational boundaries implemented; broader integration in progress |
-| Web interface | Planned; not yet verified as a complete implementation |
-| Controlled editing and artifact transformation | Governed contracts defined; implementation incomplete |
-| Production-scale validation and deployment packaging | Pending |
+| Governance architecture | Extensively defined; conflicting historical locks and contracts require reconciliation |
+| Artifact contracts and deterministic result model | Historically implemented and tested within selected scopes |
+| Media evidence and exact duplicate detection | Historically demonstrated at real-world scale |
+| Identity, quality and broader relationship analysis | Foundations implemented; operational integration and coverage incomplete or unverified |
+| Safety, archive, approval and termination | Substantial historical implementation; full enforcement unverified |
+| Operator workflow and corrective execution | Partial historical implementation; complete governed lifecycle unverified |
+| Advisory AI and retrieval | Foundational contracts and boundaries implemented; local inference integration unverified |
+| Canonical repository consolidation | Documentation and historical exports present; application source and tests pending |
+| Generalized multi-domain artifact model | Architectural direction; additional domain implementations unverified |
+| Web interface, controlled transformation and deployment | Pending verification, including review of remaining historical conversations |
 
-Until the existing implementation has been consolidated and reverified in this repository, historical completion claims should be treated as project checkpoints rather than guarantees about the current branch.
+Historical passing tests include both subsystem-specific and cumulative suites; they are not additive. Complete test discovery, regression reproduction and current source availability must be established before historical completion declarations are treated as current guarantees. See [PROJECT_STATUS.md](PROJECT_STATUS.md) for reconciliation scope and outstanding work.
 
 ## Development priorities
 
-The immediate priorities are:
-
-1. Consolidate the existing implementation into this canonical repository.
-2. Re-run and document the complete automated test suite.
-3. Preserve the mature media implementation as the first domain module.
-4. Separate domain-specific media concepts from reusable artifact contracts.
-5. Complete the governed operator workflow from intake through approved action.
-6. Validate the system against a full real-world artifact collection.
-7. Build a local interface for evidence review, unresolved items, plans, approvals, and audit results.
-8. Add new artifact domains without weakening deterministic behavior or human authority.
+1. Review the remaining seven conversations and reconcile Markdown with raw JSON and other historical evidence.
+2. Recover and preserve historical specifications, source versions, schemas, tests, execution records and generated artifacts without discarding superseded versions.
+3. Consolidate the existing implementation into this canonical repository and reconcile conflicting contracts, locks and completion claims.
+4. Establish complete test discovery and reproduce the automated regression suite.
+5. Preserve the media implementation as the first domain module; complete evidence, identity, quality and relationship integration.
+6. Complete the governed operator workflow from intake through approved action, execution-time checks and explicit termination.
+7. Integrate local advisory intelligence without weakening authoritative boundaries.
+8. Build a local interface for evidence review, unresolved items, plans, approvals and audit results.
+9. Separate reusable artifact contracts from media-specific logic and validate additional domains.
+10. Establish deployment packaging and production-scale validation.
 
 ## Design principles
 
@@ -193,7 +229,7 @@ Contributions and implementation decisions should preserve the following boundar
 
 ## Repository availability
 
-Source layout, development setup, test commands, contribution guidance, and licensing information will be added as the canonical implementation is consolidated into this repository. No installation or production-use instructions are published yet because the current repository state is not a verified release.
+The historical conversation archive is available under [TrueTrace/](TrueTrace/). Source layout, development setup, test commands, contribution guidance, and licensing information will be added as the canonical implementation is consolidated into this repository. No installation or production-use instructions are published yet because the current repository state is not a verified release.
 
 ---
 
