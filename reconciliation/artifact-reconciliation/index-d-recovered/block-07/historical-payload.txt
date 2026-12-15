@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "PlanSchema|plan_id|would_happen|DryRunReportSchema|ApprovalRequestSchema" src/aletheia_forensis

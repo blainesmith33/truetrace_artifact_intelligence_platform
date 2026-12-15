@@ -1,0 +1,2 @@
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.run_library --help
+# (no output)

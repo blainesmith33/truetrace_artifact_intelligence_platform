@@ -1,0 +1,5 @@
+Core Engine (authoritative, deterministic)
+        ↑
+   Read-only / proposal interface
+        ↑
+       Web UI

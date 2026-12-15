@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python src/aletheia_forensis/run_library.py --help

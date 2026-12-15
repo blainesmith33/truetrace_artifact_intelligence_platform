@@ -1,0 +1,2 @@
+rg -n --hidden --no-ignore-vcs -S "CatalogOutput|assemble_catalog_output|archive.build|archive.assemble" \
+src/aletheia_forensis/run_library.py src/aletheia_forensis/runners
