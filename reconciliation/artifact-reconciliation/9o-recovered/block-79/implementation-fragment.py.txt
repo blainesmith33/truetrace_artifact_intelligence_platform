@@ -1,0 +1,14 @@
+codes = sorted(set(f["finding_code"] for f in loaded["findings"]))
+
+summary = {
+    "finding_categories": codes,
+    "duplicate_groups": sum(1 for f in loaded["findings"] if f["finding_code"] == "DUPLICATE_CONTENT"),
+    "runtime_groups": sum(1 for f in loaded["findings"] if f["finding_code"] == "POSSIBLE_SAME_RUNTIME"),
+    "episodic_flags": sum(1 for f in loaded["findings"] if f["finding_code"] == "POSSIBLE_EPISODIC_CONTENT"),
+}
+
+print("DEV_DIAGNOSIS_TEST_COMPLETE")
+print("finding_categories:", ",".join(codes))
+print("duplicate_groups:", summary["duplicate_groups"])
+print("runtime_groups:", summary["runtime_groups"])
+print("episodic_flags:", summary["episodic_flags"])

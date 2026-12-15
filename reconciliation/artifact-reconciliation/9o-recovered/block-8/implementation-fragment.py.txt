@@ -1,0 +1,2 @@
+total = count_video_files(media_root)
+progress = _Progress(total=total, every=1)

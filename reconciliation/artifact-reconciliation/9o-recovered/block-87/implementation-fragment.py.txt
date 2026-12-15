@@ -1,0 +1,30 @@
+    if not expected:
+        expected.append("NO_ISSUES_DETECTED")
+
+    # Compare categories, not raw repeated codes.
+    codes = sorted(set(f["finding_code"] for f in loaded["findings"]))
+
+    assert codes == sorted(expected), (codes, expected)
+
+    # Human-usable summary
+    summary = {
+        "finding_categories": codes,
+        "duplicate_groups": sum(1 for f in loaded["findings"] if f["finding_code"] == "DUPLICATE_CONTENT"),
+        "runtime_groups": sum(1 for f in loaded["findings"] if f["finding_code"] == "POSSIBLE_SAME_RUNTIME"),
+        "episodic_findings": sum(1 for f in loaded["findings"] if f["finding_code"] == "POSSIBLE_EPISODIC_CONTENT"),
+    }
+
+    # If episodic is present, it’s one aggregate finding; count refs separately.
+    episodic_ref_count = 0
+    for f in loaded["findings"]:
+        if f.get("finding_code") == "POSSIBLE_EPISODIC_CONTENT":
+            refs = f.get("authoritative_refs", [])
+            if isinstance(refs, list):
+                episodic_ref_count += len(refs)
+
+    print("DEV_DIAGNOSIS_TEST_COMPLETE")
+    print("finding_categories:", ",".join(codes))
+    print("duplicate_groups:", summary["duplicate_groups"])
+    print("runtime_groups:", summary["runtime_groups"])
+    print("episodic_findings:", summary["episodic_findings"])
+    print("episodic_ref_count:", episodic_ref_count)

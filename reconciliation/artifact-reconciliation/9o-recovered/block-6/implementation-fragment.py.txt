@@ -1,0 +1,20 @@
+progress = _Progress(total=None, every=1)
+
+for path in iter_video_files(...):   # IMPORTANT: generator, not list
+    progress.set_stage("hash")
+    progress.tick(str(path))
+
+    # hashing...
+    # persist evidence object...
+    progress.set_stage("persist_evidence")
+    progress.tick(str(path))
+
+    # snapshot...
+    progress.set_stage("snapshot")
+    progress.tick(str(path))
+
+    # operator run...
+    progress.set_stage("operator")
+    progress.tick(str(path))
+
+progress.done()
