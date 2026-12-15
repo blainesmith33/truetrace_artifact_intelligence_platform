@@ -513,3 +513,7 @@ Recovered user-supplied source snapshots, charter/tree, explicit live regression
 ## 9c understanding-first recovery — 2026-12-15
 
 Preserved user source/tree (63 directories, 424 files), regression outputs, workflow, handoff and eight alternate text messages; 59/59 active text bodies matched. Live two-finding result verified, but subsequent two-file run ended AssertionError. Corrected earlier overstatement: NO_ISSUES_DETECTED was predicted, not terminal-verified in active chain. Misnamed episode still pending a live result. See [9c reconciliation](recovered_artifacts/698142ae-1348-8325-a8dc-ec2072d57b46/understanding-first-reconciliation.md). Next: 9d.
+
+## 9d understanding-first recovery — 2026-12-15
+
+65/65 active direct text bodies matched, 20 alternate texts. User-approved general diagnosis harness rename, new fixture root and dual test requirement preserved. Live episodic test produced two findings but both movie encodes were false-positive episodic candidates under the two-member cluster; final three-member threshold rerun pending. Next: 9e. See [9d reconciliation](recovered_artifacts/69815a35-efa8-8330-bc74-71c2b9a84017/understanding-first-reconciliation.md).
