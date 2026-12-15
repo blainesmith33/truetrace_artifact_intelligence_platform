@@ -11,7 +11,7 @@ Reviewed: 2026-12-14.
 
 ## Historical review scope
 
-Selected passages from 41 of 48 conversations have been reviewed (85.42% by conversation count), covering subsystems 1–9. Complete Markdown exports were retrieved for those conversations; this is not a line-by-line certification. Seven conversations, raw JSON, historical source versions and underlying generated artifacts remain unreconciled.
+All 48 Markdown conversations have been retrieved and individually described (100% conversation coverage): 43 subsystem conversations across subsystems 1–11, four project indexes and one project analysis. The exports total 351,022 retrieved lines and 13,013,386 characters. Larger conversations were selectively inspected; this is not a line-by-line certification or completed artifact reconciliation. All 48 raw JSON counterparts, historical source versions and underlying generated artifacts remain to be reconciled.
 
 ## Historical implementation assessment
 
@@ -27,7 +27,19 @@ Selected passages from 41 of 48 conversations have been reviewed (85.42% by conv
 | Advisory intelligence | Historical packet/retrieval contracts and boundary tests; local model integration not established |
 | AI Operator / Library Doctor | Real-media diagnosis and partial correction implementation; full governed workflow incomplete or unverified |
 | Generalized artifact platform | Architectural direction; additional domain implementations unverified |
-| Web interface, transformation, deployment | Not verified; remaining historical conversations may clarify progress |
+| Web UX / local AI interface | Detailed read-only console design and FastAPI handoff recovered; implementation not demonstrated |
+| Content filtering and editing | Design exploration recovered; implementation and distribution authorization unverified |
+| Deployment | No verified release or deployment baseline |
+
+## Additional findings from the completed conversation review
+
+- Historical identity: Aletheia Forensis / Reel Forensics Engine, DMIPI, explicitly accepted DAMVP (Deterministic AI Media Validation Platform), later AAIP proposal and current TrueTrace (TTAIP). Preserve historical names, mission statements and charter versions.
+- The expanded charter requires the complete analyze–diagnose–propose–approve–correct lifecycle. Diagnosis alone is insufficient.
+- Project Index b contains ToolchainManifest implementation and six passing dedicated tests, shared hashing utilities and multiple operational runner versions. Universal manifest enforcement is not established.
+- Project Index c contains naming-authority audits, archive and eight termination replacement-file payloads, and explicit recognition of missing AI runtime and actuation capabilities.
+- Project Index d establishes a historical termination-only runner, no CLI help, no identified executor or archive runtime wiring at that checkpoint. Later operator work must be reconciled against these earlier states.
+- Subsystem 10 design specifies read-only evidence-store browsing, explicit runner triggers, quality/catalog views and advisory explanations. FastAPI was proposed without explicit user selection; no working UI is established.
+- Subsystem 11 filtering/editing and research funding discussions are historical design or exploration, not verified implementations, legal approvals or funding awards.
 
 ## Recorded operational milestone
 
@@ -51,7 +63,7 @@ The scan persisted its report before a final validation assertion failed. Clean 
 
 ## Next work
 
-1. Review the remaining seven conversations and reconcile raw JSON and historical evidence.
+1. Reconcile all 48 reviewed Markdown exports with matching raw JSON and historical evidence; preserve exact source ranges and provenance.
 2. Inventory and preserve all recoverable artifact versions, including source, tests, specifications and execution records.
 3. Consolidate historical implementation into the canonical repository.
 4. Reconcile contracts and governance discrepancies; establish complete test discovery and reproduce regressions.
@@ -61,4 +73,4 @@ The scan persisted its report before a final validation assertion failed. Clean 
 
 ## Verification scope
 
-Current repository root and documentation were inspected. Historical findings derive from selected passages in 41 retrieved Markdown conversations and recorded terminal outputs. No runtime tests were executed, historical measurements independently reproduced, source implementations consolidated, or lifecycle approvals issued during this documentation update. See [README.md](README.md) for architecture and intended scope.
+Current repository root and documentation were inspected. Historical findings derive from selected passages in all 48 retrieved Markdown conversations and recorded terminal outputs. No runtime tests were executed, historical measurements independently reproduced, source implementations consolidated, or lifecycle approvals issued during this documentation update. See [README.md](README.md) for architecture and intended scope.
