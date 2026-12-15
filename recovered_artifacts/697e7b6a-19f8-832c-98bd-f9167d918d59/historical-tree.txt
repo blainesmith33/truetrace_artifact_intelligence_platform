@@ -1,0 +1,67 @@
+src/aletheia_forensis/
+├── __init__.py
+│
+├── config/
+│   ├── __init__.py
+│   └── policies/
+│       ├── __init__.py
+│       └── snapshots/
+│           └── blake3/
+│
+├── evidence/
+│   ├── __init__.py
+│   ├── object.py
+│   ├── snapshot.py
+│   ├── schema.py
+│   ├── validate.py
+│   └── persist.py
+│
+├── identity/
+│   ├── __init__.py
+│   ├── build.py
+│   ├── object.py
+│   ├── schema.py
+│   ├── compare.py
+│   └── validate.py
+│
+├── quality/
+│   ├── __init__.py
+│   ├── object.py
+│   ├── schema.py
+│   ├── validate.py
+│   ├── build.py
+│   ├── compare.py
+│   └── (persist.py ← to be added in 3c)
+│
+├── duplicate/
+│   ├── __init__.py
+│   ├── object.py
+│   ├── schema.py
+│   ├── build.py
+│   └── compare.py
+│
+├── safety/
+│   ├── __init__.py
+│   ├── approval.py
+│   └── dry_run.py
+│
+├── advisory/
+│   ├── __init__.py
+│   └── object.py
+│
+├── archive/
+│   ├── __init__.py
+│   └── generator.py
+│
+├── determinism/
+│   ├── __init__.py
+│   └── envelope.py
+│
+├── schema_registry/
+│   ├── __init__.py
+│   └── registry.py
+│
+├── exceptions.py
+└── util/
+    ├── __init__.py
+    └── canonical_json.py
