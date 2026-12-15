@@ -145,3 +145,14 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - No schemas, validators, code, tests or CI were created in 6c.
 - The final 6d handoff is incomplete as issued: the copy/paste spec omits the verbatim Project Charter and is a condensed derivative of the hardening steps.
 - Material unresolved issues include vocabulary/terminal-state mapping, advisory explanation contradictions, the absent closed terminology registry, the unproven “no ambiguity remains” claim, and missing rule-to-schema-validator-test mapping.
+
+
+## Subsystem 6d artifact-level recovery (2026-12-14)
+
+- Conversation 6d reviewed at active-branch Markdown level; source ID 697f7d23-c678-832d-aa5f-0d4c8411e4d0.
+- Twenty-six initial full-file payloads (11 Python modules, 7 JSON schemas, 8 tests) extracted verbatim under reconciliation/artifact-reconciliation/6d-recovered/initial/.
+- Five later full-file revisions/additions extracted under 6d-recovered/revisions/, including the validator correction, orchestrator, run_library replacement, runtime test and corrected orchestrator.
+- User-reported verification: 26 termination tests passed initially; after runtime additions, 30 termination tests passed; full repository pytest output reached 100%.
+- The user-provided 51-directory/322-file tree was captured before the runtime additions. No final tree was supplied after those additions.
+- Material gaps remain: ClaimSchema requires schema_version but the structural validator allowlist rejects it; schema validation is not wired into the structural validator; several artifact schemas omit required determinism/snapshot bindings; Claim omits fields from hardening Step 8; dependency and absence accounting are incomplete; final orchestrator does not enforce post-halt ordering or scope-sensitive propagation; terminal assembly ignores expected claim completeness; TerminationResult contains mutable dictionaries; and run_library does not demonstrate all runners are forced through termination.
+- Detailed record: reconciliation/artifact-reconciliation/6d-ARTIFACT-RECONCILIATION.md.
