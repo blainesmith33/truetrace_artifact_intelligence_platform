@@ -43,3 +43,8 @@ No application source or tests exist in the current canonical repository tree. T
 - Recover the actual working tree and determine which schema, validator, module and test versions landed.
 - Verify the smoke runner and tests in the original environment.
 - Reconcile exact schema path and BLAKE3 identifier format before promoting a canonical version.
+
+
+## 1c artifact-only continuation — 2026-12-15
+
+81 raw nodes, 79 active ancestry nodes; 66/66 visible active text bodies matched Markdown by trimmed containment. All 62 existing fenced extraction bodies matched raw message by trimmed containment. Two alternate-branch text nodes (user db7631c3-4e09-4f4b-9b3e-c8202c9b93fa and assistant 9d36fa6a-edb3-42fd-b058-76c9cdf34b53) contain EvidenceObject source and were preserved. No active attachment metadata/non-string parts detected. Twelve existing standalone candidates located. Eight additional user source files preserved under `recovered_artifacts/697e207d-a7ec-8331-aa1e-dbd5619a19d1/user-source/`; eighteen user messages archived (4b17957); sixteen additional fenced variants, alternate branch and chronological register archived (2340975). Remaining: reconcile exact bodies of existing standalone candidates and classify additional user source inspection excerpts and schema variants. No original repository required, no runtime reconstruction or execution. Resume 1c.
