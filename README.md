@@ -274,3 +274,8 @@ The first dependency slice, Subsystem 1 (conversations 1a–1c), has been reconc
 ## Artifact reconciliation — Subsystems 1–3
 
 The first three dependency domains now have artifact-level reconciliation records. Sixty-three standalone historical source, schema, test and specification candidates have been reconstructed with provenance. Important unresolved contract differences are documented rather than collapsed, including identity IDs, BLAKE3 formats, schema versions, PQ/EC behavior and QualityObject persistence validation. These historical files are not current source certification. See `reconciliation/artifact-reconciliation/`.
+
+
+## Artifact reconciliation — Subsystem 4
+
+Subsystem 4a–4c now have artifact-level reconciliation records, including 29 standalone historical schema/source/test candidates. The recovered history distinguishes DuplicateObject, MislabelObject, DuplicateCluster, CorrectionPlan and IdentityScope contracts, and preserves schema/API revisions and hardening tests. These are historical candidates, not current implementation certification.
