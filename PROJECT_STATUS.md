@@ -459,3 +459,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 10a understanding-first recovery — 2026-12-15
 
 2/2 active direct text bodies matched, 0 alternate texts. Recovered entire two-message design handoff, user charter, constrained non-authoritative web shell and local AI options. No completed design lock or implementation. See [10a reconciliation](recovered_artifacts/697ff4cb-2204-832e-b2b8-22aef4ef40b6/understanding-first-reconciliation.md).
+
+## 11a understanding-first recovery — 2026-12-15
+
+36/38 active direct text bodies matched, 0 alternate texts. Recovered editing engine design, two raw-only assistant sections, original governance versions and user freeze; recorded unresolved schema, lifecycle, quality and advisory contradictions. See [11a reconciliation](recovered_artifacts/69750828-4ed8-832a-83fe-c347777e6032/understanding-first-reconciliation.md).
