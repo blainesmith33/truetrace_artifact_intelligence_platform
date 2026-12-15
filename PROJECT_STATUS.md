@@ -179,3 +179,12 @@ Conversation 7a is reviewed and the user's explicit freeze confirmation is prese
 The review confirms toolchain_manifest_id propagation, object-level stop-state checks, deterministic tuple sorting, metadata exclusion from ArchiveEntry IDs, schema updates and test updates. It also records unresolved cross-chat gaps: 6a naming policy requirements not implemented by the unchanged renderer; different default profile vocabularies; no demonstrated runtime JSON Schema validation; incompatible required-field additions under unchanged v1 schema IDs; RESOLVED allowed in UnresolvedItemEntry; missing explicit ArchiveEntry stop_state; incomplete NamingProposal/Safety contract; manifest IDs not resolved; mutable metadata; input-order-dependent build tuples; mismatched template/profile accepted; render diagnostics discarded; and codec-map identity not explicitly bound.
 
 The final tree and test output are user-supplied historical evidence, not independently reproduced. See reconciliation/artifact-reconciliation/7a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 8a artifact-level recovery — 2026-12-14
+
+Conversation 8a has been reviewed through its final handoff and freeze. Seven standalone hardening/handoff documents have been extracted into the recovery archive. The user-supplied tree remained 51 directories / 328 files and correctly contained no advisory module, schemas, validators, RetrievalSet cache or advisory memory store because 8a was design-only.
+
+The design includes AdvisoryPacket v1.0, RetrievalSet caching, quality containment, global governance addenda, a 10-surface leakage matrix, structural invariants, F1–F10 validator taxonomy, inertness proof hooks, interface contracts and external audit mapping. No code or executable schemas/tests were created.
+
+The final 8b handoff is not complete as labeled: its “Project Charter — verbatim” section is only a short summary, and it condenses the six hardening artifacts. The review also found material unresolved ambiguities in packet field evolution, approval_state, citation types, stop-state severity ordering, conflict/failure output, probe suggestions, winner terminology, semantic language validation, retrieval cache reproducibility, external-source security, failure record schema, inertness proof, interface side effects and LoRA governance. See reconciliation/artifact-reconciliation/8a-ARTIFACT-RECONCILIATION.md.
