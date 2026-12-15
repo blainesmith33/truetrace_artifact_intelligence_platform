@@ -280,3 +280,8 @@ Governance-first recovery: original user locked status declaration (4dcc9ed), te
 ## 3a governance-first artifact recovery — 2026-12-15
 
 Recovered 49 governance/specification-bearing messages (22 not fully contained in prior design excerpts), original user Project Charter, authoritative subsystem status and 3b handoff, plus 21 standalone governance documents (13 hardening steps and eight user addenda). Index: `recovered_artifacts/697502be-b150-8332-b73e-13672e8a3c1d/governance-index.md` (1d72a52). Earlier report understated governing content. Historical cross-subsystem patches and out-of-scope Subsystem 4 response preserved as historical evidence, not newly ratified. No canonical selection, implementation or runtime work. Next: 3b. Missing image assets do not block governance recovery.
+
+
+## 3b governance-first recovery checkpoint — 2026-12-15
+
+113 raw/active nodes, 84/85 visible text bodies matched Markdown, 109/109 fenced bodies matched raw by containment. Thirteen original governance and implementation evidence messages archived, including unmatched body (fba1d39). Locked status and authoritative tree preserved independently; twelve additional source files recovered, including missing builder v2, signals, core helpers and tests. Existing standalone directory contains 18 files rather than reported 19. Historical version register records EC and QualityObject chronology without merging. No original repository recovery, implementation or runtime testing. Bounded recovery continuation complete; exhaustive extraction and cross-conversation equivalence not certified. Next: 3c.
