@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ClaimSchema_1.json",
+  "title": "Claim",
+  "description": "Atomic forensic claim as defined by Subsystem 6c. Exactly one outcome. No silent omission.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version",
+    "claim_id",
+    "scope",
+    "outcome",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "determinism_envelope",
+    "dependencies"
+  ],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1"
+    },
+
+    "claim_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "scope": {
+      "type": "string",
+      "enum": ["EXHAUSTIVE", "NON_EXHAUSTIVE"]
+    },
+
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN",
+        "HALT_STRUCTURAL",
+        "HALT_CONFLICT"
+      ]
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "determinism_envelope": {
+      "$ref": "DeterminismEnvelopeSchema_1.json"
+    },
+
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  }
+}
