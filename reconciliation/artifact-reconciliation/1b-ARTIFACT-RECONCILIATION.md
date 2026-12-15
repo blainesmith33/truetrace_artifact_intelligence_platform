@@ -53,3 +53,19 @@ Git tree confirms eleven standalone candidates, not seven. The four omitted test
 Additional historical variants are preserved together in `recovered_artifacts/69793642-8adc-8326-82e6-56d4e22431c8/additional-historical-versions.md` (commit 4adabcdc1e94e1e2b2a2c0d3057107bf1660f50b). Twenty payloads: 41, 65, 66, 70, 78, 102, 105, 107, 147, 161–167, 199, 200, 209, 213. Includes canonical JSON, policy persistence, ID primitives, evidence snapshot, test variants, pytest configuration and 1c handoff. These are extracted historical versions, not twenty unique new files. No historical commands executed. Extraction ordinals are not chronological order.
 
 Resume within 1b: compare raw message bodies to extraction and Markdown, recover non-fenced source/terminal evidence and attachment leads, classify remaining schema examples versus complete schemas, and reconcile version chronology. Original repository recovery is not applicable per user clarification. No completion certification yet.
+
+
+## Non-fenced recovery continuation — 2026-12-15
+
+Raw mapping has 133 nodes, all on current ancestry: 53 user text, 53 assistant text, 26 non-user-facing nodes and one empty root. All 106 visible text bodies occur in Markdown after outer whitespace trimming; this is a body containment check, not byte-identical export serialization. No metadata attachment records or non-string content parts detected. No external attachment availability inferred.
+
+28 selected user messages preserved in `user-source-and-terminal-evidence.md` under the 1b recovery directory (0804894). Four user source bodies separately preserved under `user-source/`:
+
+| File | Source message | Commit |
+|---|---|---|
+| canonical-json-user-v1.py | ad03df62-0470-42e1-81b9-4d61d8bba145 | 2c7e19a |
+| canonical-json-user-v2.py | 97bca70c-7a60-44b3-95d7-9ef1cb24093d | 2e7e334 |
+| atomic-user-v1.py | 030e942d-3f15-4997-881b-28f8c39506f2 | 1f54242 |
+| locks-user-v1.py | b5131f6f-4431-42f5-a443-7eeaf8eec2f7 | 4e0788d |
+
+The v2 canonical JSON conversational preamble is excluded from the standalone source, retained in the message archive. User source is historical, not canonical. Remaining: raw fenced extraction body comparison, schema/example classification and chronological version mapping; no exhaustive completion claim.
