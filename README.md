@@ -537,3 +537,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9i understanding-first recovery — 2026-12-15
 
 208/208 active direct text bodies matched, 7 alternate texts. Recovered actual test BLAKE3 and session log, user charter and source inventory, dummy correction plan and dry-run outputs, actual sharded EvidenceObject discovery. Local tree was not Git-managed historically; approval blocked only on dummy dry-run, not validated real remediation. Next: 9j. See [9i reconciliation](recovered_artifacts/698bbd17-9fe0-8328-9a1c-8c1ccb6c8924/understanding-first-reconciliation.md).
+
+## 9j understanding-first recovery — 2026-12-15
+
+97/97 active direct text bodies matched, 1 alternate texts. Recovered complete printed DoctorReport and three EvidenceObject JSON payloads, actual final 138/521 tree, synthetic toolchain provenance and Safety bridge concerns. Historical outputs support artifacts, not real correction or approval integrity. Next: 9k. See [9j reconciliation](recovered_artifacts/698bd846-c1cc-8333-9f84-7c12e700cb8b/understanding-first-reconciliation.md).
