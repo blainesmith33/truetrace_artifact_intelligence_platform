@@ -415,3 +415,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9f understanding-first recovery — 2026-12-15
 
 95/95 active direct text bodies matched, 2 alternate texts. Recovered exact user charter, actual source inventories, Safety bridge test evidence and live location-index failure with placeholder IDs. Handoff mislabeled a different charter as verbatim and asserted only dev ergonomics despite unresolved approval/provenance concerns. Next: 9g. See [9f reconciliation](recovered_artifacts/6987edff-d5a8-8326-b150-0bf6d0cc1501/understanding-first-reconciliation.md).
+
+## 9g understanding-first recovery — 2026-12-15
+
+168/171 active direct text bodies matched, 0 alternate texts. Actual 130/482 tree, explicit schema selection, corrected live episodic candidate, header-only evidence constraint, derived policy metadata and QualityObject persistence failure preserved. Empty EC penalties and cross-policy reuse remain unresolved; final quality replay pending. Next: 9h. See [9g reconciliation](recovered_artifacts/698808d4-4390-832a-a5e5-143daae7c5f3/understanding-first-reconciliation.md).

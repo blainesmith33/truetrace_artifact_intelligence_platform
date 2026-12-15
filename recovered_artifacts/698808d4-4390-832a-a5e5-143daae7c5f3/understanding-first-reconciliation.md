@@ -1,0 +1,12 @@
+# 9g understanding-first reconciliation
+
+Historical source recovery, 2026-12-15. Raw: `TrueTrace/9g. AI Operator _ Library Doctor_698808d4-4390-832a-a5e5-143daae7c5f3.raw.json` (blob `392c4604e30cdfd743b18ca113692561709eed33`); Markdown blob `e7a0189cccd33c15655db84576e73a3a5721c54b`. Historical evidence only, not new authorization or runtime certification.
+
+- 256 raw nodes; 256 active-chain nodes; 168/171 direct text bodies match Markdown; 0 alternate texts preserved. Prior source recovery: [artifact reconciliation](../../reconciliation/artifact-reconciliation/9g-ARTIFACT-RECONCILIATION.md).
+- Actual tree: 130 directories, 482 files. Two consecutive displayed full test runs reached 100%; later failures and repairs likewise preserved. Actual live output verifies the corrected 9d fixture: only BONES weak-duration candidate, two aggregate finding codes. Still not identity or quality proof.
+- User explicitly chose known-schema strict validation, rather than ambiguous validate_artifact convenience wrapper. Source tree inspection found actual typo indentity_scope.py, absent CLI, and dev-only doctor callback. Earlier non-runnable placeholders, failures and user actual source evidence retained.
+- Header-only EvidenceObject v1.0 schema rejects extra fields, no primary stream fields; search found zero stream-field hits in this snapshot. Treat absent evidence as unknown, not proof of absent streams. No visual/audio quality ranking established. EC contract repaired from enum to numeric float and structured record penalties. Empty penalty mapping can score missing streams 1.0; bounds, validity and provenance gaps remain.
+- Original policy omitted ec_penalties; derived policy was historically persisted with empty ec_penalties (reported ID 26b3e7bab060152aec0d0f1d33f61d4b14326d035cdb092d5d7b3773ba358e34). Do not manufacture missing snapshot bytes. Proposed rerun reuses old EvidenceObjects under new policy; reconcile policy/snapshot binding before interpreting derived results as authoritative. Subsequent nested-policy reading fix exposed missing QualityObject ID recomputation; targeted full-suite-looking output after repair does not establish successful persistence rerun.
+- Handoff marks charter UNKNOWN despite earlier user-supplied project charter; no design defects/no other blockers assertions not justified by runtime evidence. Final actual quality run pending 9h. Next: 9h.
+
+Exhaustive source repair and runtime replay reserved for Codex.
