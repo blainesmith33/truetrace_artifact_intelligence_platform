@@ -537,3 +537,8 @@ Current targeted recovery checkpoint: 41/48 (85.42%), seven remaining: 10a, 11a,
 | `reconciliation/artifact-reconciliation/9p-recovered/block-94/historical-command.txt` | `de5872f8479f0103a0801afc5e73e8439db159bc` |
 | `reconciliation/artifact-reconciliation/9p-recovered/block-98/historical-command.txt` | `145ceb3890322488fb76e8c4b7401d2558aa7a86` |
 | `reconciliation/artifact-reconciliation/9p-recovered/block-99/historical-command.txt` | `beb7e7bb1afd9c732831494236278ebf5cd879dd` |
+
+
+## Understanding-first clarification — 2026-12-15
+
+All 16 Subsystem 9 conversations now have UUID-linked understanding-first reconciliation material, in addition to this first recovery inventory. The reported 7.8 TB hashed is a historical handoff claim; `du -sh` measured movie-directory disk usage of 7.8T, not total byte count hashed. The 5,870-file scan persisted 1,116 findings: 523 BLOCKED_HUMAN, 592 UNKNOWN_PENDING and one UNKNOWN. Actual per-finding authoritative references can overlap across categories; the 4,809 episodic candidates are not proven episodes or physical duplicates. No clean full-library rerun after assertion correction or local AI integration and formal seal established. See [final project ledger](../UNDERSTANDING-FIRST-FINAL-CONSOLIDATION.md). Earlier progress figures above are historical.

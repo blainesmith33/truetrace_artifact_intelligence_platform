@@ -11,7 +11,7 @@ Reviewed: 2026-12-15.
 
 ## Historical review scope
 
-All 48 Markdown conversations have been retrieved and individually described (100% conversation coverage): 43 subsystem conversations across subsystems 1–11, four project indexes and one project analysis. The exports total 351,022 retrieved lines and 13,013,386 characters. Larger conversations were selectively inspected; this is not a line-by-line certification or completed artifact reconciliation. All 48 raw JSON counterparts, historical source versions and underlying generated artifacts remain to be reconciled.
+All 48 Markdown conversations have been retrieved and individually described (100% conversation coverage): 43 subsystem conversations across subsystems 1–11, four project indexes and one project analysis. The exports total 351,022 retrieved lines and 13,013,386 characters. All 48 conversations have targeted artifact recovery and UUID-linked recovery material. Selected source and raw direct-message reconciliation, provenance and historical versions are preserved. Exhaustive byte-level attachment, message and source-version reconciliation and underlying generated artifact verification remain outstanding; see the [consolidated recovery ledger](reconciliation/UNDERSTANDING-FIRST-FINAL-CONSOLIDATION.md).
 
 ## Historical implementation assessment
 
@@ -43,13 +43,13 @@ All 48 Markdown conversations have been retrieved and individually described (10
 
 ## Recorded operational milestone
 
-Historical conversations 9o–9p record approximately 7.8 TB processed across 5,870 media files, with 1,116 persisted findings: 523 exact duplicate groups, 592 possible same-runtime groups and one aggregate episodic finding containing 4,809 candidate references. Estimated potential reclaimable storage was 2,255.82 GiB (approximately 2.20 TiB).
+Historical conversations 9o–9p record 5,870 media files and 1,116 persisted findings: 523 exact duplicate groups, 592 possible same-runtime groups and one aggregate episodic finding containing 4,809 candidate references. Estimated potential reclaimable storage was 2,255.82 GiB (approximately 2.20 TiB).
 
 EvidenceSnapshot: `blake3:9508aea26d0f15d7a233045a15e44eecff85c97fe4f2d560e92e18f26bde4e2c`
 
 DoctorReport: `dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e`
 
-The scan persisted its report before a final validation assertion failed. Clean full-run termination after the proposed repair is not established. Report inspection found 523 duplicate findings marked BLOCKED_HUMAN; report-level RESOLVED closure was not established. Runtime and episodic candidates are not confirmed duplicates or mislabels. Actual reclaimed storage, comprehensive quality ranking and approved bulk correction are not established.
+The movie-directory disk-usage output of 7.8T does not independently establish the full-library hash byte count, despite the historical 7.8 TB hashed handoff claim. The scan persisted its report before a final validation assertion failed. Clean full-run termination after the proposed repair is not established. Report inspection found 523 duplicate findings marked BLOCKED_HUMAN; report-level RESOLVED closure was not established. Runtime and episodic candidates are not confirmed duplicates or mislabels. Actual reclaimed storage, comprehensive quality ranking and approved bulk correction are not established.
 
 ## Outstanding reconciliation and risks
 
@@ -63,8 +63,8 @@ The scan persisted its report before a final validation assertion failed. Clean 
 
 ## Next work
 
-1. Reconcile all 48 reviewed Markdown exports with matching raw JSON and historical evidence; preserve exact source ranges and provenance.
-2. Inventory and preserve all recoverable artifact versions, including source, tests, specifications and execution records.
+1. Continue from the completed 48-conversation targeted historical recovery and provenance ledger; finish exhaustive payload/attachment reconciliation where evidence is available.
+2. Reconcile preserved source variants, tests, specifications and execution records without overwriting historical evidence; establish candidate versions and explicit conflict decisions.
 3. Consolidate historical implementation into the canonical repository.
 4. Reconcile contracts and governance discrepancies; establish complete test discovery and reproduce regressions.
 5. Complete and verify evidence, identity, quality and operator integration, including approval-bound execution and termination.
@@ -483,3 +483,10 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## PROJECT-ANALYSIS understanding-first recovery — 2026-12-15
 
 10/20 active direct text bodies matched, 0 alternate texts. Recovered the original TrueTrace naming and artifact-domain expansion, historical analysis, ten raw-only visible progress messages and README creation provenance; no original external attachment bytes claimed. See [PROJECT-ANALYSIS reconciliation](recovered_artifacts/6a6e4177-4c5c-83e8-8068-2572ccdda491/understanding-first-reconciliation.md).
+
+
+## Completed understanding-first recovery — 2026-12-15
+
+All 48 original conversation pairs have corresponding recovered material; 43 subsystem conversations, four project indexes, one project analysis. At inventory baseline `dc402e74329bc4b678e4b2fec66d1bb3603a3135`: 633 UUID-linked archive files and 1396 historical artifact-reconciliation files, 2181 tracked blobs in total. These counts include versions and context, not unique code modules. Historical conversation coverage is complete; implementation and exhaustive raw/payload/attachment equivalence are not certified. See [final consolidated ledger](reconciliation/UNDERSTANDING-FIRST-FINAL-CONSOLIDATION.md).
+
+Key clarifications: the original user mission includes local AI and governed execution; the 9o/9p report persisted despite the final assertion, 7.8T was movie-directory usage rather than a verified hash byte count; Index D supplies the detailed Subsystem 10 design and 10b handoff, without implementation. Earlier checkpoints remain historical, not current instructions. Next implementation phase begins with PolicySnapshot and ToolchainManifest, canonical IDs, timestamp collision/persistence and EvidenceSnapshot bindings, followed by Subsystem 1 test reconstruction. No historical commands, runtime tests, or approvals were executed during this recovery.

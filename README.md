@@ -8,7 +8,7 @@ TrueTrace treats every conclusion as a claim that must be supported by observabl
 
 The platform began with the practical problem of analyzing a large digital movie library: identifying mislabeled files, distinguishing separate cuts, detecting duplicates, comparing versions, and producing safe correction plans. Its architecture is now being generalized for a much broader range of artifacts.
 
-> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. All 48 Markdown conversations have been retrieved and individually described through selective inspection (351,022 source lines; 13,013,386 characters retrieved). All 48 raw JSON exports have been structurally parsed and 3,342 visible fenced payloads extracted; exact message/payload equivalence and source-version reconciliation remain outstanding.
+> **Historical recovery checkpoint (2026-12-15):** All 48 historical conversations have targeted recovery material, including 43 subsystem conversations, four project indexes and one project analysis. Original Markdown and raw JSON remain intact. The understanding-first recovery sequence is complete; the canonical executable source, exhaustive payload/attachment verification and independent runtime validation remain outstanding. See the [consolidated recovery ledger](reconciliation/UNDERSTANDING-FIRST-FINAL-CONSOLIDATION.md) and [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## Why TrueTrace exists
 
@@ -183,7 +183,7 @@ Conversations 9o and 9p record a full-library forensic scan lasting approximatel
 
 | Metric | Recorded result |
 | --- | ---: |
-| Media data processed | Approximately 7.8 TB |
+| Movie-directory disk usage (not measured bytes hashed) | 7.8T historical `du` output |
 | Media files enumerated | 5,870 |
 | Persisted DoctorReport findings | 1,116 |
 | Exact duplicate content groups | 523 |
@@ -194,7 +194,7 @@ Conversations 9o and 9p record a full-library forensic scan lasting approximatel
 
 The historical EvidenceSnapshot is `blake3:9508aea26d0f15d7a233045a15e44eecff85c97fe4f2d560e92e18f26bde4e2c`. The DoctorReport is `dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e`.
 
-These are recorded historical results, not independently reproduced measurements. The scan persisted its evidence and report before a final harness assertion failed. A category-deduplication repair was proposed, but clean full-run termination after repair is not established. The subsequent report inspection found 523 duplicate findings marked BLOCKED_HUMAN; report-level RESOLVED closure was not established. Runtime similarity and episodic candidates are not proven duplicates or mislabels. The storage figure is an estimate, not actual recovered capacity. Comprehensive alternate-version quality ranking and approved bulk correction were not demonstrated.
+These are recorded historical results, not independently reproduced measurements. The scan persisted its evidence and report before a final harness assertion failed. A category-deduplication repair was proposed, but clean full-run termination after repair is not established. The subsequent report inspection found 523 BLOCKED_HUMAN, 592 UNKNOWN_PENDING and one UNKNOWN finding. Report-level RESOLVED closure was not established. The handoff's 7.8 TB hashed claim is not independently supported by the movie-directory disk-usage measurement. Runtime similarity and episodic candidates are not proven duplicates or mislabels. The storage figure is an estimate, not actual recovered capacity. Comprehensive alternate-version quality ranking and approved bulk correction were not demonstrated.
 
 ## Project status
 
@@ -209,7 +209,7 @@ TrueTrace is under active development. It has a substantial historical media-dom
 | Safety, archive, approval and termination | Substantial historical implementation; full enforcement unverified |
 | Operator workflow and corrective execution | Partial historical implementation; complete governed lifecycle unverified |
 | Advisory AI and retrieval | Foundational contracts and boundaries implemented; local inference integration unverified |
-| Canonical repository consolidation | Documentation and historical exports present; application source and tests pending |
+| Canonical repository consolidation | 48/48 targeted conversations recovered; coherent executable application source and tests pending |
 | Generalized multi-domain artifact model | Architectural direction; additional domain implementations unverified |
 | Web interface, controlled transformation and deployment | Web console design and filtering concepts recovered; implementation and deployment unverified |
 
@@ -217,8 +217,8 @@ Historical passing tests include both subsystem-specific and cumulative suites; 
 
 ## Development priorities
 
-1. Reconcile the 48 reviewed Markdown exports with their raw JSON counterparts and other historical evidence.
-2. Recover and preserve historical specifications, source versions, schemas, tests, execution records and generated artifacts without discarding superseded versions.
+1. Use the completed conversation-level historical recovery and evidence ledger as the starting point; finish exhaustive raw/payload/attachment equivalence where evidence is actually available.
+2. Select and reconcile historical specifications, source versions, schemas, tests, execution records and generated artifacts without discarding superseded versions.
 3. Consolidate the existing implementation into this canonical repository and reconcile conflicting contracts, locks and completion claims.
 4. Establish complete test discovery and reproduce the automated regression suite.
 5. Preserve the media implementation as the first domain module; complete evidence, identity, quality and relationship integration.
@@ -593,3 +593,10 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## PROJECT-ANALYSIS understanding-first recovery — 2026-12-15
 
 10/20 active direct text bodies matched, 0 alternate texts. Recovered the original TrueTrace naming and artifact-domain expansion, historical analysis, ten raw-only visible progress messages and README creation provenance; no original external attachment bytes claimed. See [PROJECT-ANALYSIS reconciliation](recovered_artifacts/6a6e4177-4c5c-83e8-8068-2572ccdda491/understanding-first-reconciliation.md).
+
+
+## Completed understanding-first recovery — 2026-12-15
+
+All 48 original conversation pairs have corresponding recovered material; 43 subsystem conversations, four project indexes, one project analysis. At inventory baseline `dc402e74329bc4b678e4b2fec66d1bb3603a3135`: 633 UUID-linked archive files and 1396 historical artifact-reconciliation files, 2181 tracked blobs in total. These counts include versions and context, not unique code modules. Historical conversation coverage is complete; implementation and exhaustive raw/payload/attachment equivalence are not certified. See [final consolidated ledger](reconciliation/UNDERSTANDING-FIRST-FINAL-CONSOLIDATION.md).
+
+Key clarifications: the original user mission includes local AI and governed execution; the 9o/9p report persisted despite the final assertion, 7.8T was movie-directory usage rather than a verified hash byte count; Index D supplies the detailed Subsystem 10 design and 10b handoff, without implementation. Earlier checkpoints remain historical, not current instructions. Next implementation phase begins with PolicySnapshot and ToolchainManifest, canonical IDs, timestamp collision/persistence and EvidenceSnapshot bindings, followed by Subsystem 1 test reconstruction. No historical commands, runtime tests, or approvals were executed during this recovery.
