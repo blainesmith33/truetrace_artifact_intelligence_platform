@@ -310,3 +310,8 @@ Recovered six significant historical artifacts under `recovered_artifacts/697ea1
 ## 5a understanding-first recovery — 2026-12-15
 
 Five governing archives preserved under `recovered_artifacts/697504c5-a578-8330-a1fc-e2a5e2e65436/`: original charter/safety specification, governance patches, locked status and 5b handoff, core Plan/ApprovalRecord/RejectionRecord contracts, and per-action approval/hash-mode amendment history. Safety separates analysis, proposal, dry-run, explicit human approval and optional execution; approval is plan-specific and invalidated by changed evidence. Amendment adoption and implementation remain to be established from later conversations. No new requirements or runtime certification. Next: 5b.
+
+
+## 5b understanding-first recovery — 2026-12-15
+
+Four governing/evidence archives preserved under `recovered_artifacts/697eb8ab-b864-832a-bcf4-49054cb082be/`: locked core object contracts, user-adopted action-ID and hash-mode amendments, historical source tree and implementation assessment, charter and final 5c handoff. Plan is the sole approvable object; ApprovalRecord is the sole recorded approval; RejectionRecord is mandatory on blocked plans/approvals. Historical tree shows safety schemas, validators, rejection builder and tests existed; contents and test success not independently established. Canonical hashing, dry-run and execution gating remained unfinished at handoff. Earlier 19 source payloads remain preserved without merging versions. No runtime work. Next: 5c.
