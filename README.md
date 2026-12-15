@@ -573,3 +573,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 11a understanding-first recovery — 2026-12-15
 
 36/38 active direct text bodies matched, 0 alternate texts. Recovered editing engine design, two raw-only assistant sections, original governance versions and user freeze; recorded unresolved schema, lifecycle, quality and advisory contradictions. See [11a reconciliation](recovered_artifacts/69750828-4ed8-832a-83fe-c347777e6032/understanding-first-reconciliation.md).
+
+## INDEX-A understanding-first recovery — 2026-12-15
+
+139/141 active direct text bodies matched, 0 alternate texts. Recovered original eight-subsystem blueprint, traceability contracts, implementation roadmap, nine governance addenda, two raw-only confirmations, project mission and continuity history. See [INDEX-A reconciliation](recovered_artifacts/69754787-22fc-832d-b396-4abcd6a4e247/understanding-first-reconciliation.md).
