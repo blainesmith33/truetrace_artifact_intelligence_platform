@@ -1632,3 +1632,8 @@ Rationale:
 Allows early implementation without guessing “computed hash” behavior while
 preserving strict binding semantics.
 ```
+
+
+## 5a understanding-first recovery — 2026-12-15
+
+Five governing archives preserved under `recovered_artifacts/697504c5-a578-8330-a1fc-e2a5e2e65436/`: original charter/safety specification, governance patches, locked status and 5b handoff, core Plan/ApprovalRecord/RejectionRecord contracts, and per-action approval/hash-mode amendment history. Safety separates analysis, proposal, dry-run, explicit human approval and optional execution; approval is plan-specific and invalidated by changed evidence. Amendment adoption and implementation remain to be established from later conversations. No new requirements or runtime certification. Next: 5b.
