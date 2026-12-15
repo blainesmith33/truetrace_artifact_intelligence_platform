@@ -75,3 +75,13 @@ A historical completion claim is not V. A path mentioned in a conversation is no
 
 ## Baseline conclusion
 Conversation-level recovery is complete. Artifact-level recovery and raw JSON reconciliation are not. The canonical repository contains historical documentation, not the original runnable DAMVP/Aletheia implementation. This v0.1 register is a working baseline and will be amended as raw JSON and source payloads are parsed.
+
+
+## Progress addendum — raw payload extraction (2026-12-14)
+
+- All 48 raw JSON exports have been structurally parsed.
+- All 48 exports have now had visible fenced code/text payloads extracted into per-conversation provenance-preserving files under `reconciliation/payload-extraction/`.
+- Total extracted fenced payloads: 3,342.
+- Extraction includes visible user, assistant and tool message text parts; internal thoughts/reasoning message types are excluded.
+- A limited credential-pattern scan reported zero matches in these fenced payload bodies. This is not a full archive secret audit and does not cover non-fenced text or attachments.
+- Payloads remain candidates. They have not yet been classified as complete standalone files, hashed/deduplicated, versioned, or reconciled against original source code.
