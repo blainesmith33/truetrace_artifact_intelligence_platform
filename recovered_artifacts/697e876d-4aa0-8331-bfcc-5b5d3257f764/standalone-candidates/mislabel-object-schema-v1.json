@@ -1,0 +1,131 @@
+# Historical standalone artifact — src/aletheia_forensis/dupe_mislabel/schemas/mislabel_object.schema.json
+
+Conversation: 4b (697e876d-4aa0-8331-bfcc-5b5d3257f764)
+Raw JSON message ID: c9556696-8968-4398-9000-0a484a7fcc56
+Payload ordinal: 59
+Original path: src/aletheia_forensis/dupe_mislabel/schemas/mislabel_object.schema.json
+
+Historical versioned candidate. Not current canonical implementation and not executed here.
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "MislabelObjectSchema:1",
+  "title": "MislabelObjectSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "mislabel_object_id",
+    "policy_snapshot_id",
+    "evidence_snapshot_id",
+    "toolchain_manifest_id",
+    "evaluation_timestamp_utc",
+    "file_id",
+    "claimed_identity",
+    "resolved_identity_ref",
+    "state",
+    "requirements",
+    "evidence_ids",
+    "blockers",
+    "confidence",
+    "stop_state"
+  ],
+  "properties": {
+    "schema_version": { "const": "MislabelObjectSchema:1" },
+
+    "mislabel_object_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "toolchain_manifest_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "evaluation_timestamp_utc": { "type": "string", "format": "date-time" },
+
+    "file_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "claimed_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimed_title",
+        "claimed_year",
+        "claimed_cut_descriptor",
+        "claim_source",
+        "parse_confidence",
+        "evidence_ids"
+      ],
+      "properties": {
+        "claimed_title": { "type": ["string", "null"] },
+        "claimed_year": { "type": ["integer", "null"], "minimum": 1800, "maximum": 3000 },
+        "claimed_cut_descriptor": { "type": ["string", "null"] },
+        "claim_source": {
+          "type": "string",
+          "enum": ["FILENAME", "PARENT_FOLDER", "LIBRARY_PATH_RULE", "SIDECAR_NFO", "UNKNOWN"]
+        },
+        "parse_confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW", "NONE"] },
+        "evidence_ids": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+        }
+      }
+    },
+
+    "resolved_identity_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identity_object_id", "identity_stop_state", "identity_scope_key"],
+      "properties": {
+        "identity_object_id": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" },
+        "identity_stop_state": {
+          "type": "string",
+          "enum": [
+            "RESOLVED",
+            "UNKNOWN",
+            "UNKNOWN_PENDING",
+            "BLOCKED_HUMAN",
+            "CONFLICT",
+            "HALT_CONFLICT",
+            "HALT_STRUCTURAL"
+          ]
+        },
+        "identity_scope_key": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" }
+      }
+    },
+
+    "state": { "type": "string", "enum": ["MISLABEL", "NOT_MISLABEL", "UNKNOWN"] },
+
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["satisfied", "missing", "failed"],
+      "properties": {
+        "satisfied": { "type": "array", "items": { "type": "string" } },
+        "missing": { "type": "array", "items": { "type": "string" } },
+        "failed": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+
+    "evidence_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+    },
+
+    "blockers": { "type": "array", "items": { "type": "string" } },
+
+    "confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW", "NONE"] },
+
+    "notes": { "type": "string" },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    }
+  }
+}
