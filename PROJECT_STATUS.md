@@ -74,3 +74,18 @@ The scan persisted its report before a final validation assertion failed. Clean 
 ## Verification scope
 
 Current repository root and documentation were inspected. Historical findings derive from selected passages in all 48 retrieved Markdown conversations and recorded terminal outputs. No runtime tests were executed, historical measurements independently reproduced, source implementations consolidated, or lifecycle approvals issued during this documentation update. See [README.md](README.md) for architecture and intended scope.
+
+
+## Artifact reconciliation checkpoint — 2026-12-14
+
+- Conversation recovery directories: 48/48.
+- Matching raw JSON exports: all 48 structurally parsed successfully.
+- Aggregate raw export size: 23,992,570 characters.
+- Raw mapping records: 6,017 (2,278 user; 3,600 assistant; 139 tool).
+- Markdown visible role headers: 2,203 user; 2,049 assistant. These are different serialization layers; exact message/branch/payload reconciliation remains outstanding.
+- Initial master artifact register: `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md`.
+- Initial conflict/gap register: `reconciliation/CONFLICT_AND_GAP_REGISTER_v0.1.md`.
+- Raw export structural inventory: `reconciliation/RAW_JSON_FULL_INVENTORY_v0.1.md`.
+- Canonical application source and tests remain absent from this repository. Implementation verification is blocked pending recovery of the original working repository/source archive.
+
+Next: message-level and attachment-level raw JSON reconciliation, complete artifact extraction and hashing, version/provenance ledger, then recovery of the original source tree.
