@@ -395,3 +395,8 @@ Recovered 49 governance/specification-bearing messages (22 not fully contained i
 ## 3b governance-first recovery checkpoint — 2026-12-15
 
 113 raw/active nodes, 84/85 visible text bodies matched Markdown, 109/109 fenced bodies matched raw by containment. Thirteen original governance and implementation evidence messages archived, including unmatched body (fba1d39). Locked status and authoritative tree preserved independently; twelve additional source files recovered, including missing builder v2, signals, core helpers and tests. Existing standalone directory contains 18 files rather than reported 19. Historical version register records EC and QualityObject chronology without merging. No original repository recovery, implementation or runtime testing. Bounded recovery continuation complete; exhaustive extraction and cross-conversation equivalence not certified. Next: 3c.
+
+
+## 3c governance-first recovery checkpoint — 2026-12-15
+
+27/27 visible text bodies matched Markdown; 27/27 fenced bodies matched raw by containment; five existing candidates matched. Seven additional archival files: incoming/outgoing locked handoffs, file-path operating rule, governing contracts and closure evidence, historical tree, initial persistence proposal and source reconciliation register (52771c9). User terminal evidence records 66 passed in 0.45s historically. Validator bypass concern retained without repair. Initial proposal is historical, not canonical. Original repository recovery and runtime tests outside scope. Bounded continuation complete; next 4a subject to tree confirmation.
