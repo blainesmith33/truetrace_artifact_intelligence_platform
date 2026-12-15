@@ -1,0 +1,27 @@
+QUAR="/run/media/deck/20_TB/_QUARANTINE_DUPES_$(date +%Y%m%d_%H%M%S)"
+mkdir -p "$QUAR"
+
+LIST="/run/media/deck/20_TB/dupe_candidates_suffix_parens.txt"
+# or: LIST="/run/media/deck/20_TB/dupe_candidates_year_bumped_folders.txt"
+
+python3 - <<'PY'
+import os, shutil
+from pathlib import Path
+
+quar = Path(os.environ["QUAR"])
+lst  = Path(os.environ["LIST"])
+
+with lst.open("r", encoding="utf-8", errors="surrogateescape") as f:
+    paths = [line.rstrip("\n") for line in f if line.strip()]
+
+# Move in stable order; preserve basename collisions by nesting under original absolute-ish path
+for p in sorted(paths):
+    src = Path(p)
+    if not src.exists():
+        continue
+    rel = src.as_posix().lstrip("/")  # safe-ish namespace under quarantine
+    dst = quar / rel
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    print(f"MOVE: {src} -> {dst}")
+    shutil.move(str(src), str(dst))
+PY

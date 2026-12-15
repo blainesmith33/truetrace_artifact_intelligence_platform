@@ -1,0 +1,18 @@
+cd /home/deck/ai-computer-diagnostician/aletheia-forensis && \
+set -euo pipefail
+
+DR="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json"
+EID_EXPECTED="blake3:9508aea26d0f15d7a233045a15e44eecff85c97fe4f2d560e92e18f26bde4e2c"
+
+test -f "$DR"
+jq -e '.doctor_report_id and .evidence_snapshot_id and .stop_state and .status' "$DR" >/dev/null
+
+echo "DoctorReport file OK: $DR"
+echo -n "doctor_report_id: " && jq -r '.doctor_report_id' "$DR"
+echo -n "evidence_snapshot_id: " && jq -r '.evidence_snapshot_id' "$DR"
+echo -n "status: " && jq -r '.status' "$DR"
+echo -n "stop_state: " && jq -r '.stop_state' "$DR"
+
+EID_ACTUAL="$(jq -r '.evidence_snapshot_id' "$DR")"
+test "$EID_ACTUAL" = "$EID_EXPECTED"
+echo "EvidenceSnapshot binding OK."

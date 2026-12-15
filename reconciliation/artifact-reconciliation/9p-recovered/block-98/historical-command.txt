@@ -1,0 +1,6 @@
+find /run/media/deck/20_TB/media_library -type f -print0 \
+| xargs -0 -n1 blake3 \
+| sort \
+| awk '{print $1}' \
+| uniq -c \
+| awk '$1>1'

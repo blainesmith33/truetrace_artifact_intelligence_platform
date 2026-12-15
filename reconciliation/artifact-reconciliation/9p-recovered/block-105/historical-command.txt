@@ -1,0 +1,18 @@
+ROOT="/run/media/deck/20_TB/media_library"
+OUT="/run/media/deck/20_TB/dupe_candidates_suffix_parens.txt"
+
+# Match any path component that ends with " (number)" optionally before extension.
+# Examples: "Movie (2008) (1).mkv" or "/Show Name (2)/Season 01/..."
+find "$ROOT" -print0 \
+| python3 - <<'PY' > "$OUT"
+import os, re, sys
+pat = re.compile(r'(?:^|/)[^/]* \(\d+\)(?:\.[^/]*)?$')  # " (N)" at end of a path component
+for b in sys.stdin.buffer.read().split(b'\0'):
+    if not b: continue
+    p = b.decode('utf-8', 'surrogateescape')
+    if pat.search(p):
+        print(p)
+PY
+
+echo "Wrote: $OUT"
+wc -l "$OUT"

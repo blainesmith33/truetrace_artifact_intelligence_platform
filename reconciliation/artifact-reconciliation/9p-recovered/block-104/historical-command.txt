@@ -1,0 +1,20 @@
+PYTHONPATH=src ./.venv/bin/python - <<'PY'
+from pathlib import Path
+from blake3 import blake3
+from collections import defaultdict
+
+root = Path("/run/media/deck/20_TB/media_library")
+
+counts = defaultdict(int)
+
+for p in root.rglob("*"):
+    if p.is_file():
+        h = blake3()
+        with p.open("rb") as f:
+            for chunk in iter(lambda: f.read(1024*1024), b""):
+                h.update(chunk)
+        counts[h.hexdigest()] += 1
+
+dupes = sum(1 for v in counts.values() if v > 1)
+print(dupes)
+PY

@@ -1,0 +1,14 @@
+FILE="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json"
+
+jq -r '
+  .findings[]
+  | select(.finding_code=="POSSIBLE_EPISODIC_CONTENT")
+  | .authoritative_refs[]
+' "$FILE" \
+| head -n 50 \
+| while read EID; do
+    grep -RIl "\"$EID\"" evidence_store/objects/blake3
+  done \
+| xargs -I{} jq -r ".source_path // .path // empty" {} 2>/dev/null \
+| sed -E "s#/run/media/deck/20_TB/media_library/tv/([^/]+)/.*#\1#" \
+| sort | uniq -c | head -n 30

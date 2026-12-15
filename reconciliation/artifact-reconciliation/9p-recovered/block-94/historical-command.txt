@@ -1,0 +1,9 @@
+FILE="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json"
+EID="$(jq -r '.findings[] | select(.finding_code=="POSSIBLE_EPISODIC_CONTENT") | .authoritative_refs[0]' "$FILE")"
+HEX="${EID#blake3:}"
+
+echo "EID=$EID"
+echo "HEX=$HEX"
+
+# search both objects and any other plausible stores (snapshots, indexes, etc.)
+rg -n --hidden --no-ignore-vcs "$HEX" evidence_store | head -n 50

@@ -1,0 +1,23 @@
+cd /home/deck/ai-computer-diagnostician/aletheia-forensis && \
+F="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json" && \
+HUB=1115 && \
+jq -r --argjson hub "$HUB" '
+  def refs: (.authoritative_refs // []) | unique;
+
+  [ .findings
+    | to_entries[]
+    | . as $e
+    | ($e.value | refs)[] as $r
+    | {ref: $r, idx: ($e.key|tonumber)}
+  ]
+  | sort_by(.ref)
+  | group_by(.ref)
+  | map({ref: .[0].ref, idxs: (map(.idx)|unique|sort), count: length})
+  | map(select(.count > 1))
+  | {
+      dup_refs_total: length,
+      dup_refs_with_hub: (map(select(.idxs | index($hub))) | length),
+      dup_refs_without_hub: (map(select((.idxs | index($hub))|not)) | length)
+    }
+  | @json
+' "$F"

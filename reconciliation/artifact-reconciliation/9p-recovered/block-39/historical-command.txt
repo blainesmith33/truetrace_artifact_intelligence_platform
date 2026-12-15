@@ -1,0 +1,6 @@
+cd /home/deck/ai-computer-diagnostician/aletheia-forensis && \
+F="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json" && \
+jq -r '
+  "findings_type=" + (.findings|type),
+  "findings_len=" + ((.findings|length) | tostring)
+' "$F"

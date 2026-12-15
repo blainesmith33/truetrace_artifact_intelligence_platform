@@ -1,0 +1,10 @@
+cd /home/deck/ai-computer-diagnostician/aletheia-forensis && \
+EID="$(jq -r '.evidence_snapshot_id' evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json)" && \
+SNAP="$(printf '%s\n' evidence_store/snapshots/blake3/*/*.json | rg -n --fixed-strings -- "$EID" -l | head -n 1)" && \
+echo "EID=$EID" && echo "SNAP=$SNAP" && \
+jq -r '
+  {
+    evidence_snapshot_id,
+    n_objects: ((.evidence_object_ids // .evidence_objects // []) | length)
+  } | @json
+' "$SNAP"

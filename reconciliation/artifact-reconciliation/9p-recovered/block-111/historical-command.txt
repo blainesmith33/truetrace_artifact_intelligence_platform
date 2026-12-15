@@ -1,0 +1,8 @@
+ROOT="/run/media/deck/20_TB/media_library"
+OUT="/run/media/deck/20_TB/dupe_candidates_suffix_parens.txt"
+
+find "$ROOT" -regextype posix-extended \
+  -regex '.* \([0-9]+\)(\.[^/]+)?$' \
+  > "$OUT"
+
+wc -l "$OUT"

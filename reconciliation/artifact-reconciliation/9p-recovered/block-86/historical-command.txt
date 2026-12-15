@@ -1,0 +1,21 @@
+FILE="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json"
+
+jq -r '
+  def n(a): (a // []) | length;
+  def overlap(a;b):
+    (a // []) as $a
+    | (b // []) as $b
+    | ($a | map(select(. as $r | $b | index($r))) | length);
+
+  (.findings[1115].authoritative_refs // []) as $big
+  | (.findings[1018].authoritative_refs // []) as $small
+  | overlap($small; $big) as $ov
+  | [
+      ("ov=" + ($ov|tostring)),
+      ("n1018=" + (n($small)|tostring)),
+      ("n1115=" + (n($big)|tostring)),
+      ("ov/n1018=" + ((($ov|tonumber) / (n($small)|tonumber))|tostring)),
+      ("ov/n1115=" + ((($ov|tonumber) / (n($big)|tonumber))|tostring))
+    ]
+  | .[]
+' "$FILE"

@@ -1,0 +1,18 @@
+cd /home/deck/ai-computer-diagnostician/aletheia-forensis && \
+F="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json" && \
+set -euo pipefail && \
+echo "== top-level keys ==" && jq -r 'keys[]' "$F" && \
+echo && \
+echo "== candidate arrays present? ==" && \
+jq -r '
+  [
+    (has("findings")|tostring),
+    (has("errors")|tostring),
+    (has("skipped")|tostring),
+    (has("items")|tostring),
+    (has("results")|tostring)
+  ] | @tsv
+' "$F" | awk 'BEGIN{print "findings\terrors\tskipped\titems\tresults"}{print}' && \
+echo && \
+echo "== scan for duration_cluster anywhere ==" && \
+jq -r '.. | strings | select(test("duration_cluster:n="))' "$F" | head -n 50

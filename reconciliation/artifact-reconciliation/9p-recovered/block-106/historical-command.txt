@@ -1,0 +1,42 @@
+ROOT="/run/media/deck/20_TB/media_library"
+OUT="/run/media/deck/20_TB/dupe_candidates_year_bumped_folders.txt"
+
+python3 - <<'PY' > "$OUT"
+from pathlib import Path
+import re
+from collections import defaultdict
+
+root = Path("/run/media/deck/20_TB/media_library")
+
+# Heuristic: folder names like "Some Title (2008)"
+rx = re.compile(r'^(?P<title>.+?) \((?P<year>\d{4})\)$')
+
+# Map: (parent_dir, base_title) -> list of (year, folder_path)
+groups = defaultdict(list)
+
+# Scan all directories; if too slow, restrict depth or known movie root.
+for d in root.rglob("*"):
+    if not d.is_dir():
+        continue
+    m = rx.match(d.name)
+    if not m:
+        continue
+    title = m.group("title").strip()
+    year = int(m.group("year"))
+    groups[(str(d.parent), title)].append((year, str(d)))
+
+# For each title group with multiple years: keep the smallest year, quarantine the rest.
+for (parent, title), items in sorted(groups.items()):
+    if len(items) < 2:
+        continue
+    items.sort()  # by year
+    keep_year, keep_path = items[0]
+    # Only flag if years look like "bumped dupes": consecutive-ish within 5 years.
+    years = [y for y,_ in items]
+    if max(years) - min(years) <= 5:
+        for y, p in items[1:]:
+            print(p)
+PY
+
+echo "Wrote: $OUT"
+wc -l "$OUT"

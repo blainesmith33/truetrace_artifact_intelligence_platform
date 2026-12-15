@@ -1,0 +1,7 @@
+find /run/media/deck/20_TB/media_library -type f -print0 \
+| xargs -0 -n1 blake3 \
+| sort > all_hashes.txt
+
+awk '{print $1}' all_hashes.txt | uniq -d > dup_hashes.txt
+
+grep -Ff dup_hashes.txt all_hashes.txt

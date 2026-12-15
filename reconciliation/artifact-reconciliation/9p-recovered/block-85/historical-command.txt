@@ -1,0 +1,8 @@
+FILE="evidence_store/operator_reports/dr_c936850a145348f5a677b3a350aaafb5d6907546e94787d0d9de9c1a51e42a5e.json"
+
+jq -r '
+  (.findings[1115].authoritative_refs // []) as $big
+  | (.findings[1018].authoritative_refs // [])
+  | map(select(. as $r | $big | index($r)))
+  | length
+' "$FILE"
