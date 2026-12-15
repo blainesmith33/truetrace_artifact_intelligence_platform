@@ -1,0 +1,52 @@
+{
+  "$id": "ArchiveEntrySchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "identity_object_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "ArchiveEntrySchema:1"
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity_object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quality_object_id": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "rendered_name": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "naming_template_id": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "naming_profile_id": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "archive_entry_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
