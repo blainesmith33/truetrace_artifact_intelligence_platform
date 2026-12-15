@@ -344,3 +344,16 @@ The advisory implementation is historically non-authoritative and disabled by de
 Targeted artifact-level coverage is 25/48 conversations (52.08%); next 9a. Raw JSON equivalence, canonical source reconstruction and runtime verification remain pending.
 
 See [consolidated reconciliation](reconciliation/artifact-reconciliation/SUBSYSTEM-8-CONSOLIDATED.md).
+
+
+## Subsystem 9 consolidated recovery — 2026-12-15
+
+All 16 conversations (9a–9p) have targeted artifact recovery. Verified Git tree inventory: 483 files, including 467 recovery-directory files and 16 standalone reports. Counts include revisions, fragments, command evidence and indexes, not unique executable modules.
+
+Historical development progresses from diagnostic contracts and runtime/episodic candidates through quality scoring, persistence, correction planning, Safety bundles, CLI, occurrence indexing and quarantine. A test-media quarantine move was historically demonstrated (9n), but valid authorization and final routing conformance were not established. Full-library diagnosis (9o–9p) reported 7.8 TB, 5,870 files, 1,116 findings (523 exact duplicate groups, 592 runtime candidate groups, one aggregate episodic finding referencing 4,809 candidates), and estimated 2,255.82 GiB reclaimable. No full-library correction or actual reclaimed capacity was verified. Candidate findings are not confirmed mislabels or equivalent media. No live local AI inference or formal Subsystem 9 seal established.
+
+Critical open gaps: evidence coverage and occurrence identity, quality ranking, canonical persistence, stale Safety report identity, approval eligibility and authenticated scope binding, execution-time source verification, collision-safe quarantine and rollback, truthful execution status, integrated claim termination, scalability and report interpretation. Historical standalone filename-based mutation proposals bypass governance and are not endorsed. Historical tests and measurements have not been independently replayed. Original persisted artifact bytes and raw JSON equivalence remain unverified. No original repository exists; reconstruction from exports remains possible.
+
+Current targeted recovery checkpoint: 41/48 (85.42%), seven remaining: 10a, 11a, four index conversations and one analysis conversation. Next 10a. This supersedes older progress checkpoints, not historical records.
+
+See [consolidated reconciliation](reconciliation/artifact-reconciliation/SUBSYSTEM-9-CONSOLIDATED.md).

@@ -133,3 +133,34 @@ See [consolidated reconciliation](artifact-reconciliation/SUBSYSTEM-8-CONSOLIDAT
 | CON-084 | Runtime inertness | Limited fixture and caller-supplied bindings; advisory exceptions can block return | Verify bindings and failure isolation across pipeline | Open |
 | CON-085 | AI integration | No live model, retrieval cache or LoRA demonstrated | Reconcile later operational implementation | Open |
 | CON-086 | Historical lock and inventory | Repeated tree count and passing tests do not prove full conformance | Reconstruct and replay | Open |
+
+
+## Subsystem 9 consolidated recovery — 2026-12-15
+
+All 16 conversations (9a–9p) have targeted artifact recovery. Verified Git tree inventory: 483 files, including 467 recovery-directory files and 16 standalone reports. Counts include revisions, fragments, command evidence and indexes, not unique executable modules.
+
+Historical development progresses from diagnostic contracts and runtime/episodic candidates through quality scoring, persistence, correction planning, Safety bundles, CLI, occurrence indexing and quarantine. A test-media quarantine move was historically demonstrated (9n), but valid authorization and final routing conformance were not established. Full-library diagnosis (9o–9p) reported 7.8 TB, 5,870 files, 1,116 findings (523 exact duplicate groups, 592 runtime candidate groups, one aggregate episodic finding referencing 4,809 candidates), and estimated 2,255.82 GiB reclaimable. No full-library correction or actual reclaimed capacity was verified. Candidate findings are not confirmed mislabels or equivalent media. No live local AI inference or formal Subsystem 9 seal established.
+
+Critical open gaps: evidence coverage and occurrence identity, quality ranking, canonical persistence, stale Safety report identity, approval eligibility and authenticated scope binding, execution-time source verification, collision-safe quarantine and rollback, truthful execution status, integrated claim termination, scalability and report interpretation. Historical standalone filename-based mutation proposals bypass governance and are not endorsed. Historical tests and measurements have not been independently replayed. Original persisted artifact bytes and raw JSON equivalence remain unverified. No original repository exists; reconstruction from exports remains possible.
+
+Current targeted recovery checkpoint: 41/48 (85.42%), seven remaining: 10a, 11a, four index conversations and one analysis conversation. Next 10a. This supersedes older progress checkpoints, not historical records.
+
+See [consolidated reconciliation](artifact-reconciliation/SUBSYSTEM-9-CONSOLIDATED.md).
+
+| ID | Topic | Finding | Required resolution | Status |
+|---|---|---|---|---|
+| CON-087 | Evidence coverage | Missing evidence and failed probes may resolve as no issues | Explicit incomplete coverage | Open |
+| CON-088 | Occurrence identity | Content IDs conflate copies; index does not prove stable targets | Bind verified occurrences | Open |
+| CON-089 | Quality | Header-only evidence, unbounded EC weights, lexical retention | Measured quality and validated penalties | Open |
+| CON-090 | Persistence | Optional validation, mutable objects and write races | Canonical validation and no-clobber writes | Open |
+| CON-091 | Safety identity | Report modified after hashing; request timestamps affect identity | Verify canonical identities | Open |
+| CON-092 | Eligibility | Requests and apply despite false eligibility or dry_run_only | Fail closed | Open |
+| CON-093 | Authorization | Supplied identity and incomplete scope/hash binding | Authenticate and verify approved content | Open |
+| CON-094 | Mutation safety | No source rehash, race-free destination or rollback | Transactional quarantine | Open |
+| CON-095 | Status | APPLIED with zero actions applied | Accurate outcome | Open |
+| CON-096 | Integration | Composite CLI omits ingestion, quality and termination | Governed orchestration | Open |
+| CON-097 | Scale | Quadratic comparisons and multiplicity assertion failure | Bounded grouping and independent tests | Open |
+| CON-098 | Interpretation | Manual queries and unresolved candidate/path semantics | Typed reports and occurrence resolution | Open |
+| CON-099 | Governance drift | Filename-based quarantine bypasses Safety | Preserve unsafe experiments without execution | Open |
+| CON-100 | AI and sealing | No live inference or formal seal established | Verify implementation before ratification | Open |
+| CON-101 | Provenance | Synthetic manifests, schema evolution, missing persisted bytes | Verify provenance and compatibility | Open |
