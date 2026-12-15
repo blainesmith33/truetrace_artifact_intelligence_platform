@@ -30,3 +30,8 @@ Source: `TrueTrace/5e. Safety, Dry-Run & Human Approval System_697f0d27-e9cc-832
 | evaluator-v4.py | 3406 |
 | CORE-LOCK.md | 3943 |
 | PROJECT-CHARTER.md | 4061 |
+
+
+## 5e understanding-first recovery — 2026-12-15
+
+Five archives under `recovered_artifacts/697f0d27-e9cc-8327-b161-68aa19affeee/`: incoming charter/repair contract, Core v1.0 lock and charter history, source tree, terminal evidence, original user dry-run schema. Historical Core v1.0 lock dated 2026-02-01 marks Subsystems 1–5 foundation closure, not complete platform functionality. Evaluator uses explicit NOOP_PLACEHOLDER, UNKNOWN_PENDING and no approval request; no actual simulation or execution established. Historical test progress supports green claims without exact full-suite count or independent replay. Earlier 13 payloads retained. Next: Subsystem 5 consolidated understanding, then Subsystem 6. No runtime changes.
