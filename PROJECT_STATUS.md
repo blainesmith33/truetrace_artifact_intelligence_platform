@@ -119,3 +119,10 @@ See `reconciliation/artifact-reconciliation/1a-ARTIFACT-RECONCILIATION.md`, `1b-
 Artifact-level records have been created for 1a–1c, 2a–2b and 3a–3c. Sixty-three standalone historical source/schema/test/spec candidates have been reconstructed with provenance (1b: 11; 1c: 12; 2a: 5; 2b: 11; 3b: 19; 3c: 5). Conversations 1a and 3a were primarily design/examples and did not yield complete standalone files with sufficient context.
 
 Known contract conflicts include EvidenceObject schema/path versions, BLAKE3 ID formatting, IdentityObject/identity_id/identity_object_id semantics, UNKNOWN sentinel oneOf exclusivity, PQ monotonicity, policy-only EC penalties, QualityObject canonical form, and a potential schema-validation bypass in a historical QualityObject persistence fallback. These are documented in `reconciliation/artifact-reconciliation/` and are not yet resolved against original source.
+
+
+## Artifact-level reconciliation progress — Subsystem 4
+
+Conversations 4a–4c now have artifact-level reconciliation records. Recovered 20 standalone historical schema/source/test candidates from 4b and 9 hardening/integration test candidates from 4c. Subsystem 4a was design/handoff material without a confidently complete standalone file. Cumulative standalone historical candidates reconstructed across Subsystems 1–4: 92.
+
+Key findings: separate DuplicateObject/MislabelObject/DuplicateCluster/CorrectionPlan contracts; shared IdentityScope; schema resource-package requirements; builder API drift; CorrectionPlan schema shape revisions; BLAKE3 scope IDs; and schema-required, shuffle determinism, Tier 3, negative hard-fail and fuzzer-lite tests. No current implementation or test reproduction is possible until the original source tree is recovered.
