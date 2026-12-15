@@ -295,3 +295,8 @@ The record also preserves unresolved contract and handoff questions rather than 
 The 6b conversation's 19 numbered implementation payloads and later corrective versions have been preserved as separate historical files in the reconciliation archive. The original exports remain unchanged. The final local archive test result was 19 passing tests, as reported by the user; a full-repository test run and end-to-end Safety execution were not shown.
 
 The reconciliation record identifies material differences between the implementation payloads and the locked 6a contracts. These remain explicit unresolved findings, not silent amendments. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/6b-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 6c historical recovery
+
+The full 6c transcript and matching raw JSON are preserved. The Core v1.0 Project Charter has been copied verbatim into the recovery archive, and the final 6c specification block has been preserved exactly as issued. The reconciliation identifies the hardening rules and adversarial audit material as conceptual design, not executable implementation. The final 6d handoff is incomplete without the separate verbatim Charter and full source transcript. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/6c-ARTIFACT-RECONCILIATION.md.
