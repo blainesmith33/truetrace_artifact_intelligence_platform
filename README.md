@@ -545,3 +545,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9k understanding-first recovery — 2026-12-15
 
 104/104 active direct text bodies matched, 0 alternate texts. Five complete historical JSON payloads restored, including deleted sentinel plan/report and conflicting RESOLVED vs BLOCKED_HUMAN reports under the same ID. Empty plans removed fake target but approval request still emitted with false eligibility. Actual 138/522 tree and missing integrated CLI preserved. Next: 9l. See [9k reconciliation](recovered_artifacts/698befcb-1abc-832f-80a5-70fbfa7eda43/understanding-first-reconciliation.md).
+
+## 9l understanding-first recovery — 2026-12-15
+
+138/138 active direct text bodies matched, 0 alternate texts. CLI wrapper now demonstrably presents help and composite plan/dry-run; not full operator. Five physical files and confirmed byte-identical pair reduced to four unique EvidenceObjects; doctor detected duplicate while correction pipeline returned NO_OP. Three-member episode heuristic also false-positive. Toolchain version-tag hash not binary hash. Next 9m. See [9l reconciliation](recovered_artifacts/698bf80f-12bc-832b-aebe-de7943ac7246/understanding-first-reconciliation.md).
