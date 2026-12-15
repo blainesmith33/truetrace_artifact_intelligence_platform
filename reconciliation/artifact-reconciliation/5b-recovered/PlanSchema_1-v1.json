@@ -1,0 +1,74 @@
+{
+  "$id": "AletheiaForensis/PlanSchema:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PlanSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_hash",
+    "plan_hash_semantics",
+    "policy_snapshot_id",
+    "evidence_snapshot_id",
+    "stop_state",
+    "plan_payload"
+  ],
+  "properties": {
+    "schema_version": { "const": "PlanSchema:1" },
+
+    "plan_hash": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "plan_hash_semantics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hash_alg", "canonicalization", "inputs"],
+      "properties": {
+        "hash_alg": { "const": "blake3" },
+        "canonicalization": { "const": "canonical_json" },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "schema_version",
+              "policy_snapshot_id",
+              "evidence_snapshot_id",
+              "plan_payload"
+            ]
+          }
+        }
+      }
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "plan_payload": {
+      "type": "object"
+    }
+  }
+}

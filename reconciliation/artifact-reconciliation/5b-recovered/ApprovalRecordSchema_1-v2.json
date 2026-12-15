@@ -1,0 +1,96 @@
+{
+  "$id": "AletheiaForensis/ApprovalRecordSchema:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ApprovalRecordSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version",
+    "approval_id",
+    "created_utc",
+
+    "plan_id",
+    "plan_hash",
+
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "evidence_ids",
+
+    "approver_identity",
+    "approval_intent",
+
+    "approval_scope",
+    "validity"
+  ],
+
+  "properties": {
+    "schema_version": { "const": "ApprovalRecordSchema:1" },
+
+    "approval_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "created_utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?Z$"
+    },
+
+    "plan_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "plan_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "evidence_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+    },
+
+    "approver_identity": { "type": "string", "minLength": 1 },
+    "approval_intent": { "type": "string", "minLength": 1 },
+
+    "approval_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identity_scope_id", "action_ids"],
+      "properties": {
+        "identity_scope_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+        "action_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "validity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["valid", "invalidation_reasons"],
+      "properties": {
+        "valid": { "type": "boolean" },
+        "invalidation_reasons": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "descriptive": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["authority"],
+      "properties": { "authority": { "const": "descriptive_non_authoritative" } }
+    }
+  },
+
+  "allOf": [
+    {
+      "if": { "properties": { "validity": { "properties": { "valid": { "const": true } }, "required": ["valid"] } } },
+      "then": { "properties": { "validity": { "properties": { "invalidation_reasons": { "maxItems": 0 } } } } }
+    },
+    {
+      "if": { "properties": { "validity": { "properties": { "valid": { "const": false } }, "required": ["valid"] } } },
+      "then": { "properties": { "validity": { "properties": { "invalidation_reasons": { "minItems": 1 } } } } }
+    }
+  ]
+}

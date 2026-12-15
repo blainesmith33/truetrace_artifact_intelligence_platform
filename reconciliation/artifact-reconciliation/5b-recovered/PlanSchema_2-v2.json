@@ -1,0 +1,198 @@
+{
+  "$id": "AletheiaForensis/PlanSchema:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PlanSchema:2",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version",
+    "plan_id",
+    "plan_hash",
+    "created_utc",
+    "stop_state",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "identity_scope_id",
+    "referenced_artifacts",
+    "determinism_envelope",
+    "actions"
+  ],
+
+  "properties": {
+    "schema_version": { "const": "PlanSchema:2" },
+
+    "plan_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "plan_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "created_utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?Z$"
+    },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "identity_scope_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "referenced_artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identity_object_ids",
+        "quality_object_ids",
+        "duplicate_object_ids",
+        "other_authoritative_ids"
+      ],
+      "properties": {
+        "identity_object_ids": { "type": "array", "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" } },
+        "quality_object_ids": { "type": "array", "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" } },
+        "duplicate_object_ids": { "type": "array", "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" } },
+        "other_authoritative_ids": { "type": "array", "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" } }
+      }
+    },
+
+    "determinism_envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_versions",
+        "extractors",
+        "toolchain_manifest_id",
+        "referenced_artifact_schemas"
+      ],
+      "properties": {
+        "schema_versions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["plan_schema_version"],
+          "properties": { "plan_schema_version": { "const": "PlanSchema:2" } }
+        },
+        "extractors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["extractor_name", "extractor_binary_hash", "extractor_config_hash"],
+            "properties": {
+              "extractor_name": { "type": "string", "minLength": 1 },
+              "extractor_binary_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+              "extractor_config_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+            }
+          }
+        },
+        "toolchain_manifest_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+        "referenced_artifact_schemas": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["artifact_id", "schema_version"],
+            "properties": {
+              "artifact_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+              "schema_version": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+
+    "actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action_id",
+          "action_type",
+          "target_evidence_ids",
+          "reversible",
+          "preconditions",
+          "postconditions",
+          "dry_run_projection"
+        ],
+        "properties": {
+          "action_id": { "type": "string", "minLength": 1 },
+
+          "action_type": { "type": "string", "minLength": 1 },
+
+          "target_evidence_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+          },
+
+          "reversible": { "type": "boolean" },
+          "rollback_plan": { "type": "object" },
+          "irreversible_flag": { "type": "boolean" },
+
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["check_type", "params"],
+              "properties": { "check_type": { "type": "string", "minLength": 1 }, "params": { "type": "object" } }
+            }
+          },
+
+          "postconditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["check_type", "params"],
+              "properties": { "check_type": { "type": "string", "minLength": 1 }, "params": { "type": "object" } }
+            }
+          },
+
+          "dry_run_projection": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["projection_type", "summary"],
+            "properties": {
+              "projection_type": { "type": "string", "minLength": 1 },
+              "summary": { "type": "object" }
+            }
+          }
+        },
+
+        "allOf": [
+          {
+            "if": { "properties": { "reversible": { "const": true } }, "required": ["reversible"] },
+            "then": { "required": ["rollback_plan"] }
+          },
+          {
+            "if": { "properties": { "reversible": { "const": false } }, "required": ["reversible"] },
+            "then": {
+              "required": ["irreversible_flag"],
+              "properties": { "irreversible_flag": { "const": true } }
+            }
+          }
+        ]
+      }
+    },
+
+    "descriptive": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["authority"],
+      "properties": { "authority": { "const": "descriptive_non_authoritative" } }
+    }
+  }
+}

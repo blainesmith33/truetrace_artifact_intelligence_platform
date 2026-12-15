@@ -1,0 +1,76 @@
+{
+  "$id": "AletheiaForensis/RejectionRecordSchema:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RejectionRecordSchema:2",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version",
+    "plan_ref",
+    "policy_snapshot_id",
+    "evidence_snapshot_id",
+    "stop_state",
+    "reasons"
+  ],
+
+  "properties": {
+    "schema_version": { "const": "RejectionRecordSchema:2" },
+
+    "plan_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref_kind", "ref_value"],
+      "properties": {
+        "ref_kind": { "type": "string", "enum": ["plan_id", "plan_hash", "unhashed_candidate"] },
+        "ref_value": { "type": "string", "minLength": 1 }
+      }
+    },
+
+    "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "reasons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "path"],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "UNSUPPORTED_SCHEMA_VERSION",
+              "SCHEMA_INVALID",
+              "STOP_STATE_INVALID",
+              "SNAPSHOT_MISMATCH",
+              "PLAN_NOT_APPROVABLE",
+              "PLAN_ID_HASH_MISMATCH",
+              "DETERMINISM_ENVELOPE_MISSING",
+              "DETERMINISM_INPUTS_INVALID",
+              "ACTION_REVERSIBILITY_INVALID",
+              "AUTHORITATIVE_INPUT_VIOLATION",
+              "PLAN_REFERENCE_INVALID"
+            ]
+          },
+          "path": { "type": "string", "minLength": 1 },
+          "detail": { "type": "string" }
+        }
+      }
+    }
+  }
+}

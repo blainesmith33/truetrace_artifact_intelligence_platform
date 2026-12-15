@@ -1,0 +1,51 @@
+{
+  "$id": "AletheiaForensis/ApprovalRecordSchema:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ApprovalRecordSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_hash",
+    "policy_snapshot_id",
+    "evidence_snapshot_id",
+    "stop_state",
+    "approved_by"
+  ],
+  "properties": {
+    "schema_version": { "const": "ApprovalRecordSchema:1" },
+
+    "plan_hash": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "approved_by": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
