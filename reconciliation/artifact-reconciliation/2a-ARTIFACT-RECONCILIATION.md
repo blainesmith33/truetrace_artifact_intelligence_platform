@@ -42,3 +42,8 @@ No application source or test suite exists in the current canonical repository. 
 - Compare 2a's final locked spec with 2b and the cross-subsystem IdentityScope patch.
 - Resolve identity confidence and ID derivation versions.
 - Recover original source tree to determine which payloads landed and passed.
+
+
+## 2a artifact-only continuation — 2026-12-15
+
+137 raw nodes, 127 active ancestry nodes; 97/106 visible text bodies matched Markdown by trimmed containment. Nine unmatched assistant bodies preserved in `recovered_artifacts/697501c1-c6a8-832d-aede-e200e8431a13/schema-and-markdown-discrepancy-register.md` (1e675dd); newline normalization did not resolve discrepancies. All 69 extracted fenced bodies matched raw source. Four existing code/schema candidates contain declared bodies; locked spec body matches Markdown verbatim after outer trim. 31 user messages and eight alternate-branch text messages archived (57a9606); two other off-branch nodes non-text. Two PNG attachment leads recorded; filename/asset ID search in tracked tree returned no matches, bytes unavailable in reviewed sources. Four unwrapped JSON artifacts preserved (VS Code settings and schema payloads 38,39,43). Remaining: investigate nine Markdown differences, compare competing identity schema/spec versions without resolving design, and classify remaining non-fenced assistant artifacts. No runtime work. Resume 2a.
