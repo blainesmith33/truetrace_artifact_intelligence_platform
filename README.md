@@ -581,3 +581,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## INDEX-B understanding-first recovery — 2026-12-15
 
 104/104 active direct text bodies matched, 0 alternate texts. Recovered original ToolchainManifest and runner versions, actual runtime failures and scan start, configurable naming intent and corrected recovery handoffs, preserving timestamp and governance defects. See [INDEX-B reconciliation](recovered_artifacts/697e5b61-fdf8-8325-b025-e8c78470ea2c/understanding-first-reconciliation.md).
+
+## INDEX-C understanding-first recovery — 2026-12-15
+
+129/132 active direct text bodies matched, 2 alternate texts. Recovered original user intent, source and replacement variants, runtime audit, three raw-only operator messages, governance conflict, and handoff continuity. See [INDEX-C reconciliation](recovered_artifacts/697f88b6-f8e4-8327-9c2e-01ddef72d0c0/understanding-first-reconciliation.md).
