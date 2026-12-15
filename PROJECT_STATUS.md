@@ -290,3 +290,8 @@ Recovered 49 governance/specification-bearing messages (22 not fully contained i
 ## 3c governance-first recovery checkpoint — 2026-12-15
 
 27/27 visible text bodies matched Markdown; 27/27 fenced bodies matched raw by containment; five existing candidates matched. Seven additional archival files: incoming/outgoing locked handoffs, file-path operating rule, governing contracts and closure evidence, historical tree, initial persistence proposal and source reconciliation register (52771c9). User terminal evidence records 66 passed in 0.45s historically. Validator bypass concern retained without repair. Initial proposal is historical, not canonical. Original repository recovery and runtime tests outside scope. Bounded continuation complete; next 4a subject to tree confirmation.
+
+
+## 4a governance-first recovery checkpoint — 2026-12-15
+
+81 raw nodes, 75 active, 65/68 visible bodies matched Markdown by containment; 7/7 fenced bodies matched raw. Archived 45 active messages (25 not fully contained in previous design excerpts) and six alternate text messages. Preserved all three unmatched visible messages. Fourteen additional archival files include locked design specification, original user charter, abbreviated handoff charter, implementation handoff, user patches, four hardening contracts, two status versions and governance index (b08f028). Earlier report understated governing material. Historical versions remain independent; no new ratification, implementation or runtime work. Bounded continuation complete. Next: 4b.
