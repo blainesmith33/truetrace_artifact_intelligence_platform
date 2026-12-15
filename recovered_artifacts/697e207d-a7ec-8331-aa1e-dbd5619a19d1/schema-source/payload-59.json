@@ -1,0 +1,41 @@
+{
+  "$id": "aletheia-forensis/schemas/evidence_gap.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceGap",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "object_type",
+    "gap_id",
+    "stop_state",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "reason"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.0$" },
+    "object_type": { "type": "string", "const": "EvidenceGap" },
+
+    "gap_id": {
+      "type": "string",
+      "pattern": "^blake3:[a-f0-9]{64}$"
+    },
+
+    "stop_state": {
+      "type": "string",
+      "const": "HALT_STRUCTURAL"
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[a-f0-9]{64}$"
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[a-f0-9]{64}$"
+    },
+
+    "reason": { "type": "string", "minLength": 1 }
+  }
+}
