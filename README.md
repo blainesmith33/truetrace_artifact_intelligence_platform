@@ -269,3 +269,8 @@ All 48 raw JSON conversation exports have been structurally parsed, and 3,342 vi
 ## Artifact-level recovery checkpoint (2026-12-14)
 
 The first dependency slice, Subsystem 1 (conversations 1a–1c), has been reconciled at artifact level. Twenty-three standalone historical source, schema, test and handoff candidates were reconstructed with provenance. Version conflicts are documented, including PolicySnapshot persistence revisions, EvidenceObject schema and package-layout variants, schema locations, hash helper names and BLAKE3 identifier formatting. These files are preserved as historical candidates and are not represented as current implementation. See `reconciliation/artifact-reconciliation/`.
+
+
+## Artifact reconciliation — Subsystems 1–3
+
+The first three dependency domains now have artifact-level reconciliation records. Sixty-three standalone historical source, schema, test and specification candidates have been reconstructed with provenance. Important unresolved contract differences are documented rather than collapsed, including identity IDs, BLAKE3 formats, schema versions, PQ/EC behavior and QualityObject persistence validation. These historical files are not current source certification. See `reconciliation/artifact-reconciliation/`.
