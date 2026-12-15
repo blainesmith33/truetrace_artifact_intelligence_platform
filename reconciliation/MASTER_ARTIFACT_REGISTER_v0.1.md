@@ -156,3 +156,13 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - The user-provided 51-directory/322-file tree was captured before the runtime additions. No final tree was supplied after those additions.
 - Material gaps remain: ClaimSchema requires schema_version but the structural validator allowlist rejects it; schema validation is not wired into the structural validator; several artifact schemas omit required determinism/snapshot bindings; Claim omits fields from hardening Step 8; dependency and absence accounting are incomplete; final orchestrator does not enforce post-halt ordering or scope-sensitive propagation; terminal assembly ignores expected claim completeness; TerminationResult contains mutable dictionaries; and run_library does not demonstrate all runners are forced through termination.
 - Detailed record: reconciliation/artifact-reconciliation/6d-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 7a artifact-level recovery (2026-12-14)
+
+- Conversation 7a reviewed through the final user-confirmed freeze; source ID 697fa96f-8bb8-8332-9991-dc4ed26ee0ba.
+- Twelve assistant-issued full-file replacements extracted verbatim under reconciliation/artifact-reconciliation/7a-recovered/replacements/.
+- User-reported full repository pytest output reached 100%; final tree reports 51 directories and 328 files.
+- Confirmed implementation changes: toolchain_manifest_id propagation across ArchiveEntry, UnresolvedItemEntry, presentation rows, lists, CatalogOutput and NamingProposal; object-level stop-state validation; canonical tuple ordering; ArchiveEntry ID excludes metadata; five schemas and two tests updated.
+- Cross-chat gaps remain: naming.py does not implement all 6a naming hardening rules; 6a and 7a default profile vocabularies differ; runtime JSON Schema validation is not demonstrated; same v1 schema IDs were changed incompatibly; UnresolvedItemEntry allows RESOLVED; ArchiveEntry has no explicit stop_state; NamingProposal lacks complete schema/Safety binding; builder tuples remain input-order dependent; template/profile mismatch is not rejected; manifest ID is not resolved; metadata remains mutable.
+- Detailed record: reconciliation/artifact-reconciliation/7a-ARTIFACT-RECONCILIATION.md.
