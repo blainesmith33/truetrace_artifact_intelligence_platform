@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\brename\b|\brenaming\b|\brename_plan\b|\bproposed_name\b" src/aletheia_forensis

@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs "validate_artifact\(" src/aletheia_forensis

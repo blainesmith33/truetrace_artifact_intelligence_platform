@@ -1,0 +1,1 @@
+sed -n '1,120p' src/aletheia_forensis/termination/schemas/ClaimSchema_1.json

@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\bsubsystem\s*\d+[a-z]\b|\b\d+[a-z]\b" src/aletheia_forensis

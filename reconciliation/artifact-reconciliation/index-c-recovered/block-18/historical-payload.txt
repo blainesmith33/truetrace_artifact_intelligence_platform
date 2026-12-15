@@ -1,0 +1,2 @@
+rg -n --hidden --no-ignore-vcs -S "template|render|slug|canonical[_ ]name|rename_plan|naming_templates" src/aletheia_forensis \
+  | rg -v "src/aletheia_forensis/archive/"

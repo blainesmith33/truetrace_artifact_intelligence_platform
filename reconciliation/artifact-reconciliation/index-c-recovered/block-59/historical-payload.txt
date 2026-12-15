@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "apply_plan|execute_plan|executor|apply_rename|apply_move|os\.rename|Path\.rename|shutil\.move|unlink\(" src/aletheia_forensis

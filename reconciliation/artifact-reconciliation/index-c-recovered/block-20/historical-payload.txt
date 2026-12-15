@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\bchat\s*[a-z]\b|\b[a-z]:\s" src/aletheia_forensis

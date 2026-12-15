@@ -1,0 +1,118 @@
+src/aletheia_forensis
+├── core/
+│   ├── __init__.py
+│   ├── errors.py
+│   ├── invariants.py
+│   └── types.py
+│
+├── dev_smoke.py
+├── dev_smoke_quality.py
+│
+├── dupe_mislabel/
+│   ├── __init__.py
+│   ├── canonical.py
+│   ├── correction_plan.py
+│   ├── duplicate_cluster.py
+│   ├── duplicate_object.py
+│   ├── ids.py
+│   ├── identity_scope.py
+│   ├── mislabel_object.py
+│   ├── schemas/
+│   ├── validate.py
+│   └── tests/
+│
+├── evidence/
+│   ├── __init__.py
+│   ├── build.py
+│   ├── extractor.py
+│   ├── fingerprint.py
+│   ├── ids.py
+│   ├── object.py
+│   ├── snapshot.py
+│   ├── schemas/
+│   └── tests/
+│
+├── identity/
+│   ├── __init__.py
+│   ├── build.py
+│   ├── ids.py
+│   ├── object.py
+│   ├── schemas/
+│   └── tests/
+│
+├── ids/
+│   ├── __init__.py
+│   └── blake3_ids.py
+│
+├── policy/
+│   ├── __init__.py
+│   ├── snapshot.py
+│   ├── schemas/
+│   └── tests/
+│
+├── provenance/
+│   ├── __init__.py
+│   ├── determinism.py
+│   └── schemas/
+│
+├── quality/
+│   ├── __init__.py
+│   ├── build.py
+│   ├── compare.py
+│   ├── ids.py
+│   ├── object.py
+│   ├── schemas/
+│   ├── validate.py
+│   └── tests/
+│
+├── runners/
+│   ├── __init__.py
+│   ├── quality_snapshot.py
+│   └── scan_runner.py
+│
+├── schema/
+│   ├── __init__.py
+│   └── registry.py
+│
+├── storage/
+│   ├── __init__.py
+│   ├── persist.py
+│   └── write_once.py
+│
+├── termination/                     # 🔒 Subsystem 6 (LOCKED)
+│   ├── __init__.py
+│   ├── absence.py
+│   ├── admissibility.py
+│   ├── claims.py
+│   ├── dependencies.py
+│   ├── determinism.py
+│   ├── outcomes.py
+│   ├── propagate.py
+│   ├── scope.py
+│   ├── stop_states.py
+│   ├── terminal.py
+│   ├── validate.py
+│   ├── schemas/
+│   └── tests/
+│
+├── toolchain/                       # 🔒 Toolchain Manifest Infra
+│   ├── __init__.py
+│   ├── build.py
+│   ├── ids.py
+│   ├── manifest.py
+│   ├── persist.py
+│   ├── schemas/
+│   └── tests/
+│
+├── util/
+│   ├── __init__.py
+│   ├── canonical_json.py
+│   ├── clock.py
+│   └── hashing.py
+│
+├── run_library.py                   # Primary operational entrypoint
+│
+└── tests/
+    ├── test_determinism_envelope.py
+    ├── test_schema_enforcement.py
+    └── test_stop_state_algebra.py

@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\bnaming\b|\btemplate\b|\brender(er|ing)?\b|\bslug\b|\bcanonical[_ ]name\b" src/aletheia_forensis

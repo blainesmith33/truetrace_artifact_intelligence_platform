@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "from aletheia_forensis\.archive|import aletheia_forensis\.archive" src/aletheia_forensis/{evidence,identity,quality,dupe_mislabel,safety,termination}

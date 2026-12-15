@@ -1,0 +1,1 @@
+rg -n -S "def (render|build|assemble).*(name|naming|archive)|class .*Archive|ArchiveList|Catalog" src/aletheia_forensis/archive

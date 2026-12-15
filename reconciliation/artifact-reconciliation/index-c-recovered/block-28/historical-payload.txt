@@ -1,0 +1,3 @@
+sed -n '1,220p' src/aletheia_forensis/safety/evaluator_types.py
+sed -n '1,260p' src/aletheia_forensis/safety/evaluator.py
+sed -n '1,220p' src/aletheia_forensis/safety/rejection.py

@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "template|render|slug|canonical[_ ]name|filename|rename" src/aletheia_forensis/dupe_mislabel

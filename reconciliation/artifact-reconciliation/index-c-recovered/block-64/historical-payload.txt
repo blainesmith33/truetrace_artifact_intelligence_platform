@@ -1,0 +1,1 @@
+validate_schema_strict("<schema_key>", artifact_dict)

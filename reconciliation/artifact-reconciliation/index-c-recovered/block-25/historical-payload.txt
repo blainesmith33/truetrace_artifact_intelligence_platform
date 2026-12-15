@@ -1,0 +1,5 @@
+sed -n '1,220p' src/aletheia_forensis/archive/README.md
+sed -n '1,140p' src/aletheia_forensis/archive/__init__.py
+sed -n '1,220p' src/aletheia_forensis/archive/output.py
+sed -n '1,220p' src/aletheia_forensis/archive/assemble.py
+sed -n '1,220p' src/aletheia_forensis/archive/ids.py

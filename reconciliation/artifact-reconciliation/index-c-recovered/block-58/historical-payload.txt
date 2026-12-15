@@ -1,0 +1,2 @@
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.dev_smoke
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.dev_smoke_quality

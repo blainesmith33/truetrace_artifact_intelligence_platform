@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\(\s*[a-z]\s*\)" src/aletheia_forensis

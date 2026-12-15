@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "\b[0-9]+[a-z]\s*—|\b[0-9]+[a-z]\s*-|\b[0-9]+[a-z]\s*:" src/aletheia_forensis

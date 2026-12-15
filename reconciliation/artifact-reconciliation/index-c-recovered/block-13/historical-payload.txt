@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "target_(path|name)|destination|new_(name|path)|final_(name|path)|filename|filepath" src/aletheia_forensis/safety

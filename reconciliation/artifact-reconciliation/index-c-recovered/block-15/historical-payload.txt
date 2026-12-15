@@ -1,0 +1,1 @@
+rg -n --hidden --no-ignore-vcs -S "template|render|naming|filename|rename|destination|target_path" src/aletheia_forensis/termination

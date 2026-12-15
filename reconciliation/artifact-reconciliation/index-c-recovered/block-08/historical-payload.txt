@@ -1,0 +1,19 @@
+src/aletheia_forensis/archive/
+├── naming.py
+├── naming_templates.py
+├── naming_schemas.py
+├── assemble.py
+├── build.py
+├── output.py
+├── presentation.py
+├── schemas/
+│   ├── ArchiveEntrySchema_1.json
+│   ├── ArchiveListSchema_1.json
+│   ├── CatalogOutputSchema_1.json
+│   ├── UnresolvedItemEntrySchema_1.json
+│   └── UnresolvedListSchema_1.json
+├── ids.py
+└── tests/
+    ├── test_naming_renderer.py
+    ├── test_catalog_build.py
+    └── test_catalog_assemble.py

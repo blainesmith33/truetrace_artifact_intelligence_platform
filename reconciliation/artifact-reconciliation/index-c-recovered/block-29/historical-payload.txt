@@ -1,0 +1,6 @@
+===== FILE: src/aletheia_forensis/archive/README.md =====
+<sed output here>
+
+===== FILE: src/aletheia_forensis/archive/__init__.py =====
+<sed output here>
+...
