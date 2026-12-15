@@ -96,3 +96,10 @@ Conversation-level recovery is complete. Artifact-level recovery and raw JSON re
 - Total standalone candidates reconstructed in this first slice: 23. They remain historical candidates, not current canonical code.
 - Concrete conflicts recorded: `util/` vs `utils/`; storage import paths; `blake3_hex` helper naming; bare 64-hex vs `blake3:` identifiers; EvidenceObject package layout and schema path; multiple `snapshot_store.py` replacements.
 - The original working source tree is still required to determine which candidates actually landed and ran.
+
+
+## Dependency slice progress — Subsystems 1–3
+
+Artifact-level records now exist for 1a, 1b, 1c, 2a, 2b, 3a, 3b and 3c. Sixty-three standalone historical source/schema/test/spec candidates have been reconstructed with raw message provenance: 1b (11), 1c (12), 2a (5), 2b (11), 3b (19), 3c (5). 1a and 3a were primarily examples/design/handoff material and yielded no complete standalone file confidently extracted from those conversations alone.
+
+Key unresolved contracts include EvidenceObject schema and package-path evolution, BLAKE3 identifier formatting, IdentityObject/identity_id/identity_object_id semantics, UNKNOWN sentinel schema exclusivity, PQ monotonicity, PolicySnapshot-driven EC penalties, QualityObject canonical form, and QualityObject persistence's schema-validation fallback risk. See the individual records in `reconciliation/artifact-reconciliation/`.
