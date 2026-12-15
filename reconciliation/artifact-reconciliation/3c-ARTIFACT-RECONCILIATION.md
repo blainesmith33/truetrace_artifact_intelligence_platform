@@ -34,3 +34,8 @@ No source code or tests exist in the current TrueTrace repository. These artifac
 - Reconcile 3b QualityObject and EC implementations with 3c persistence.
 - Resolve schema-validator function naming/import and ensure validation cannot be silently skipped.
 - Recover original source tree and reproduce all tests.
+
+
+## 3c governance-first recovery checkpoint — 2026-12-15
+
+27/27 visible text bodies matched Markdown; 27/27 fenced bodies matched raw by containment; five existing candidates matched. Seven additional archival files: incoming/outgoing locked handoffs, file-path operating rule, governing contracts and closure evidence, historical tree, initial persistence proposal and source reconciliation register (52771c9). User terminal evidence records 66 passed in 0.45s historically. Validator bypass concern retained without repair. Initial proposal is historical, not canonical. Original repository recovery and runtime tests outside scope. Bounded continuation complete; next 4a subject to tree confirmation.
