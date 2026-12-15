@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "QualityObjectSchema:1",
+  "title": "QualityObjectSchema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "QualityObjectSchema:1"
+    },
+    "quality_object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pq": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ec": {
+      "type": "number"
+    },
+
+    "comparison_outcome": {
+      "type": ["string", "null"]
+    },
+
+    "safety_disposition": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "determinism_envelope": {
+      "type": "object"
+    },
+
+    "ec_penalties_applied": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "code": { "type": "string", "minLength": 1 },
+          "weight": { "type": "number" }
+        },
+        "required": ["code", "weight"]
+      }
+    },
+    "ec_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": [
+    "schema_version",
+    "quality_object_id",
+    "evidence_ids",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "pq",
+    "ec",
+    "comparison_outcome",
+    "safety_disposition",
+    "determinism_envelope"
+  ]
+}
