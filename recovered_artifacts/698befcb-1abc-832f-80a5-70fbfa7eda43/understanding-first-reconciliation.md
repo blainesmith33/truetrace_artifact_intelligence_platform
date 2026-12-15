@@ -1,0 +1,11 @@
+# 9k understanding-first reconciliation
+
+Historical source recovery, 2026-12-15. Raw: `TrueTrace/9k. AI Operator _ Library Doctor_698befcb-1abc-832f-80a5-70fbfa7eda43.raw.json` (blob `26889e38ec76564cc2e0e2a13cac34046911aca0`); Markdown blob `47fc6516c1b69c8e13ffe17b3f767a31477f16e6`. Historical evidence only, not new authorization or runtime certification.
+
+- 137 raw nodes; 137 active-chain nodes; 104/104 direct text bodies match Markdown; 0 alternate texts preserved. Prior source recovery: [artifact reconciliation](../../reconciliation/artifact-reconciliation/9k-ARTIFACT-RECONCILIATION.md).
+- Original user required concise description before command, no silent code. Actual final tree 138 dirs/522 files. User historical terminal found no package __main__.py and run_library silent exit. Proposed CLI shim not proven installed; still missing integrated pipeline.
+- Five complete printed JSON payloads preserved separately under terminal-json/ (exact display slices parsed, not claimed actual disk bytes/line endings): message 8 sentinel persisted dry run, 10 sentinel persisted correction plan, 44 empty plan stdout, 54 empty plan dry-run stdout RESOLVED, 84 same dry-run ID BLOCKED_HUMAN persisted. The latter two reveal identical artifact_id a9f0456... but distinct stop_state and timestamps (03:10:09Z vs 03:17:27Z); preserve each as distinct historical version rather than overwrite. This directly corroborates previous Safety identity mismatch.
+- Historical runner removed all-zero target and correctly represented empty plan_items. However, no valid items may arise from incomplete/corrupt evidence; no-op must not silently become a conclusive absence of issues. Safety dry-run named upstream plan ID as NO_OP target, not a file. Approval request still written despite false eligibility; not proof of governed authorization.
+- Two full displayed test runs reach 100%. Historical six stale sentinel-containing artifact deletions recorded (not reenacted). Two deleted payloads recovered directly above. Later narrow directory search found no sentinel; other zero provenance sentinel fields remain. No real actionable correction or model inference established. Next: 9l.
+
+Exhaustive source repair and runtime replay reserved for Codex.

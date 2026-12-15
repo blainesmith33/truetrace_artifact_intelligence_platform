@@ -1,0 +1,16 @@
+{
+  "schema_version": "CorrectionPlanSchema:1",
+  "policy_snapshot_id": "blake3:9c8a95705f236e7d12128d184db454537fd11f1694c0ddc0d1d671b54ee282e1",
+  "evidence_snapshot_ids": [
+    "blake3:3d4f71526b47e78576376c54d2b0078a03fbcc0ba07cd246d24d02229060c954"
+  ],
+  "toolchain_manifest_id": "blake3:92d7377d6ca756fc1f4c846bb459b1d9398f53e206288d45288eee0a0ce70bbe",
+  "created_timestamp_utc": "2026-02-11T03:06:54Z",
+  "dry_run_only": true,
+  "requires_subsystem5_approval": true,
+  "reversibility_statement": "NO_OP_NO_TIER1_DUPLICATES_DETECTED",
+  "plan_items": [],
+  "stop_state": "RESOLVED",
+  "plan_hash": "blake3:e7e4d926d4fa64245d66d85666be1dc06fe35556e4efcbb6297b630f3d2093c6",
+  "plan_id": "blake3:e7e4d926d4fa64245d66d85666be1dc06fe35556e4efcbb6297b630f3d2093c6"
+}

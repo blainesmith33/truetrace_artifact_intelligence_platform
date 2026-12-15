@@ -1,0 +1,34 @@
+{
+  "approval_request_allowed": false,
+  "artifact_id": "blake3:66e3bea3c7864e4448c0a3691cf9e5bc33b9eef288eaec8444498991c0f39b94",
+  "artifact_type": "DryRunReport",
+  "cannot_happen": [],
+  "created_utc": "2026-02-11T02:49:33Z",
+  "evidence_snapshot_id": "blake3:3d4f71526b47e78576376c54d2b0078a03fbcc0ba07cd246d24d02229060c954",
+  "explanation": "Safety dry-run report derived from correction plan (no execution performed).",
+  "inputs": {
+    "plan_ids": [
+      "blake3:ab753515e62b8292c24f4874ea10ecad908ff37795266471815ab006ca8a0d7f"
+    ],
+    "upstream_object_ids": [
+      "blake3:ab753515e62b8292c24f4874ea10ecad908ff37795266471815ab006ca8a0d7f"
+    ]
+  },
+  "policy_snapshot_id": "blake3:9c8a95705f236e7d12128d184db454537fd11f1694c0ddc0d1d671b54ee282e1",
+  "schema_version": "SafetyDryRunReportSchema:1",
+  "stop_state": "BLOCKED_HUMAN",
+  "toolchain_manifest_id": "blake3:92d7377d6ca756fc1f4c846bb459b1d9398f53e206288d45288eee0a0ce70bbe",
+  "would_happen": [
+    {
+      "action": "MARK_REDUNDANT",
+      "notes": "DRY_RUN_ONLY",
+      "reversible": true,
+      "target_ids": [
+        "blake3:0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  ],
+  "would_not_happen": [
+    "NO_FILES_MODIFIED_DRY_RUN_ONLY"
+  ]
+}

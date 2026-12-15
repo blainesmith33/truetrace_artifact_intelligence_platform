@@ -1,0 +1,38 @@
+{
+  "created_timestamp_utc": "2026-02-11T01:05:56Z",
+  "dry_run_only": true,
+  "evidence_snapshot_ids": [
+    "blake3:3d4f71526b47e78576376c54d2b0078a03fbcc0ba07cd246d24d02229060c954"
+  ],
+  "plan_hash": "blake3:ab753515e62b8292c24f4874ea10ecad908ff37795266471815ab006ca8a0d7f",
+  "plan_id": "blake3:ab753515e62b8292c24f4874ea10ecad908ff37795266471815ab006ca8a0d7f",
+  "plan_items": [
+    {
+      "action_type": "MARK_REDUNDANT",
+      "collision_check": {
+        "collision_detected": false,
+        "details": "NOT_PERFORMED_DRY_RUN_ONLY",
+        "performed": false
+      },
+      "item_id": "blake3:b19623ed9e3e64faf470519bb76f46ab2ef2509a56d41cc7dbc71a98d5bc02e2",
+      "justification": {
+        "duplicate_object_ids": [],
+        "evidence_ids": [
+          "blake3:3d4f71526b47e78576376c54d2b0078a03fbcc0ba07cd246d24d02229060c954"
+        ],
+        "mislabel_object_ids": []
+      },
+      "preconditions": [
+        "NO_DUPLICATES_DETECTED"
+      ],
+      "reversal_recipe": "REVERSE_BY_RESTORING_PREVIOUS_PATH_AND_NAME",
+      "target_file_id": "blake3:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "policy_snapshot_id": "blake3:9c8a95705f236e7d12128d184db454537fd11f1694c0ddc0d1d671b54ee282e1",
+  "requires_subsystem5_approval": true,
+  "reversibility_statement": "NO_OP_NO_TIER1_DUPLICATES_DETECTED",
+  "schema_version": "CorrectionPlanSchema:1",
+  "stop_state": "RESOLVED",
+  "toolchain_manifest_id": "blake3:92d7377d6ca756fc1f4c846bb459b1d9398f53e206288d45288eee0a0ce70bbe"
+}

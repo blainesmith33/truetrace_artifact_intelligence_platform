@@ -541,3 +541,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9j understanding-first recovery — 2026-12-15
 
 97/97 active direct text bodies matched, 1 alternate texts. Recovered complete printed DoctorReport and three EvidenceObject JSON payloads, actual final 138/521 tree, synthetic toolchain provenance and Safety bridge concerns. Historical outputs support artifacts, not real correction or approval integrity. Next: 9k. See [9j reconciliation](recovered_artifacts/698bd846-c1cc-8333-9f84-7c12e700cb8b/understanding-first-reconciliation.md).
+
+## 9k understanding-first recovery — 2026-12-15
+
+104/104 active direct text bodies matched, 0 alternate texts. Five complete historical JSON payloads restored, including deleted sentinel plan/report and conflicting RESOLVED vs BLOCKED_HUMAN reports under the same ID. Empty plans removed fake target but approval request still emitted with false eligibility. Actual 138/522 tree and missing integrated CLI preserved. Next: 9l. See [9k reconciliation](recovered_artifacts/698befcb-1abc-832f-80a5-70fbfa7eda43/understanding-first-reconciliation.md).
