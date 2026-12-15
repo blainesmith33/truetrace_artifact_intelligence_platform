@@ -112,3 +112,24 @@ Prepared 2026-12-14. Working reconciliation record; not final adjudication.
 | CON-076 | Authorization | No approval request or authenticated approval in final evaluator | Verify later approval and execution integration | Open |
 | CON-077 | Snapshot binding | Identifier equality does not verify snapshot content | Resolve and verify immutable snapshot content | Open |
 | CON-078 | Core lock | Historical passing tests and lock do not establish full conformance | Reconstruct and reproduce test suite | Open |
+
+## Subsystem 8 consolidated recovery — 2026-12-15
+
+All four active-branch conversations have targeted artifact recovery: 8a: 9, 8b: 50, 8c: 39, 8d: 7; 105 files including indexes and duplicate report text, not unique executable artifacts. 8a is design-only; 8b supplies schemas, builders, validators, explanation adapters, optional post-termination wrapper and CLI; 8c adds retrieval excerpt hash verification, explicit ID mapping, byte/file checks, schema pins and loader isolation; 8d adds static advisory-side import allowlist and relative escape checks. Historical advisory tests progress from 14 to 54 passing; full-suite completion is reported, not independently reproduced. The 57-directory/382-file historical tree count is repeated after additions and is not a verified fresh inventory.
+
+The advisory implementation is historically non-authoritative and disabled by default, but static import tests and limited wrapper fixtures do not prove universal inertness. Remaining gaps include standalone packet ID/language checks, caller-supplied snapshot binding, exception isolation, JSON duplicate keys/nonstandard constants, file read races and size limits, runtime schema pin checks, root-level/dynamic/transitive import bypasses, and missing live model/retrieval/cache/LoRA integration. 8d handoff explicitly defers the AI Doctor, local AI correction-plan producer and unified operational loop to Subsystem 9. Historical locks are preserved, not newly ratified.
+
+Targeted artifact-level coverage is 25/48 conversations (52.08%); next 9a. Raw JSON equivalence, canonical source reconstruction and runtime verification remain pending.
+
+See [consolidated reconciliation](artifact-reconciliation/SUBSYSTEM-8-CONSOLIDATED.md).
+
+| ID | Topic | Finding | Required resolution | Status |
+|---|---|---|---|---|
+| CON-079 | Packet validation | Standalone validator omits ID recomputation and language guard | Unify acceptance paths | Open |
+| CON-080 | Retrieval integrity | 8c adds excerpt hash and optional ID checks; CLI enforces mapping | Verify all acceptance paths and source provenance | Historical correction preserved |
+| CON-081 | CLI input safety | JSON duplicate keys/constants, stat/open race, unbounded read and error handling gaps | Harden parser, file descriptor checks and error contract | Open |
+| CON-082 | Schema governance | Historical pins tested, not checked by runtime loader | Reproduce pins and enforce intended runtime policy | Open |
+| CON-083 | Import isolation | Root-level from-import, dynamic/transitive imports and vacuous scans | Add negative fixtures and enforce dependency boundary | Open |
+| CON-084 | Runtime inertness | Limited fixture and caller-supplied bindings; advisory exceptions can block return | Verify bindings and failure isolation across pipeline | Open |
+| CON-085 | AI integration | No live model, retrieval cache or LoRA demonstrated | Reconcile later operational implementation | Open |
+| CON-086 | Historical lock and inventory | Repeated tree count and passing tests do not prove full conformance | Reconstruct and replay | Open |
