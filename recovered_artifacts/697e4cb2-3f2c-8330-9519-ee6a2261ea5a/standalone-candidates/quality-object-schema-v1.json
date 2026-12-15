@@ -1,0 +1,79 @@
+# Historical standalone artifact — src/aletheia_forensis/quality/quality_object_schema_v1.json
+
+Conversation: 3b (697e4cb2-3f2c-8330-9519-ee6a2261ea5a)
+Raw JSON message ID: 0ed1ade2-8e82-4791-9fe7-d30720594193
+Payload ordinal: 3
+Original path: src/aletheia_forensis/quality/quality_object_schema_v1.json
+
+Versioned historical candidate. Preserve separately; not current canonical implementation and not executed in this repository.
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "QualityObjectSchema:1",
+  "title": "QualityObjectSchema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "quality_object_id",
+    "evidence_ids",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "pq",
+    "ec",
+    "comparison_outcome",
+    "safety_disposition",
+    "determinism_envelope"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "QualityObjectSchema:1"
+    },
+    "quality_object_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^blake3:[0-9a-f]{64}$"
+      }
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+    "pq": {
+      "type": "string",
+      "enum": ["HIGH", "MEDIUM", "LOW", "UNKNOWN"]
+    },
+    "ec": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "comparison_outcome": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "string",
+          "enum": ["WINNER", "LOSER", "INDISTINGUISHABLE", "UNKNOWN"]
+        }
+      ]
+    },
+    "safety_disposition": {
+      "type": "string",
+      "enum": ["SAFE_FOR_ACTION", "REQUIRES_ESCALATION"]
+    },
+    "determinism_envelope": {
+      "type": "object"
+    }
+  }
+}
