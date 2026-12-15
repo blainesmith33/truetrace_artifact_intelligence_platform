@@ -1,0 +1,11 @@
+{
+  "evidence_object_id": "blake3:e6915e4d3349f78d7bf7bf8c97d93282fa929e9b16eb5801626b08a8ddb11eaa",
+  "evidence_snapshot_id": "blake3:9508aea26d0f15d7a233045a15e44eecff85c97fe4f2d560e92e18f26bde4e2c",
+  "extractor_binary_hash": "blake3:0000000000000000000000000000000000000000000000000000000000000000",
+  "extractor_config_hash": "blake3:48df847fbc405837cf99c7b77e87d45f6653ac6d56b993ca9ffcd7068c5e985c",
+  "file_hash": "blake3:552ccac01cff936593697d6dd6ff085be8faaedf7bf41d6e5b91c76347ccda42",
+  "file_size": 365248754,
+  "object_type": "EvidenceObject",
+  "policy_snapshot_id": "blake3:f1c7d92ea2bed9a4c4a3e36d62786a459a86b381c89cf596c7815998b8bbf4bf",
+  "schema_version": "1.0"
+}

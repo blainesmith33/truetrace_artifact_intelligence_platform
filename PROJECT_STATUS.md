@@ -451,3 +451,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9o understanding-first recovery — 2026-12-15
 
 106/106 active direct text bodies matched, 2 alternate texts. Recovered real full-library diagnostic scan, harness failure and correction, output provenance, heuristic limits, user mission, and original v4 operating contract/handoff. See [9o reconciliation](recovered_artifacts/698d429b-428c-8331-97ad-3684c255f9c8/understanding-first-reconciliation.md).
+
+## 9p understanding-first recovery — 2026-12-15
+
+135/135 active direct text bodies matched, 2 alternate texts. Recovered final report interpretation, verified stop-state counts, evidence-reference overlap, user grouping and quality requirements, usability and unsafe historical heuristic handling; no formal seal established. See [9p reconciliation](recovered_artifacts/698e5ff7-6b8c-8332-ba37-5df3b49ac3a8/understanding-first-reconciliation.md).
