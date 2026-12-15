@@ -164,3 +164,28 @@ See [consolidated reconciliation](artifact-reconciliation/SUBSYSTEM-9-CONSOLIDAT
 | CON-099 | Governance drift | Filename-based quarantine bypasses Safety | Preserve unsafe experiments without execution | Open |
 | CON-100 | AI and sealing | No live inference or formal seal established | Verify implementation before ratification | Open |
 | CON-101 | Provenance | Synthetic manifests, schema evolution, missing persisted bytes | Verify provenance and compatibility | Open |
+
+
+## Final targeted historical recovery checkpoint — 2026-12-15
+
+All 48 conversations (43 subsystem, four index, one analysis) have undergone targeted artifact recovery. This is 100% conversation coverage, not certification of every source line, historical attachment, executable artifact or runtime behavior. Git tree at 29bdcbd09be894d50c8151d3fc32b91b60e4f6fe contains 48 Markdown and 48 raw JSON exports, 1394 files under artifact-reconciliation (including reports, repeated historical versions and context archives), and 1810 total tracked blobs. Counts are files, not unique executable artifacts. Existing files from earlier recovery passes were retained.
+
+TrueTrace is the current broad artifact-intelligence identity; historical DMIPI, DAMVP and Aletheia Forensis remain provenance. Digital media is the initial historical implementation; other artifact domains are planned. No original repository exists; recovered source is historical, not an installed canonical application.
+
+Subsystem 10a alone lacks a finalized spec; Index D supplies later FastAPI MVP and 10b handoff declaring lock, but no implementation. Subsystem 11 has a historical conceptual freeze, pseudo-schemas and unresolved binding, approval and rendering contracts. Index A recovers foundational contracts/governance, B toolchain and runner versions, C operational audit and source excerpts, D Web UX and naming history, and Project Analysis the TrueTrace transition. Historical generated README bytes are not embedded in the final export.
+
+Remaining phase: reconcile raw JSON/message equivalence and historical attachment bytes, select source versions with explicit conflict decisions, reconstruct canonical package and tests, verify governance and runtime independently. Do not execute historical mutation commands or claim full-library correction, production readiness or broader artifact-domain implementation. Historical 7.8 TB diagnosis and test-media quarantine remain reported evidence, not replayed results.
+
+See [final recovery inventory](artifact-reconciliation/FINAL-TARGETED-RECOVERY.md) for exact pre-consolidation paths and blob IDs. This checkpoint supersedes earlier progress figures, not historical records.
+
+| ID | Topic | Gap | Required resolution | Status |
+|---|---|---|---|---|
+| CON-102 | Web UX lock | 10a incomplete, Index D later lock claim | Reconcile spec and handoff | Open |
+| CON-103 | Web UX security | Localhost/no-auth and arbitrary locators | Define containment, authorization and runner isolation | Open |
+| CON-104 | Editing contracts | Pseudo-schemas omit later governance | Merge explicitly approved contracts | Open |
+| CON-105 | Editing lifecycle | Approval ordering and output checksum undefined | Define reproducible render and authorization lifecycle | Open |
+| CON-106 | Editing segregation | Reassessment and canonical exclusion tension | Define separate derivative evaluation | Open |
+| CON-107 | Manifest identity | Timestamp collision and synthetic tool provenance | Verify manifest core and actual binaries | Open |
+| CON-108 | Runner integration | Dynamic binding omission and mutable run index | Explicit interfaces and immutable persistence | Open |
+| CON-109 | Historical attachments | Generated README bytes absent from export | Recover original attachment if available | Open |
+| CON-110 | Scope evolution | Media implementation versus broader artifact ambitions | Keep implementation claims domain-specific | Open |

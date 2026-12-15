@@ -224,3 +224,16 @@ Critical open gaps: evidence coverage and occurrence identity, quality ranking, 
 Current targeted recovery checkpoint: 41/48 (85.42%), seven remaining: 10a, 11a, four index conversations and one analysis conversation. Next 10a. This supersedes older progress checkpoints, not historical records.
 
 See [consolidated reconciliation](reconciliation/artifact-reconciliation/SUBSYSTEM-9-CONSOLIDATED.md).
+
+
+## Final targeted historical recovery checkpoint — 2026-12-15
+
+All 48 conversations (43 subsystem, four index, one analysis) have undergone targeted artifact recovery. This is 100% conversation coverage, not certification of every source line, historical attachment, executable artifact or runtime behavior. Git tree at 29bdcbd09be894d50c8151d3fc32b91b60e4f6fe contains 48 Markdown and 48 raw JSON exports, 1394 files under artifact-reconciliation (including reports, repeated historical versions and context archives), and 1810 total tracked blobs. Counts are files, not unique executable artifacts. Existing files from earlier recovery passes were retained.
+
+TrueTrace is the current broad artifact-intelligence identity; historical DMIPI, DAMVP and Aletheia Forensis remain provenance. Digital media is the initial historical implementation; other artifact domains are planned. No original repository exists; recovered source is historical, not an installed canonical application.
+
+Subsystem 10a alone lacks a finalized spec; Index D supplies later FastAPI MVP and 10b handoff declaring lock, but no implementation. Subsystem 11 has a historical conceptual freeze, pseudo-schemas and unresolved binding, approval and rendering contracts. Index A recovers foundational contracts/governance, B toolchain and runner versions, C operational audit and source excerpts, D Web UX and naming history, and Project Analysis the TrueTrace transition. Historical generated README bytes are not embedded in the final export.
+
+Remaining phase: reconcile raw JSON/message equivalence and historical attachment bytes, select source versions with explicit conflict decisions, reconstruct canonical package and tests, verify governance and runtime independently. Do not execute historical mutation commands or claim full-library correction, production readiness or broader artifact-domain implementation. Historical 7.8 TB diagnosis and test-media quarantine remain reported evidence, not replayed results.
+
+See [final recovery inventory](reconciliation/artifact-reconciliation/FINAL-TARGETED-RECOVERY.md) for exact pre-consolidation paths and blob IDs. This checkpoint supersedes earlier progress figures, not historical records.
