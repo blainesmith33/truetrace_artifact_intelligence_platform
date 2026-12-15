@@ -430,3 +430,8 @@ Four governing/evidence archives preserved under `recovered_artifacts/697eb8ab-b
 ## 5c understanding-first recovery — 2026-12-15
 
 Three significant archives preserved under `recovered_artifacts/697ef601-3e14-8330-baf9-4243d6940454/`: nine safety boundary/artifact specification steps, original charter and final handoff variants, and original final source tree (41 directories, 234 files). Scope-lock digests bind proposed actions and non-actions; safety artifacts separate plans, reports, approval requests/records, stops and rejections. Existing 37 recovered implementation payloads remain intact. Historical green-test claims not independently supported by user terminal pass output located in this review; earlier findings on incomplete plan hash recomputation, report builders versus simulation, timestamp-sensitive IDs and execution authority retained. No redesign or runtime work. Next: 5d — Safety Evaluator & Orchestration Layer.
+
+
+## 5d understanding-first recovery — 2026-12-15
+
+Four historical archives preserved under `recovered_artifacts/697f02cc-def0-832d-9fb8-83cbdcda159d/`: incoming charter/evaluator contract, source tree and safety subtree, user source contract evidence, final status and 5e handoff. Evaluator is intended to select dry-run/approval request, stop or rejection from authoritative upstream inputs, never execute or mutate. Actual recovered final evaluator handles IDs-only plans and snapshot identifier consistency, returns UNKNOWN_PENDING for valid plans with no approval request, and does not resolve actions. Historical test failures and schema alignment gaps explicitly delegated to 5e. Earlier 32 payloads preserved; no green baseline or runtime certification. Next: 5e — Safety Evaluator Alignment & Test Repair.
