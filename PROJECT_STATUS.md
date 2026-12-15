@@ -399,3 +399,7 @@ See [9a reconciliation](recovered_artifacts/697fec86-4854-8327-a849-cd8f77356e01
 ## 9b understanding-first recovery — 2026-12-15
 
 Recovered user-supplied source snapshots, charter/tree, explicit live regression requirement, terminal evidence and alternate branches (67/67 active direct text bodies matched, six alternate texts). The four-file run detected the exact duplicate but missed the different-size encodes; final runtime candidate run was pending, not passed. See [9b reconciliation](recovered_artifacts/69812eb7-8824-8331-8fc7-bac55e04638a/understanding-first-reconciliation.md). Next: 9c.
+
+## 9c understanding-first recovery — 2026-12-15
+
+Preserved user source/tree (63 directories, 424 files), regression outputs, workflow, handoff and eight alternate text messages; 59/59 active text bodies matched. Live two-finding result verified, but subsequent two-file run ended AssertionError. Corrected earlier overstatement: NO_ISSUES_DETECTED was predicted, not terminal-verified in active chain. Misnamed episode still pending a live result. See [9c reconciliation](recovered_artifacts/698142ae-1348-8325-a8dc-ec2072d57b46/understanding-first-reconciliation.md). Next: 9d.
