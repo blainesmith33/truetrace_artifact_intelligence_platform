@@ -423,3 +423,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9h understanding-first recovery — 2026-12-15
 
 112/112 active direct text bodies matched, 0 alternate texts. Recovered 130/486 tree, explicit user charter, observed 3 quality objects initially EC 1.0/PQ UNKNOWN then EC 0.4/PQ UNKNOWN, real filesystem colon incompatibility and encoded IDs. Full and targeted historical tests reached 100%; dedicated filename/ID invariant pending. Next: 9i. See [9h reconciliation](recovered_artifacts/698a9243-9d74-8330-a70b-6dc0acc0fe6a/understanding-first-reconciliation.md).
+
+## 9i understanding-first recovery — 2026-12-15
+
+208/208 active direct text bodies matched, 7 alternate texts. Recovered actual test BLAKE3 and session log, user charter and source inventory, dummy correction plan and dry-run outputs, actual sharded EvidenceObject discovery. Local tree was not Git-managed historically; approval blocked only on dummy dry-run, not validated real remediation. Next: 9j. See [9i reconciliation](recovered_artifacts/698bbd17-9fe0-8328-9a1c-8c1ccb6c8924/understanding-first-reconciliation.md).

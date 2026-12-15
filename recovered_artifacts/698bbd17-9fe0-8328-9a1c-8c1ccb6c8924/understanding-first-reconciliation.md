@@ -1,0 +1,12 @@
+# 9i understanding-first reconciliation
+
+Historical source recovery, 2026-12-15. Raw: `TrueTrace/9i. AI Operator _ Library Doctor_698bbd17-9fe0-8328-9a1c-8c1ccb6c8924.raw.json` (blob `17d340c1ffafed6b17bfe215d24f9b1241fdaa5d`); Markdown blob `7ffea1f3fd3c8173d45a06c4be4340eccc2d2922`. Historical evidence only, not new authorization or runtime certification.
+
+- 254 raw nodes; 246 active-chain nodes; 208/208 direct text bodies match Markdown; 7 alternate texts preserved. Prior source recovery: [artifact reconciliation](../../reconciliation/artifact-reconciliation/9i-ARTIFACT-RECONCILIATION.md).
+- User required brief intent before each runnable step, not silence or repeated scope explanations. Explicit user project charter was included in tree paste; subsequent handoff nevertheless marks charter UNKNOWN. Preserve both sources and contradiction.
+- Option B invariant test was added and user displayed full pytest progress reaching 100%. Local directory was NOT a Git repository (git status fatal); user recorded file BLAKE3 91eabcbdcf16118903a25fec8fd5dc545332964c6c62e32e1fffd347b298e6e5 and timestamped session log, not proof only one file changed. Test used stub; real object/concurrent integrity not covered.
+- Earlier output had MARK_REDUNDANT actions with no duplicate justification; later plans emitted dummy all-zero target_file_id with NO_DUPLICATES_DETECTED and RESOLVED. Dry-run artifact showed approval_request_allowed=false and no mutation, but flag itself blocks approval, not independent real target validation. Persisted dummy plan/report is not meaningful real remediation. No evidence local AI running despite assistant claiming it after dev harness output.
+- Actual EvidenceObjects sharded under objects/blake3/bl/; flat-glob misses them. Actual header schema 1.0 has file_hash, no path or occurrence ID. Synthetic zero extractor_binary_hash found in printed QualityObject; not validated extractor provenance. Content-hash endpoints cannot identify individual identical-copy locations. Earlier discovered recursive scan followed by regression to flat glob remains unresolved. No defensible best-copy ranking, mislabel identity, approved live apply or local inference.
+- Actual terminal JSON outputs and source variants preserved; no invented artifact bytes. Prior conceptual gaps in Safety bridge and recursive evidence discovery remain, rather than declaring end-to-end completion from dummy plan. Next: 9j.
+
+Exhaustive source repair and runtime replay reserved for Codex.
