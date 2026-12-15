@@ -8,7 +8,7 @@ TrueTrace treats every conclusion as a claim that must be supported by observabl
 
 The platform began with the practical problem of analyzing a large digital movie library: identifying mislabeled files, distinguishing separate cuts, detecting duplicates, comparing versions, and producing safe correction plans. Its architecture is now being generalized for a much broader range of artifacts.
 
-> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. Selected passages from 41 conversations (subsystems 1–9) have been reviewed; seven conversations and the raw JSON remain unreconciled.
+> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. All 48 Markdown conversations have been retrieved and individually described through selective inspection (351,022 source lines; 13,013,386 characters retrieved). Raw JSON, exhaustive payload extraction and source-version reconciliation remain outstanding.
 
 ## Why TrueTrace exists
 
@@ -143,9 +143,15 @@ Advisory intelligence cannot:
 
 This makes AI useful without allowing it to become an untraceable source of truth.
 
+## Historical identity and mission
+
+The project originated as Aletheia Forensis — The Reel Forensics Engine. Project Index d records DMIPI (Digital Media Integrity Processing Infra) and the explicitly accepted successor DAMVP (Deterministic AI Media Validation Platform), retaining Aletheia Forensis as codename. Its recorded mission was: “To deterministically analyze, validate, and enforce the truth, quality, and correctness of digital media through evidence-based, auditable processes under strict human oversight.” The later Project Analysis explored AAIP before the current TrueTrace Artifact Intelligence Platform (TTAIP) identity. Historical names and charter versions must be preserved rather than retroactively rewritten.
+
+The expanded historical charter explicitly requires correction, not diagnosis alone: analyze, diagnose, propose, approve, correct. TrueTrace generalizes that objective to artifact domains while preserving evidence-bound authority and explicit human approval.
+
 ## Historical architecture and implementation
 
-The original Aletheia Forensis (Reel Forensics Engine) development history establishes nine reviewed subsystems. Their contracts and historical implementations form the basis of TrueTrace; the following is not a certification of current source availability.
+The original Aletheia Forensis (Reel Forensics Engine) development history establishes eleven reviewed subsystems. Their contracts and historical implementations form the basis of TrueTrace; the following is not a certification of current source availability.
 
 | Subsystem | Historical implementation and remaining limitations |
 | --- | --- |
@@ -158,8 +164,18 @@ The original Aletheia Forensis (Reel Forensics Engine) development history estab
 | 7. Naming Conventions & Presentation | Deterministic naming templates, presentation profiles, sanitization and toolchain references; historical schema compatibility requires review. |
 | 8. Advisory Intelligence | AdvisoryPacket and RetrievalSet contracts, validation and import-boundary tests; actual local model integration not established in reviewed history. |
 | 9. AI Operator / Library Doctor | Real media scanning, DoctorReports, physical occurrence indexing, correction planning and partial corrective execution; unified governed lifecycle and production closure remain unverified. |
+| 10. Web UX Shell & Local AI Interface | Detailed read-only console specification and proposed FastAPI implementation handoff; no working service established. |
+| 11. Content Filtering & Editing | Historical design exploration; operational implementation and distribution authorization not established. |
 
 Content identity and physical occurrence identity are distinct: identical bytes can exist at multiple paths, and a corrective operation must identify the specific occurrence it targets. Factual conclusions and permission to act are also separate. A valid finding does not itself authorize a filesystem change.
+
+## Cross-cutting infrastructure and integration history
+
+Project Index b contains recoverable ToolchainManifest source, shared hashing utilities, three dedicated test modules (six historical tests passed), and multiple versions of an operational library runner. Later Project Index d records a termination-only `run_library` accepting evaluated claims, no CLI help, no identified filesystem executor and no identified archive runtime wiring at that checkpoint. These are different historical states, not simultaneous capabilities. Recover and compare runner versions before selecting a canonical implementation.
+
+Project Index c records naming-authority audits, archive and termination replacement payloads, and the distinction between advisory intelligence, deterministic forensic authority and approved actuation. Local model inference, tool calling and retrieval integration remain unverified as an operational AI system.
+
+The historical Web UX specification uses `PROJECT_ROOT/evidence_store/` with `objects/blake3/`, `artifacts/blake3/`, `snapshots/blake3/` and `locks/`. It proposes read-only artifact browsing, explicit runner invocation, quality and catalog views, and non-authoritative advisory explanations. FastAPI was proposed in a handoff, not demonstrated or explicitly selected by the user. The original read-only UI contract must not be silently extended into an execution interface.
 
 ## Historical real-world validation
 
@@ -195,13 +211,13 @@ TrueTrace is under active development. It has a substantial historical media-dom
 | Advisory AI and retrieval | Foundational contracts and boundaries implemented; local inference integration unverified |
 | Canonical repository consolidation | Documentation and historical exports present; application source and tests pending |
 | Generalized multi-domain artifact model | Architectural direction; additional domain implementations unverified |
-| Web interface, controlled transformation and deployment | Pending verification, including review of remaining historical conversations |
+| Web interface, controlled transformation and deployment | Web console design and filtering concepts recovered; implementation and deployment unverified |
 
 Historical passing tests include both subsystem-specific and cumulative suites; they are not additive. Complete test discovery, regression reproduction and current source availability must be established before historical completion declarations are treated as current guarantees. See [PROJECT_STATUS.md](PROJECT_STATUS.md) for reconciliation scope and outstanding work.
 
 ## Development priorities
 
-1. Review the remaining seven conversations and reconcile Markdown with raw JSON and other historical evidence.
+1. Reconcile the 48 reviewed Markdown exports with their raw JSON counterparts and other historical evidence.
 2. Recover and preserve historical specifications, source versions, schemas, tests, execution records and generated artifacts without discarding superseded versions.
 3. Consolidate the existing implementation into this canonical repository and reconcile conflicting contracts, locks and completion claims.
 4. Establish complete test discovery and reproduce the automated regression suite.
