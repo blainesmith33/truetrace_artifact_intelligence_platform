@@ -370,3 +370,8 @@ Subsystem 10a alone lacks a finalized spec; Index D supplies later FastAPI MVP a
 Remaining phase: reconcile raw JSON/message equivalence and historical attachment bytes, select source versions with explicit conflict decisions, reconstruct canonical package and tests, verify governance and runtime independently. Do not execute historical mutation commands or claim full-library correction, production readiness or broader artifact-domain implementation. Historical 7.8 TB diagnosis and test-media quarantine remain reported evidence, not replayed results.
 
 See [final recovery inventory](reconciliation/artifact-reconciliation/FINAL-TARGETED-RECOVERY.md) for exact pre-consolidation paths and blob IDs. This checkpoint supersedes earlier progress figures, not historical records.
+
+
+## Historical artifact recovery checkpoint — 2026-12-15
+
+Bounded 1c continuation completed: twelve existing candidate bodies matched their declared raw payloads; two inspected user source files (PolicySnapshot and EvidenceSnapshot) separated from message ad313ef9-dddf-46ae-8fb9-f8b72b2f349f, original combined message retained. Four historical JSON Schema bodies (payloads 9, 22, 44, 59) preserved without archival prose headers; payload 57 is a pattern fragment. Candidate and schema register: `recovered_artifacts/697e207d-a7ec-8331-aa1e-dbd5619a19d1/candidate-and-schema-reconciliation.md` (6c3a1b3). No canonical implementation selection, schema validation execution or runtime tests. Next conversation: 2a, artifact recovery only. Exhaustive extraction and cross-conversation version equivalence not certified.
