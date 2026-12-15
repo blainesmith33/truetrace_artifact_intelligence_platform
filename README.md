@@ -577,3 +577,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## INDEX-A understanding-first recovery — 2026-12-15
 
 139/141 active direct text bodies matched, 0 alternate texts. Recovered original eight-subsystem blueprint, traceability contracts, implementation roadmap, nine governance addenda, two raw-only confirmations, project mission and continuity history. See [INDEX-A reconciliation](recovered_artifacts/69754787-22fc-832d-b396-4abcd6a4e247/understanding-first-reconciliation.md).
+
+## INDEX-B understanding-first recovery — 2026-12-15
+
+104/104 active direct text bodies matched, 0 alternate texts. Recovered original ToolchainManifest and runner versions, actual runtime failures and scan start, configurable naming intent and corrected recovery handoffs, preserving timestamp and governance defects. See [INDEX-B reconciliation](recovered_artifacts/697e5b61-fdf8-8325-b025-e8c78470ea2c/understanding-first-reconciliation.md).
