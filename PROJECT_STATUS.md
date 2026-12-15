@@ -325,3 +325,8 @@ Three significant archives preserved under `recovered_artifacts/697ef601-3e14-83
 ## 5d understanding-first recovery — 2026-12-15
 
 Four historical archives preserved under `recovered_artifacts/697f02cc-def0-832d-9fb8-83cbdcda159d/`: incoming charter/evaluator contract, source tree and safety subtree, user source contract evidence, final status and 5e handoff. Evaluator is intended to select dry-run/approval request, stop or rejection from authoritative upstream inputs, never execute or mutate. Actual recovered final evaluator handles IDs-only plans and snapshot identifier consistency, returns UNKNOWN_PENDING for valid plans with no approval request, and does not resolve actions. Historical test failures and schema alignment gaps explicitly delegated to 5e. Earlier 32 payloads preserved; no green baseline or runtime certification. Next: 5e — Safety Evaluator Alignment & Test Repair.
+
+
+## 5e understanding-first recovery — 2026-12-15
+
+Five archives under `recovered_artifacts/697f0d27-e9cc-8327-b161-68aa19affeee/`: incoming charter/repair contract, Core v1.0 lock and charter history, source tree, terminal evidence, original user dry-run schema. Historical Core v1.0 lock dated 2026-02-01 marks Subsystems 1–5 foundation closure, not complete platform functionality. Evaluator uses explicit NOOP_PLACEHOLDER, UNKNOWN_PENDING and no approval request; no actual simulation or execution established. Historical test progress supports green claims without exact full-suite count or independent replay. Earlier 13 payloads retained. Next: Subsystem 5 consolidated understanding, then Subsystem 6. No runtime changes.
