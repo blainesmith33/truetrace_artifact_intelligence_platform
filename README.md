@@ -375,3 +375,8 @@ See [final recovery inventory](reconciliation/artifact-reconciliation/FINAL-TARG
 ## Historical artifact recovery checkpoint — 2026-12-15
 
 Bounded 1c continuation completed: twelve existing candidate bodies matched their declared raw payloads; two inspected user source files (PolicySnapshot and EvidenceSnapshot) separated from message ad313ef9-dddf-46ae-8fb9-f8b72b2f349f, original combined message retained. Four historical JSON Schema bodies (payloads 9, 22, 44, 59) preserved without archival prose headers; payload 57 is a pattern fragment. Candidate and schema register: `recovered_artifacts/697e207d-a7ec-8331-aa1e-dbd5619a19d1/candidate-and-schema-reconciliation.md` (6c3a1b3). No canonical implementation selection, schema validation execution or runtime tests. Next conversation: 2a, artifact recovery only. Exhaustive extraction and cross-conversation version equivalence not certified.
+
+
+## 2a historical artifact recovery checkpoint — 2026-12-15
+
+Bounded continuation complete. Eighteen full historical specification-bearing assistant messages preserved in `recovered_artifacts/697501c1-c6a8-832d-aede-e200e8431a13/historical-specification-versions.md` (dd84ab0). Nine unmatched Markdown bodies investigated; whitespace normalization does not resolve differences, full raw bodies already archived. Competing IdentityObject schemas 38 and 43 compared without design resolution; discrepancy record a51ed64. Two PNG attachment leads remain unresolved because original bytes were not found in tracked sources. No original source repository recovery required; no implementation, repair or runtime tests. Next conversation: 2b, artifact recovery only. Exhaustive extraction and cross-conversation equivalence not certified.
