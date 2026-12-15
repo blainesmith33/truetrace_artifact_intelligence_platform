@@ -103,3 +103,10 @@ Conversation-level recovery is complete. Artifact-level recovery and raw JSON re
 Artifact-level records now exist for 1a, 1b, 1c, 2a, 2b, 3a, 3b and 3c. Sixty-three standalone historical source/schema/test/spec candidates have been reconstructed with raw message provenance: 1b (11), 1c (12), 2a (5), 2b (11), 3b (19), 3c (5). 1a and 3a were primarily examples/design/handoff material and yielded no complete standalone file confidently extracted from those conversations alone.
 
 Key unresolved contracts include EvidenceObject schema and package-path evolution, BLAKE3 identifier formatting, IdentityObject/identity_id/identity_object_id semantics, UNKNOWN sentinel schema exclusivity, PQ monotonicity, PolicySnapshot-driven EC penalties, QualityObject canonical form, and QualityObject persistence's schema-validation fallback risk. See the individual records in `reconciliation/artifact-reconciliation/`.
+
+
+## Dependency slice progress — Subsystem 4
+
+Artifact-level records now cover 4a–4c. 4a yielded no confidently complete standalone file; 4b yielded 20 standalone historical schema/source/test candidates; 4c yielded 9 standalone hardening/integration test candidates. Total standalone candidates reconstructed across Subsystems 1–4 is now 92.
+
+Subsystem 4 findings include separate DuplicateObject, MislabelObject, DuplicateCluster and CorrectionPlan contracts; shared IdentityScope; strict schema package/resource loading; builder API drift; CorrectionPlan schema-shape revisions; BLAKE3 identity-scope requirements; and additional schema-required, shuffle-determinism, tier-3, negative-hard-fail and fuzzer-lite tests. These remain historical candidates pending original source recovery and reproducible execution.
