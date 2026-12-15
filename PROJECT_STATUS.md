@@ -137,3 +137,15 @@ A standalone reconciliation record now exists at `reconciliation/artifact-reconc
 No standalone JSON Schemas for the entry/proposal/template/profile contracts, concrete default profile definitions, renderer/sanitizer implementation, or executable tests were demonstrated in the reviewed transcript. Five material reconciliation findings are recorded, including stop-state and evidence-reference schema evolution, quality-outcome eligibility, ambiguity in the reused 6b handoff label, and naming-profile/template integration with Subsystems 4 and 5.
 
 The canonical repository still contains historical exports and reconciliation records, not a verified application source tree or runnable implementation. No implementation has been added or claimed.
+
+
+## Subsystem 6b artifact-level recovery — 2026-12-14
+
+The 6b historical conversation has been reviewed and its 19 numbered full-file payloads plus later corrective versions have been extracted into the TrueTrace recovery archive. See:
+- reconciliation/artifact-reconciliation/6b-ARTIFACT-RECONCILIATION.md
+- reconciliation/artifact-reconciliation/6b-recovered/INDEX.md
+- reconciliation/artifact-reconciliation/6b-recovered/REVISIONS.md
+
+The user supplied the final working-tree snapshot (46 directories, 279 files) and reported 19/19 archive-local tests passing. This does not establish a full-repository regression pass, runtime schema validation, run_library integration, or Safety approval execution.
+
+The review identified material gaps against the locked 6a contract: incomplete ArchiveEntry and UnresolvedItemEntry fields, incomplete NamingProposal/Safety approval binding, absent runtime archive schema enforcement in the final recorded code path, incomplete stop-state and evidence provenance enforcement, missing canonical identity uniqueness enforcement, incomplete naming conformance, and limited test coverage. These are recorded as unresolved; the historical 6b freeze declaration is preserved but is not treated as an independent conformance audit.
