@@ -1,0 +1,1 @@
+from aletheia_forensis.schema.validate import validate_schema
