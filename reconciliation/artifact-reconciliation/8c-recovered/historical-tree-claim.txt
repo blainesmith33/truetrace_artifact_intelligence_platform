@@ -1,0 +1,28 @@
+src/aletheia_forensis/advisory/
+├── build.py
+├── cli.py
+├── config.py
+├── explain.py
+├── hypotheses.py
+├── ids.py
+├── language_guard.py
+├── load.py
+├── object.py
+├── post_run.py
+├── presentation.py
+├── retrieval_binding.py
+├── retrieval_ids.py
+├── retrieval_object.py
+├── retrieval_validate.py
+├── runner.py
+├── validate.py
+├── schemas/
+│   ├── AdvisoryPacketSchema_1.json
+│   └── RetrievalSetSchema_1.json
+└── tests/
+    ├── test_advisory_cli.py
+    ├── test_advisory_inertness.py
+    ├── test_retrieval_binding.py
+    ├── test_retrieval_validate.py
+    ├── test_runner_advisory.py
+    └── … (other advisory tests)
