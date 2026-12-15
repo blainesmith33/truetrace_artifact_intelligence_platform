@@ -1,0 +1,77 @@
+# TrueTrace Master Artifact Register — v0.1
+
+Prepared 2026-12-14. Initial cross-conversation inventory, not a source-code audit.
+
+## Verified repository baseline
+- 48 Markdown conversation exports and 48 matching raw JSON exports under TrueTrace/.
+- 48 recovery directories and 172 recovery files.
+- 48 README manifests, 48 design-excerpts files, 48 fenced-payloads files, and 28 additional standalone/supplemental files.
+- Only canonical non-archive files at repository root are README.md and PROJECT_STATUS.md.
+- No canonical application source tree, test suite, package manifest, installable runtime, or generated evidence store is present.
+- Historical exports and recovery extracts do not constitute a runnable implementation.
+
+## Evidence states
+| Code | Meaning |
+|---|---|
+| H | Historical design/implementation material appears in conversations. |
+| P | Historical payloads, schemas, code, commands or test output are preserved. |
+| R | A standalone recovery artifact has been reconstructed. |
+| C | Corresponding canonical implementation artifact exists in current tree. |
+| V | Current behavior independently verified against source and tests. |
+| G | Gap, conflict or unresolved question. |
+
+A historical completion claim is not V. A path mentioned in a conversation is not C.
+
+## Master artifact register
+| Domain | Historical artifact families | Historical sources | Current canonical status | Disposition |
+|---|---|---|---|---|
+| 1 Evidence & Fingerprinting | EvidenceObject, EvidenceGap, EvidenceSnapshot, PolicySnapshot, extractor/probe records, extractor provenance/config, cache-key contract, canonical serialization, hashing/IDs, atomic persistence, schemas, validators, tests, smoke runners | 1a–1c | H/P; no current source | G: recover exact versions and reconcile schemas, implementations and tests |
+| 2 Identity & Cut Logic | IdentityObject, cut descriptors, identity IDs/builders, runtime/frame comparison, confidence mapping, schemas and invariant tests | 2a–2b | H/P; no current source | G: resolve identity/cut rules and schema revisions |
+| 3 Quality (PQ/EC) | QualityObject, PQ/EC signals, penalty config, PolicySnapshot binding, evidence coverage/gaps, comparison, persistence, snapshot runner, CLI, schemas/tests | 3a–3c; 9g | H/P; no current source | G: reconcile EC semantics, penalty versions, PolicySnapshot and compatibility |
+| 4 Duplicate & Mislabel | DuplicateObject, MislabelObject, DuplicateCluster, tier requirements, identity scope, CorrectionPlan, strict validators, negative/integration/determinism tests | 4a–4c | H/P; no current source | G: reconcile tiers, equivalence rules and physical-occurrence targeting |
+| 5 Safety & Approval | PlanSchema revisions, DryRunReport, ApprovalRequest/Record, RejectionRecord, StopArtifact, scope locks, evaluator/types, policy checks, determinism binding, tests | 5a–5e | H/P; no current source | G: reconcile schema revisions and execution-time authorization validity |
+| 6 Archive & Termination | ArchiveEntry, UnresolvedItemEntry, archive/list/catalog schemas, builders/assemblers, naming outputs, claims/dependencies/admissibility, stop states, DeterminismEnvelope, TerminalOutput, propagation/tests | 6a–6d | H/P; no current source | G: reconcile final 6c specification with 6d implementation payloads |
+| 7 Naming & Presentation | Naming templates, presentation profiles, sanitization, schemas, renderers, archive integration and tests | 7a; 6b/6d | H/P; no current source | G: verify naming authority, compatibility and archive integration |
+| 7 Content Filtering & Editing (historical designation) | EditTimeline v1.0, EditedOutputPlan v1.0, output segregation, quality-preservation constraint, design lock | 11a | H/P/R; standalone extracts exist | G: design-only; implementation/distribution authorization unverified |
+| 8 Advisory Intelligence | AdvisoryPacket, RetrievalSet, retrieval binding/validation, advisory config/runner, hypotheses/explanations, language guard, post-run integration, CLI, boundary/inertness/non-consumption tests | 8a–8d | H/P; no current source | G: contracts/tests are not proof of live local model or RAG runtime |
+| 9 AI Operator / Library Doctor | DoctorReport, OperatorRun/Scope, evidence/occurrence discovery, diagnostics, CorrectionPlans, Safety Bundle, dry-run, approval, executor, quarantine, CLI/runners, persistence/tests | 9a–9p | H/P; no current source | G: historical states conflict on executor existence and full lifecycle completion |
+| 10 Web UX / Local AI | Read-only console requirements, evidence browsing, explicit run triggers, report/quality/catalog views, advisory explanations, security/determinism display | 10a | H/P/R; requirements extract exists | G: technology choice and working UI unverified |
+| General platform identity | Charter, mission, subsystem map, naming records, project analysis | Project Analysis, Indexes a–d | H/P/R; current root identity is TrueTrace | G: preserve versioned names and distinguish accepted names from proposals |
+| Cross-cutting toolchain | ToolchainManifest, shared hashing/serialization, runner variants, smoke scripts, CLI entrypoints, test discovery and packaging | Indexes b–d and subsystem chats | H/P; no current source | G: recover exact variants and identify latest valid version |
+
+## Standalone historical artifacts already reconstructed
+- Subsystem 1–8 hardening specifications from Project Index (a).
+- Subsystem 6c final specification.
+- Project Index (c) recovery handoff.
+- Project charter and mission statement extracts.
+- Subsystem 9 completion-gap/recovery record.
+- Strict artifact-schema validation decision.
+- DAMVP naming decision and mission.
+- Option B sanity-pass status and Subsystem 7a naming handoff.
+- Subsystem 10a design requirements.
+- Subsystem 11 edit timeline, edited-output plan, output segregation, quality-preservation constraint and design lock.
+- Supplemental malformed-fence recovery for 9h.
+
+## Cross-conversation conflicts
+1. Project identity sequence: DMIPI → DAMVP → AAIP proposal → TrueTrace/TTAIP. Preserve chronology and explicit acceptance/rejection.
+2. Subsystem 9: earlier termination-only/no-executor checkpoints versus later correction executor, quarantine and apply reports. Reconcile as a chronological version chain.
+3. Subsystem 5: PlanSchema, approval, scope, hashing, evaluator and stop-state revisions.
+4. Subsystem 3: EC penalties, PolicySnapshot binding, evidence gaps and QualityObject compatibility.
+5. Subsystem 6: archive generation evolves into claims, dependencies, admissibility and explicit termination.
+6. Subsystem 7a: naming is presentation, not evidence or identity authority.
+7. Subsystem 8: advisory contracts and boundary tests do not prove live local model inference.
+8. Subsystem 10: read-only UI design and FastAPI handoff do not prove a working service or selected technology.
+9. Subsystem 11: design freeze does not mean implementation completion or distribution authorization.
+
+## Required reconciliation sequence
+1. Parse all 48 raw JSON exports and compare against Markdown exports and recovery excerpts.
+2. Extract every artifact payload, including non-fenced schemas, source, tests, commands, manifests, reports, decisions and handoffs.
+3. Hash payloads, deduplicate identical content while retaining every occurrence and provenance.
+4. Build artifact-version ledger with artifact ID, path/name, version, source message, hash, status, supersession and conflicts.
+5. Locate original working repository or backup; source comparison is blocked until then.
+6. Reconcile in dependency order: shared primitives/evidence → identity → quality → duplicate/mislabel → safety → archive/termination → naming → advisory → operator → UX/editing.
+7. Reconstruct missing artifacts individually without discarding superseded versions.
+8. Update root README and PROJECT_STATUS only after the ledgers support the claims.
+
+## Baseline conclusion
+Conversation-level recovery is complete. Artifact-level recovery and raw JSON reconciliation are not. The canonical repository contains historical documentation, not the original runnable DAMVP/Aletheia implementation. This v0.1 register is a working baseline and will be amended as raw JSON and source payloads are parsed.
