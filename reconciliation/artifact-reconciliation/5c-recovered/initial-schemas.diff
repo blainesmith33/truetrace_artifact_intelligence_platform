@@ -1,0 +1,352 @@
+diff --git a/src/aletheia_forensis/safety/__init__.py b/src/aletheia_forensis/safety/__init__.py
+new file mode 100644
+index 0000000..d6b4c6d
+--- /dev/null
++++ b/src/aletheia_forensis/safety/__init__.py
+@@ -0,0 +1,3 @@
++"""
++Subsystem 5c — Safety, Dry-Run & Human Approval System.
++"""
+diff --git a/src/aletheia_forensis/safety/validate.py b/src/aletheia_forensis/safety/validate.py
+new file mode 100644
+index 0000000..c3c2d3a
+--- /dev/null
++++ b/src/aletheia_forensis/safety/validate.py
+@@ -0,0 +1,125 @@
++from __future__ import annotations
++
++import json
++from dataclasses import dataclass
++from pathlib import Path
++from typing import Any, Dict
++
++import jsonschema
++
++
++_SCHEMA_DIR = Path(__file__).resolve().parent / "schemas"
++
++
++class SafetySchemaError(ValueError):
++    """Hard-fail for any schema incompatibility or invalid artifact."""
++
++
++@dataclass(frozen=True)
++class SafetySchemaRef:
++    name: str
++    filename: str
++
++
++SCHEMAS: Dict[str, SafetySchemaRef] = {
++    "SafetyDryRunReportSchema:1": SafetySchemaRef(
++        name="SafetyDryRunReportSchema:1",
++        filename="dry_run_report.schema.json",
++    ),
++    "SafetyApprovalRequestSchema:1": SafetySchemaRef(
++        name="SafetyApprovalRequestSchema:1",
++        filename="approval_request.schema.json",
++    ),
++    "SafetyApprovalRecordSchema:1": SafetySchemaRef(
++        name="SafetyApprovalRecordSchema:1",
++        filename="approval_record.schema.json",
++    ),
++    "SafetyStopArtifactSchema:1": SafetySchemaRef(
++        name="SafetyStopArtifactSchema:1",
++        filename="stop_artifact.schema.json",
++    ),
++}
++
++
++def _load_schema(schema_version: str) -> Dict[str, Any]:
++    ref = SCHEMAS.get(schema_version)
++    if ref is None:
++        raise SafetySchemaError(f"unsupported schema_version: {schema_version!r}")
++    p = _SCHEMA_DIR / ref.filename
++    try:
++        return json.loads(p.read_text(encoding="utf-8"))
++    except FileNotFoundError as e:
++        raise SafetySchemaError(f"missing schema file for {schema_version}: {p}") from e
++
++
++def validate_safety_artifact(obj: Dict[str, Any]) -> None:
++    """
++    Validate a Safety subsystem artifact.
++
++    HARD FAILS:
++    - missing schema_version
++    - unsupported schema_version
++    - any jsonschema validation error
++    """
++    sv = obj.get("schema_version")
++    if not isinstance(sv, str) or not sv:
++        raise SafetySchemaError("missing or invalid schema_version")
++
++    schema = _load_schema(sv)
++    try:
++        jsonschema.validate(instance=obj, schema=schema)
++    except jsonschema.ValidationError as e:
++        raise SafetySchemaError(f"schema validation failed for {sv}: {e.message}") from e
+diff --git a/src/aletheia_forensis/safety/schemas/dry_run_report.schema.json b/src/aletheia_forensis/safety/schemas/dry_run_report.schema.json
+new file mode 100644
+index 0000000..f0e9a2c
+--- /dev/null
++++ b/src/aletheia_forensis/safety/schemas/dry_run_report.schema.json
+@@ -0,0 +1,147 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "title": "SafetyDryRunReportSchema:1",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "schema_version",
++    "artifact_type",
++    "artifact_id",
++    "created_utc",
++    "evidence_snapshot_id",
++    "policy_snapshot_id",
++    "inputs",
++    "would_happen",
++    "would_not_happen",
++    "cannot_happen",
++    "stop_state",
++    "approval_request_allowed"
++  ],
++  "properties": {
++    "schema_version": { "const": "SafetyDryRunReportSchema:1" },
++    "artifact_type": { "const": "DryRunReport" },
++    "artifact_id": { "type": "string", "minLength": 10 },
++    "created_utc": { "type": "string", "minLength": 10 },
++    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
++    "policy_snapshot_id": { "type": "string", "minLength": 10 },
++    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
++    "inputs": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": ["plan_ids", "upstream_object_ids"],
++      "properties": {
++        "plan_ids": {
++          "type": "array",
++          "items": { "type": "string", "minLength": 10 },
++          "minItems": 1
++        },
++        "upstream_object_ids": {
++          "type": "array",
++          "items": { "type": "string", "minLength": 10 },
++          "minItems": 1
++        }
++      }
++    },
++    "would_happen": {
++      "type": "array",
++      "items": { "$ref": "#/$defs/plan_step" },
++      "minItems": 1
++    },
++    "would_not_happen": {
++      "type": "array",
++      "items": { "type": "string", "minLength": 1 },
++      "minItems": 1
++    },
++    "cannot_happen": {
++      "type": "array",
++      "items": { "$ref": "#/$defs/cannot_item" },
++      "minItems": 0
++    },
++    "stop_state": { "$ref": "#/$defs/stop_state" },
++    "approval_request_allowed": { "type": "boolean" },
++    "explanation": { "type": "string" }
++  },
++  "$defs": {
++    "stop_state": {
++      "type": "string",
++      "enum": [
++        "RESOLVED",
++        "UNKNOWN",
++        "UNKNOWN_PENDING",
++        "BLOCKED_HUMAN",
++        "CONFLICT",
++        "HALT_CONFLICT",
++        "HALT_STRUCTURAL"
++      ]
++    },
++    "plan_step": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": ["action", "target_ids", "reversible"],
++      "properties": {
++        "action": { "type": "string", "minLength": 1 },
++        "target_ids": {
++          "type": "array",
++          "items": { "type": "string", "minLength": 10 },
++          "minItems": 1
++        },
++        "reversible": { "type": "boolean" },
++        "notes": { "type": "string" }
++      }
++    },
++    "cannot_item": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": ["action", "blocked_by_object_ids", "reason"],
++      "properties": {
++        "action": { "type": "string", "minLength": 1 },
++        "blocked_by_object_ids": {
++          "type": "array",
++          "items": { "type": "string", "minLength": 10 },
++          "minItems": 1
++        },
++        "reason": { "type": "string", "minLength": 1 }
++      }
++    }
++  }
++}
+diff --git a/src/aletheia_forensis/safety/schemas/approval_request.schema.json b/src/aletheia_forensis/safety/schemas/approval_request.schema.json
+new file mode 100644
+index 0000000..13b8761
+--- /dev/null
++++ b/src/aletheia_forensis/safety/schemas/approval_request.schema.json
+@@ -0,0 +1,96 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "title": "SafetyApprovalRequestSchema:1",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "schema_version",
++    "artifact_type",
++    "artifact_id",
++    "created_utc",
++    "evidence_snapshot_id",
++    "policy_snapshot_id",
++    "plan_ids",
++    "dry_run_report_id",
++    "stop_state",
++    "scope_lock"
++  ],
++  "properties": {
++    "schema_version": { "const": "SafetyApprovalRequestSchema:1" },
++    "artifact_type": { "const": "ApprovalRequest" },
++    "artifact_id": { "type": "string", "minLength": 10 },
++    "created_utc": { "type": "string", "minLength": 10 },
++    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
++    "policy_snapshot_id": { "type": "string", "minLength": 10 },
++    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
++    "plan_ids": {
++      "type": "array",
++      "items": { "type": "string", "minLength": 10 },
++      "minItems": 1
++    },
++    "dry_run_report_id": { "type": "string", "minLength": 10 },
++    "stop_state": { "const": "BLOCKED_HUMAN" },
++    "scope_lock": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": ["actions_digest", "non_actions_digest"],
++      "properties": {
++        "actions_digest": { "type": "string", "minLength": 10 },
++        "non_actions_digest": { "type": "string", "minLength": 10 }
++      }
++    },
++    "explanation": { "type": "string" }
++  }
++}
+diff --git a/src/aletheia_forensis/safety/schemas/approval_record.schema.json b/src/aletheia_forensis/safety/schemas/approval_record.schema.json
+new file mode 100644
+index 0000000..6cbf1e2
+--- /dev/null
++++ b/src/aletheia_forensis/safety/schemas/approval_record.schema.json
+@@ -0,0 +1,88 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "title": "SafetyApprovalRecordSchema:1",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "schema_version",
++    "artifact_type",
++    "artifact_id",
++    "created_utc",
++    "evidence_snapshot_id",
++    "policy_snapshot_id",
++    "approval_request_id",
++    "plan_ids",
++    "decision",
++    "human_identity",
++    "stop_state"
++  ],
++  "properties": {
++    "schema_version": { "const": "SafetyApprovalRecordSchema:1" },
++    "artifact_type": { "const": "ApprovalRecord" },
++    "artifact_id": { "type": "string", "minLength": 10 },
++    "created_utc": { "type": "string", "minLength": 10 },
++    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
++    "policy_snapshot_id": { "type": "string", "minLength": 10 },
++    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
++    "approval_request_id": { "type": "string", "minLength": 10 },
++    "plan_ids": {
++      "type": "array",
++      "items": { "type": "string", "minLength": 10 },
++      "minItems": 1
++    },
++    "decision": {
++      "type": "string",
++      "enum": ["APPROVED", "DENIED", "ABORTED"]
++    },
++    "human_identity": { "type": "string", "minLength": 1 },
++    "stop_state": {
++      "type": "string",
++      "enum": ["RESOLVED", "UNKNOWN_PENDING"]
++    },
++    "notes": { "type": "string" }
++  }
++}
+diff --git a/src/aletheia_forensis/safety/schemas/stop_artifact.schema.json b/src/aletheia_forensis/safety/schemas/stop_artifact.schema.json
+new file mode 100644
+index 0000000..92e9cd7
+--- /dev/null
++++ b/src/aletheia_forensis/safety/schemas/stop_artifact.schema.json
+@@ -0,0 +1,86 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "title": "SafetyStopArtifactSchema:1",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "schema_version",
++    "artifact_type",
++    "artifact_id",
++    "created_utc",
++    "evidence_snapshot_id",
++    "policy_snapshot_id",
++    "stop_state",
++    "reasons",
++    "blocking_object_ids"
++  ],
++  "properties": {
++    "schema_version": { "const": "SafetyStopArtifactSchema:1" },
++    "artifact_type": { "const": "StopArtifact" },
++    "artifact_id": { "type": "string", "minLength": 10 },
++    "created_utc": { "type": "string", "minLength": 10 },
++    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
++    "policy_snapshot_id": { "type": "string", "minLength": 10 },
++    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
++    "stop_state": {
++      "type": "string",
++      "enum": [
++        "UNKNOWN",
++        "UNKNOWN_PENDING",
++        "CONFLICT",
++        "HALT_CONFLICT",
++        "HALT_STRUCTURAL"
++      ]
++    },
++    "reasons": {
++      "type": "array",
++      "items": { "type": "string", "minLength": 1 },
++      "minItems": 1
++    },
++    "blocking_object_ids": {
++      "type": "array",
++      "items": { "type": "string", "minLength": 10 },
++      "minItems": 0
++    }
++  }
++}

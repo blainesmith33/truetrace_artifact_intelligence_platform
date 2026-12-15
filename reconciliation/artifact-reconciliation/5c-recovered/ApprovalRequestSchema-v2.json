@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafetyApprovalRequestSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "artifact_id",
+    "created_utc",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "plan_ids",
+    "dry_run_report_id",
+    "stop_state",
+    "scope_lock"
+  ],
+  "properties": {
+    "schema_version": { "const": "SafetyApprovalRequestSchema:1" },
+    "artifact_type": { "const": "ApprovalRequest" },
+    "artifact_id": { "type": "string", "minLength": 10 },
+    "created_utc": { "type": "string", "minLength": 10 },
+
+    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
+    "policy_snapshot_id": { "type": "string", "minLength": 10 },
+    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
+
+    "plan_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 10 },
+      "minItems": 1
+    },
+    "dry_run_report_id": { "type": "string", "minLength": 10 },
+
+    "stop_state": { "const": "BLOCKED_HUMAN" },
+
+    "scope_lock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["actions_digest", "non_actions_digest"],
+      "properties": {
+        "actions_digest": { "type": "string", "minLength": 10 },
+        "non_actions_digest": { "type": "string", "minLength": 10 }
+      }
+    },
+
+    "explanation": { "type": "string" }
+  }
+}

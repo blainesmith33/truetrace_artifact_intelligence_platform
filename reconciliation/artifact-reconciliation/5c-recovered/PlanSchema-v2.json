@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafetyPlanSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "plan_id",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "upstream_plan_ids"
+  ],
+  "properties": {
+    "schema_version": { "const": "SafetyPlanSchema:1" },
+    "artifact_type": { "const": "SafetyPlan" },
+    "plan_id": { "type": "string", "minLength": 10 },
+    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
+    "policy_snapshot_id": { "type": "string", "minLength": 10 },
+    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
+    "upstream_plan_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 10 },
+      "minItems": 1
+    }
+  }
+}

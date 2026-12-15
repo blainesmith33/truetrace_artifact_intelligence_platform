@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafetyRejectionRecordSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "artifact_id",
+    "created_utc",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "stop_state",
+    "reasons",
+    "blocking_object_ids"
+  ],
+  "properties": {
+    "schema_version": { "const": "SafetyRejectionRecordSchema:1" },
+    "artifact_type": { "const": "RejectionRecord" },
+    "artifact_id": { "type": "string", "minLength": 10 },
+    "created_utc": { "type": "string", "minLength": 10 },
+
+    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
+    "policy_snapshot_id": { "type": "string", "minLength": 10 },
+    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
+
+    "stop_state": { "const": "HALT_STRUCTURAL" },
+
+    "reasons": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "blocking_object_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 10 },
+      "minItems": 0
+    },
+
+    "notes": { "type": "string" }
+  }
+}

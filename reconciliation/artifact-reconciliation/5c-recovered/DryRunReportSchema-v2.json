@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafetyDryRunReportSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "artifact_id",
+    "created_utc",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "inputs",
+    "would_happen",
+    "would_not_happen",
+    "cannot_happen",
+    "stop_state",
+    "approval_request_allowed"
+  ],
+  "properties": {
+    "schema_version": { "const": "SafetyDryRunReportSchema:1" },
+    "artifact_type": { "const": "DryRunReport" },
+    "artifact_id": { "type": "string", "minLength": 10 },
+    "created_utc": { "type": "string", "minLength": 10 },
+
+    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
+    "policy_snapshot_id": { "type": "string", "minLength": 10 },
+    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
+
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plan_ids", "upstream_object_ids"],
+      "properties": {
+        "plan_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 10 },
+          "minItems": 1
+        },
+        "upstream_object_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 10 },
+          "minItems": 1
+        }
+      }
+    },
+
+    "would_happen": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/plan_step" },
+      "minItems": 1
+    },
+    "would_not_happen": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "cannot_happen": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/cannot_item" },
+      "minItems": 0
+    },
+
+    "stop_state": { "$ref": "#/$defs/stop_state" },
+    "approval_request_allowed": { "type": "boolean" },
+
+    "explanation": { "type": "string" }
+  },
+  "$defs": {
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+    "plan_step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "target_ids", "reversible"],
+      "properties": {
+        "action": { "type": "string", "minLength": 1 },
+        "target_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 10 },
+          "minItems": 1
+        },
+        "reversible": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    },
+    "cannot_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "blocked_by_object_ids", "reason"],
+      "properties": {
+        "action": { "type": "string", "minLength": 1 },
+        "blocked_by_object_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 10 },
+          "minItems": 1
+        },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

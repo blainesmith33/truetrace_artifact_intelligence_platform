@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafetyApprovalRecordSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "artifact_id",
+    "created_utc",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "approval_request_id",
+    "plan_ids",
+    "decision",
+    "human_identity",
+    "stop_state"
+  ],
+  "properties": {
+    "schema_version": { "const": "SafetyApprovalRecordSchema:1" },
+    "artifact_type": { "const": "ApprovalRecord" },
+    "artifact_id": { "type": "string", "minLength": 10 },
+    "created_utc": { "type": "string", "minLength": 10 },
+
+    "evidence_snapshot_id": { "type": "string", "minLength": 10 },
+    "policy_snapshot_id": { "type": "string", "minLength": 10 },
+    "toolchain_manifest_id": { "type": "string", "minLength": 10 },
+
+    "approval_request_id": { "type": "string", "minLength": 10 },
+    "plan_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 10 },
+      "minItems": 1
+    },
+
+    "decision": {
+      "type": "string",
+      "enum": ["APPROVED", "DENIED", "ABORTED"]
+    },
+    "human_identity": { "type": "string", "minLength": 1 },
+
+    "stop_state": {
+      "type": "string",
+      "enum": ["RESOLVED", "UNKNOWN_PENDING"]
+    },
+
+    "notes": { "type": "string" }
+  }
+}
