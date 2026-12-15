@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ToolchainManifestSchema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "toolchain_manifest_id",
+    "created_utc",
+    "platform_fingerprint",
+    "tools",
+    "policy_snapshot_id"
+  ],
+  "properties": {
+    "schema_version": { "const": "ToolchainManifestSchema:1" },
+
+    "toolchain_manifest_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    },
+
+    "created_utc": { "type": "string" },
+
+    "platform_fingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["os", "kernel", "arch"],
+      "properties": {
+        "os": { "type": "string" },
+        "kernel": { "type": "string" },
+        "arch": { "type": "string" }
+      }
+    },
+
+    "tools": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "version_string", "binary_hash"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "version_string": { "type": "string", "minLength": 1 },
+          "binary_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+          "config_hash": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" }
+        }
+      }
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$"
+    }
+  }
+}
