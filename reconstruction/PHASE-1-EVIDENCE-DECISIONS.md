@@ -1,0 +1,7 @@
+# Evidence reconstruction candidate
+
+Sources: Subsystem 1c original Markdown export and 1c-ARTIFACT-RECONCILIATION.md; standalone candidates evidence-object-v2.py, evidence-object-schema-v2.json, evidence-gap-v1.py, evidence-gap-schema-v1.json, schema-validator-v1.py and test-evidence-object-v2.py. Historical originals remain unchanged.
+
+Candidate decision: use prefixed BLAKE3 identifiers throughout EvidenceObject, consistent with the historical correction recorded in 1c and EvidenceGap. The preserved v2 schema is bare-hex; changing its patterns while retaining historical schema version 1.0 is a proposed reconstruction correction, not proof of historical byte compatibility or a ratified governance amendment. Do not admit legacy objects automatically. Sharding uses the digest rather than prefix; filenames retain the prefixed identifier, as in EvidenceGap (POSIX only). Validator registers both schemas. New POSIX storage adapters implement cooperative locking and atomic replacement; they are new code, not recovered originals. Persistence additionally validates schema and recomputes object identity before writing. No protection against hostile noncooperating writers or symlink attacks is asserted.
+
+Tests added for determinism, schema rejection, forged identity and tamper detection. Independent execution pending. EvidenceSnapshot, extractor integration and full runtime remain outstanding.

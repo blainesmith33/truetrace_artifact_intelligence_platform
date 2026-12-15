@@ -7,7 +7,7 @@ name = "truetrace-foundation-reconstruction"
 version = "0.0.1"
 description = "Under-reconstruction TrueTrace historical Aletheia Forensis foundations"
 requires-python = ">=3.10"
-dependencies = ["blake3>=0.4,<2"]
+dependencies = ["blake3>=0.4,<2", "jsonschema>=4,<5"]
 
 [project.optional-dependencies]
 test = ["pytest>=7,<10"]
@@ -17,3 +17,6 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"aletheia_forensis.schema.schemas" = ["*.json"]
