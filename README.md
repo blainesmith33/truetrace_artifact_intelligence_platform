@@ -553,3 +553,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9m understanding-first recovery — 2026-12-15
 
 138/138 active direct text bodies matched, 1 alternate texts. Confirmed five snapshot entries with repeated content hash, four EvidenceObjects and two mapped relative paths. Location index had seven unique IDs, so membership needs reconciliation. Recovered nonempty plan JSON, ineligible approval generated programmatically and executor outcome APPLIED with zero applied and one skipped. No actual correction. Next 9n. See [9m reconciliation](recovered_artifacts/698cfce0-8c84-8328-95cb-e16bf456d6d3/understanding-first-reconciliation.md).
+
+## 9n understanding-first recovery — 2026-12-15
+
+156/156 active direct text bodies matched, 3 alternate texts. Actual first test-media move and full printed apply report recovered; user requires drive-root quarantine. Nested routing failure/partial apply and historical plan byte collision preserved. Actual census 5,786 files; four-file test after quarantine, full-library progress update pending. Next 9o. See [9n reconciliation](recovered_artifacts/698d1189-7b10-8332-afe6-df5b5b266799/understanding-first-reconciliation.md).

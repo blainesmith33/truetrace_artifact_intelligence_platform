@@ -1,0 +1,36 @@
+{
+  "schema_version": "CorrectionPlanSchema:1",
+  "policy_snapshot_id": "blake3:9c8a95705f236e7d12128d184db454537fd11f1694c0ddc0d1d671b54ee282e1",
+  "evidence_snapshot_ids": [
+    "blake3:38c6655553d37cebc3db22d96e57230ac4c505e2bf8ef148575a4622296b3cec"
+  ],
+  "toolchain_manifest_id": "blake3:ed5ff6f096e231d564be4cb72a79480d58d7b92909356a064814f97b9c49dfc6",
+  "created_timestamp_utc": "2026-02-12T00:28:35Z",
+  "dry_run_only": true,
+  "requires_subsystem5_approval": true,
+  "reversibility_statement": "DRY_RUN_ONLY_DUPLICATE_CLUSTER_RESOLUTION; cluster redundants => PROPOSE_MOVE to quarantine; instance-level redundants remain informational (MARK_REDUNDANT)",
+  "plan_items": [
+    {
+      "action_type": "MARK_REDUNDANT",
+      "target_file_id": "blake3:66ad295f01295668dd8f2f89c252846eddeefbf6e369e25c9654bc9e0cbc4619",
+      "justification": {
+        "duplicate_object_ids": [],
+        "mislabel_object_ids": [],
+        "evidence_ids": [
+          "blake3:38c6655553d37cebc3db22d96e57230ac4c505e2bf8ef148575a4622296b3cec"
+        ]
+      },
+      "preconditions": [],
+      "reversal_recipe": "REVERSE_BY_RESTORING_PREVIOUS_PATH_AND_NAME",
+      "collision_check": {
+        "performed": false,
+        "collision_detected": false,
+        "details": "NOT_PERFORMED_DRY_RUN_ONLY"
+      },
+      "item_id": "blake3:95e419d8842e136dc67042eb7f96bc834eb75fc138f7fdd3ff6c25e5e8b6d0dd"
+    }
+  ],
+  "stop_state": "RESOLVED",
+  "plan_hash": "blake3:381a3b68042a8f94b0af09169e6f2256bc4ad029f70c6f21a2f885f03026c7ce",
+  "plan_id": "blake3:381a3b68042a8f94b0af09169e6f2256bc4ad029f70c6f21a2f885f03026c7ce"
+}

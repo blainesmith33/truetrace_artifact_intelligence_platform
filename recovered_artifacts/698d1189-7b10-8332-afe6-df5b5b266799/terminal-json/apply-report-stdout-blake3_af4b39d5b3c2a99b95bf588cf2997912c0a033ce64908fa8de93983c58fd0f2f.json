@@ -1,0 +1,30 @@
+{
+  "applied": [
+    {
+      "action_type": "PROPOSE_MOVE",
+      "from_abs": "/run/media/deck/20 TB/diagnosis_test/10,000 BC_2008_PG-13/10,000 BC_2008_PG-13.mp4",
+      "item_id": "blake3:adc95e440526780062702ce47b9c7e15c0d1a5113fa7852a0f622cd100313c76",
+      "target_file_id": "blake3:66ad295f01295668dd8f2f89c252846eddeefbf6e369e25c9654bc9e0cbc4619",
+      "to_abs": "/run/media/deck/20 TB/diagnosis_test/__aletheia_quarantine__/redundant/66ad295f01295668dd8f2f89c252846eddeefbf6e369e25c9654bc9e0cbc4619/10,000 BC_2008_PG-13.mp4"
+    }
+  ],
+  "approval_record_id": "blake3:69119dd7e9fe616a983a8ffc2827006e33a06f589052122dcf35c7a8d6fc6c14",
+  "blockers": [],
+  "created_utc": "2026-02-12T01:35:50Z",
+  "errors": [],
+  "plan_hash": "blake3:089b843d43ddd7e5b1af930bf0129fa3c797c7416f76ec2fcc4dcf05f353a0a7",
+  "plan_id": "blake3:089b843d43ddd7e5b1af930bf0129fa3c797c7416f76ec2fcc4dcf05f353a0a7",
+  "report_id": "blake3:af4b39d5b3c2a99b95bf588cf2997912c0a033ce64908fa8de93983c58fd0f2f",
+  "report_type": "CorrectionApply",
+  "schema_version": "OperatorCorrectionApplyReport:1",
+  "skipped": [
+    {
+      "action_type": "MARK_REDUNDANT",
+      "item_id": "blake3:95e419d8842e136dc67042eb7f96bc834eb75fc138f7fdd3ff6c25e5e8b6d0dd",
+      "reason": "non-executable action_type (dry-run only in this executor)",
+      "target_file_id": "blake3:66ad295f01295668dd8f2f89c252846eddeefbf6e369e25c9654bc9e0cbc4619"
+    }
+  ],
+  "status": "APPLIED",
+  "stop_state": "RESOLVED"
+}
