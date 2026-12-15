@@ -1,0 +1,1 @@
+run_library_with_advisory(..., advisory_enabled: bool) -> tuple[TerminationResult, AdvisoryPacket|None]

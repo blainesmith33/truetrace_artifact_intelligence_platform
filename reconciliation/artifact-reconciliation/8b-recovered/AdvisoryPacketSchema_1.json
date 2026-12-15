@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aletheia-forensis/schemas/advisory/AdvisoryPacketSchema_1.json",
+  "title": "AdvisoryPacketSchema",
+  "description": "Subsystem 8 non-authoritative advisory output. MUST NOT influence any authoritative decisioning.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "advisory_packet_id",
+    "schema_version",
+    "created_timestamp",
+    "advisory_banner",
+    "stop_state",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "determinism_envelope",
+    "retrieval_set_ids",
+    "advisory_sections"
+  ],
+  "properties": {
+    "advisory_packet_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Immutable ID for this advisory packet."
+    },
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "created_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "advisory_banner": {
+      "type": "string",
+      "const": "NON-AUTHORITATIVE – FOR HUMAN REVIEW ONLY"
+    },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "evidence_snapshot_id": { "type": "string", "minLength": 1 },
+    "policy_snapshot_id": { "type": "string", "minLength": 1 },
+
+    "determinism_envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file_hash",
+        "extractor_binary_hash",
+        "extractor_config_hash",
+        "schema_versions",
+        "policy_snapshot_id",
+        "evidence_snapshot_id",
+        "model_hash",
+        "advisory_retrieval_set_id"
+      ],
+      "properties": {
+        "file_hash": { "type": "string", "minLength": 1 },
+        "extractor_binary_hash": { "type": "string", "minLength": 1 },
+        "extractor_config_hash": { "type": "string", "minLength": 1 },
+
+        "schema_versions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "advisory_packet",
+            "retrieval_set"
+          ],
+          "properties": {
+            "advisory_packet": { "type": "integer", "const": 1 },
+            "retrieval_set": { "type": "integer", "const": 1 }
+          }
+        },
+
+        "policy_snapshot_id": { "type": "string", "minLength": 1 },
+        "evidence_snapshot_id": { "type": "string", "minLength": 1 },
+
+        "model_hash": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Hash/identifier of the model used, or a constant if model is not used."
+        },
+
+        "advisory_retrieval_set_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Determinism binding for retrieval. Use a constant such as 'NONE' if no retrieval is used."
+        }
+      }
+    },
+
+    "retrieval_set_ids": {
+      "type": "array",
+      "description": "All RetrievalSet IDs referenced by this packet (may be empty).",
+      "items": { "type": "string", "minLength": 1 }
+    },
+
+    "advisory_sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section_id",
+          "title",
+          "local_stop_state",
+          "content"
+        ],
+        "properties": {
+          "section_id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+
+          "local_stop_state": {
+            "type": "string",
+            "enum": [
+              "RESOLVED",
+              "UNKNOWN",
+              "UNKNOWN_PENDING",
+              "BLOCKED_HUMAN",
+              "CONFLICT",
+              "HALT_CONFLICT",
+              "HALT_STRUCTURAL"
+            ]
+          },
+
+          "content": {
+            "type": "array",
+            "description": "Human-facing explanatory blocks only. Must not contain decisions, rankings, or plans.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "text"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "summary",
+                    "explanation",
+                    "hypotheses",
+                    "citations",
+                    "next_probes",
+                    "warnings"
+                  ]
+                },
+                "text": { "type": "string", "minLength": 1 },
+
+                "citations": {
+                  "type": "array",
+                  "description": "Opaque references to authoritative objects (IDs only).",
+                  "items": { "type": "string", "minLength": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

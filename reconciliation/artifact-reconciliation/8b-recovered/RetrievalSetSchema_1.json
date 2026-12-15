@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aletheia-forensis/schemas/advisory/RetrievalSetSchema_1.json",
+  "title": "RetrievalSetSchema",
+  "description": "Immutable retrieval cache artifact used by Subsystem 8 (advisory only). Live retrieval at render time is forbidden.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "retrieval_set_id",
+    "schema_version",
+    "retrieval_timestamp",
+    "sources",
+    "items"
+  ],
+  "properties": {
+    "retrieval_set_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Immutable ID for this retrieval set."
+    },
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "retrieval_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Declared sources that retrieval was allowed to access (human-auditable).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "kind",
+          "locator"
+        ],
+        "properties": {
+          "source_id": { "type": "string", "minLength": 1 },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "local_corpus",
+              "web",
+              "manual_notes",
+              "other"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Opaque locator (path, URL, collection name, etc.)."
+          },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+
+    "items": {
+      "type": "array",
+      "minItems": 0,
+      "description": "The retrieved excerpts and the rationale for their inclusion.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "source_id",
+          "excerpt_hash",
+          "excerpt_text",
+          "relevance_rationale"
+        ],
+        "properties": {
+          "item_id": { "type": "string", "minLength": 1 },
+
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Must match a source_id in sources[]."
+          },
+
+          "excerpt_hash": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Hash of excerpt_text (or canonical bytes) to guarantee immutability."
+          },
+
+          "excerpt_text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The exact excerpt used at advisory generation time."
+          },
+
+          "relevance_rationale": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Human-auditable explanation of why this excerpt was retrieved."
+          },
+
+          "metadata": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Optional source-specific metadata (page, timestamp, chunk index, etc.)."
+          }
+        }
+      }
+    }
+  }
+}
