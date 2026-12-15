@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ClaimAbsenceSchema_1.json",
+  "title": "ClaimAbsenceRecord",
+  "description": "Mandatory explicit record explaining why a claim was not produced. Silence is illegal.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version",
+    "claim_id",
+    "absence_reason"
+  ],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1"
+    },
+
+    "claim_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "absence_reason": {
+      "type": "string",
+      "enum": [
+        "OUT_OF_SCOPE",
+        "PREREQUISITE_UNMET",
+        "HALT_PROPAGATED",
+        "INSUFFICIENT_ADMISSIBLE_EVIDENCE"
+      ]
+    }
+  }
+}
