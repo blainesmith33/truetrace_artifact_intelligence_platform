@@ -100,3 +100,15 @@ Next: message-level and attachment-level raw JSON reconciliation, complete artif
 - Artifact classification, exact payload hashing/deduplication, version/supersession mapping, non-fenced attachment extraction and comparison with original source remain outstanding.
 
 See `reconciliation/payload-extraction/INDEX_v0.1.md` and `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md`.
+
+
+## Artifact-level reconciliation progress — 2026-12-14
+
+The first dependency slice (Subsystem 1 conversations 1a–1c) has been examined at artifact level:
+- 1a: 178 raw fenced payloads reviewed; no full standalone file promoted from 1a alone.
+- 1b: 217 payloads reviewed; 11 standalone historical source/test candidates recovered.
+- 1c: 62 payloads reviewed; 12 standalone historical schema/source/test/handoff candidates recovered.
+- Total: 23 standalone candidates, all preserved under their source conversation recovery directories with provenance. They are not current canonical source.
+- Version conflicts include PolicySnapshot persistence replacements, EvidenceObject schema/implementation variants, package layout, schema paths, hash helper naming and BLAKE3 ID formatting.
+
+See `reconciliation/artifact-reconciliation/1a-ARTIFACT-RECONCILIATION.md`, `1b-ARTIFACT-RECONCILIATION.md` and `1c-ARTIFACT-RECONCILIATION.md`. Source recovery remains blocked until the original working repository/archive is located.
