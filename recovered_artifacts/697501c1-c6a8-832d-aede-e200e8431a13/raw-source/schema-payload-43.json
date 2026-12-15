@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "IdentityObject.v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_id",
+    "identity_state",
+    "file_ref",
+    "cut_descriptor",
+    "confidence",
+    "evidence_refs",
+    "rejected_hypotheses",
+    "created_at",
+    "ruleset_id",
+    "policy_snapshot_id"
+  ],
+  "properties": {
+    "schema_id": {
+      "const": "IdentityObject.v1.0"
+    },
+    "identity_state": {
+      "enum": ["RESOLVED", "UNKNOWN", "UNKNOWN_PENDING", "BLOCKED_HUMAN", "CONFLICT"]
+    },
+    "confidence": {
+      "enum": ["CERTAIN", "HIGH", "MEDIUM", "LOW", "UNKNOWN"]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ruleset_id": {
+      "type": "string",
+      "minLength": 8
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 8
+    }
+  }
+}
