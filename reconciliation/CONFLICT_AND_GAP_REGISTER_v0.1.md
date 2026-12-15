@@ -13,7 +13,7 @@ Prepared 2026-12-14. Working reconciliation record; not final adjudication.
 | CON-007 | Subsystem 8 advisory | Extensive contracts/tests versus unverified live model integration | Separate packet/retrieval machinery from local model runtime | Unresolved |
 | CON-008 | Subsystem 10 UX | Read-only design and FastAPI handoff; technology not selected | Locate implementation or classify design-only | No implementation in canonical repo |
 | CON-009 | Subsystem 11 editing | Design frozen; implementation/distribution authority unverified | Preserve lock and distinguish from implementation | Design-only in reviewed evidence |
-| GAP-001 | Canonical source | No application source or tests in current repo | Locate original working repo/backup | Blocking |
+| GAP-001 | Canonical source | No consolidated runnable application source or tests | Reconstruct from exports; original repository does not exist per user | Open; reconstruction can proceed |
 | GAP-002 | Raw JSON | 48 matching raw exports not exhaustively parsed | Parse and compare all message/payload records | Outstanding |
 | GAP-003 | Artifact ledger | Conversation recovery dirs do not constitute complete standalone inventory | Extract/hash every artifact occurrence | In progress |
 | GAP-004 | Evidence stores | Historical reports and EvidenceObjects referenced but absent from canonical tree | Recover from working tree/backups and verify IDs/hashes | Blocking |
@@ -100,3 +100,15 @@ Prepared 2026-12-14. Working reconciliation record; not final adjudication.
 | CON-069 | Subsystem 8a LoRA governance | Training data limited to approved sources but dataset manifests, approval bindings, retention/deletion, evaluation and rollback are undefined | Define LoRA data and model lifecycle before enabling training | Unresolved |
 | CON-070 | Subsystem 8a threat-model closure | T1–T10 declared closed/exhaustive without an external completeness method | Treat T1–T10 as scoped known threats, not proof that all threats are covered | Unresolved |
 | CON-071 | Subsystem 8a handoff completeness | 8b handoff labels a short summary as Project Charter “verbatim” and omits full Charter plus full hardening artifacts | Require verbatim Charter and full 8a design artifacts as 8b source inputs | Unresolved |
+
+## Subsystem 5 consolidated findings
+
+| ID | Topic | Finding | Required resolution | Status |
+|---|---|---|---|---|
+| CON-072 | Plan contract | 5b action/hash contract differs from 5c IDs-only schema | Version and migration mapping | Open |
+| CON-073 | Artifact identity | 5c hashes timestamp; 5d hashes before timestamp | Reproduce corrected builder and verification semantics | Historical correction preserved |
+| CON-074 | Scope lock | Plan IDs and non-actions sorted; action arrays retain order | Define order semantics and replay tests | Open |
+| CON-075 | Dry-run semantics | Final evaluator emits NOOP_PLACEHOLDER, not actual simulation | Resolve upstream plans and evaluate actual actions | Open |
+| CON-076 | Authorization | No approval request or authenticated approval in final evaluator | Verify later approval and execution integration | Open |
+| CON-077 | Snapshot binding | Identifier equality does not verify snapshot content | Resolve and verify immutable snapshot content | Open |
+| CON-078 | Core lock | Historical passing tests and lock do not establish full conformance | Reconstruct and reproduce test suite | Open |

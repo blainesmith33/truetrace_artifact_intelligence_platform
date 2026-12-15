@@ -8,7 +8,7 @@ TrueTrace treats every conclusion as a claim that must be supported by observabl
 
 The platform began with the practical problem of analyzing a large digital movie library: identifying mislabeled files, distinguishing separate cuts, detecting duplicates, comparing versions, and producing safe correction plans. Its architecture is now being generalized for a much broader range of artifacts.
 
-> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. All 48 Markdown conversations have been retrieved and individually described through selective inspection (351,022 source lines; 13,013,386 characters retrieved). Raw JSON, exhaustive payload extraction and source-version reconciliation remain outstanding.
+> **Repository availability (2026-12-14):** The canonical repository contains project documentation and 48 historical conversations in Markdown with 48 matching raw JSON exports under `TrueTrace/`. The historical application source and test suite have not yet been consolidated here. All 48 Markdown conversations have been retrieved and individually described through selective inspection (351,022 source lines; 13,013,386 characters retrieved). All 48 raw JSON exports have been structurally parsed and 3,342 visible fenced payloads extracted; exact message/payload equivalence and source-version reconciliation remain outstanding.
 
 ## Why TrueTrace exists
 
@@ -321,3 +321,16 @@ The artifact audit records cross-chat gaps against 6a, including naming-policy c
 The 8a design chat is preserved through its freeze confirmation. Seven standalone hardening/handoff documents were extracted into the recovery archive. The tree remained unchanged at 51 directories / 328 files, with no advisory implementation files present.
 
 The artifact audit found unresolved design ambiguities and an incomplete 8b handoff: the handoff does not contain the full verbatim Project Charter or full hardening artifacts, despite claiming completeness. It also lacks a finalized schema/validator contract for several required artifacts. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/8a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 5 consolidated recovery — 2026-12-14
+
+All five active-branch Markdown conversations have undergone targeted artifact recovery. Current tree inventory: 107 recovery-directory files plus 3 standalone reports (110 files). Counts include indexes, excerpts and duplicate report text, not unique executable artifacts. Historical versions remain separate; no canonical runtime is established.
+
+5a specifies plan hashing, evidence binding and execution-time re-verification; 5b supplies core schema/validator variants; 5c introduces safety builders and scope locks; 5d repairs timestamp-dependent IDs and exposes schema/evaluator mismatches; 5e aligns report shape, normalizes upstream IDs and freezes explicit NOOP_PLACEHOLDER semantics. The final evaluator validates an IDs-only plan, compares snapshot identifiers and emits UNKNOWN_PENDING with approval_request_allowed=false and no ApprovalRequest. It does not resolve upstream actions, simulate actual operations, authenticate approval or enforce execution-time validity.
+
+Historical 5e terminal output indicates 25 safety tests and a completed full-suite run; the historical completion declaration records 41 directories / 246 files and Core v1.0 LOCKED (2026-02-01). No independent runtime replay, exact full-suite count or historical Git tag is established.
+
+The user clarified that no original repository exists to recover. Reconstruction proceeds from preserved exports and recovered payloads; absence of an original repository is not a blocker to reconstruction. A coherent source tree, dependency integration, raw JSON equivalence and reproducible tests remain outstanding. Historical locks are preserved as historical governance, not newly ratified.
+
+See [consolidated reconciliation](reconciliation/artifact-reconciliation/SUBSYSTEM-5-CONSOLIDATED.md).

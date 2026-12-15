@@ -69,7 +69,7 @@ A historical completion claim is not V. A path mentioned in a conversation is no
 2. Extract every artifact payload, including non-fenced schemas, source, tests, commands, manifests, reports, decisions and handoffs.
 3. Hash payloads, deduplicate identical content while retaining every occurrence and provenance.
 4. Build artifact-version ledger with artifact ID, path/name, version, source message, hash, status, supersession and conflicts.
-5. Locate original working repository or backup; source comparison is blocked until then.
+5. Reconstruct candidate source from historical payloads; original on-disk equivalence remains unverified.
 6. Reconcile in dependency order: shared primitives/evidence → identity → quality → duplicate/mislabel → safety → archive/termination → naming → advisory → operator → UX/editing.
 7. Reconstruct missing artifacts individually without discarding superseded versions.
 8. Update root README and PROJECT_STATUS only after the ledgers support the claims.
@@ -96,7 +96,7 @@ Conversation-level recovery is complete. Artifact-level recovery and raw JSON re
 - 1c: 62 raw fenced payloads reviewed; 12 standalone historical schema/source/test/handoff candidates reconstructed, including multiple EvidenceObject schema and implementation versions.
 - Total standalone candidates reconstructed in this first slice: 23. They remain historical candidates, not current canonical code.
 - Concrete conflicts recorded: `util/` vs `utils/`; storage import paths; `blake3_hex` helper naming; bare 64-hex vs `blake3:` identifiers; EvidenceObject package layout and schema path; multiple `snapshot_store.py` replacements.
-- The original working source tree is still required to determine which candidates actually landed and ran.
+- Historical terminal evidence can support bounded implementation claims; original on-disk equivalence remains unverified.
 
 
 ## Dependency slice progress — Subsystems 1–3
@@ -177,3 +177,16 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - The user-supplied tree remained 51 directories / 328 files; no advisory module/schema/validator/store existed.
 - The final 8b handoff labels a short project summary “Charter verbatim” but omits the complete Charter; it also condenses the six hardening artifacts. The full transcript and extracted artifacts are required for implementation.
 - Material unresolved design issues are documented in 8a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 5 consolidated recovery — 2026-12-14
+
+All five active-branch Markdown conversations have undergone targeted artifact recovery. Current tree inventory: 107 recovery-directory files plus 3 standalone reports (110 files). Counts include indexes, excerpts and duplicate report text, not unique executable artifacts. Historical versions remain separate; no canonical runtime is established.
+
+5a specifies plan hashing, evidence binding and execution-time re-verification; 5b supplies core schema/validator variants; 5c introduces safety builders and scope locks; 5d repairs timestamp-dependent IDs and exposes schema/evaluator mismatches; 5e aligns report shape, normalizes upstream IDs and freezes explicit NOOP_PLACEHOLDER semantics. The final evaluator validates an IDs-only plan, compares snapshot identifiers and emits UNKNOWN_PENDING with approval_request_allowed=false and no ApprovalRequest. It does not resolve upstream actions, simulate actual operations, authenticate approval or enforce execution-time validity.
+
+Historical 5e terminal output indicates 25 safety tests and a completed full-suite run; the historical completion declaration records 41 directories / 246 files and Core v1.0 LOCKED (2026-02-01). No independent runtime replay, exact full-suite count or historical Git tag is established.
+
+The user clarified that no original repository exists to recover. Reconstruction proceeds from preserved exports and recovered payloads; absence of an original repository is not a blocker to reconstruction. A coherent source tree, dependency integration, raw JSON equivalence and reproducible tests remain outstanding. Historical locks are preserved as historical governance, not newly ratified.
+
+See [consolidated reconciliation](artifact-reconciliation/SUBSYSTEM-5-CONSOLIDATED.md).

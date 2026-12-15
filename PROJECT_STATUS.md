@@ -86,9 +86,9 @@ Current repository root and documentation were inspected. Historical findings de
 - Initial master artifact register: `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md`.
 - Initial conflict/gap register: `reconciliation/CONFLICT_AND_GAP_REGISTER_v0.1.md`.
 - Raw export structural inventory: `reconciliation/RAW_JSON_FULL_INVENTORY_v0.1.md`.
-- Canonical application source and tests remain absent from this repository. Implementation verification is blocked pending recovery of the original working repository/source archive.
+- Canonical application source and tests remain absent from this repository. Implementation verification requires reconstruction of a coherent source tree and reproducible tests from the preserved historical evidence.
 
-Next: message-level and attachment-level raw JSON reconciliation, complete artifact extraction and hashing, version/provenance ledger, then recovery of the original source tree.
+Next: message-level and attachment-level raw JSON reconciliation, complete artifact extraction and hashing, version/provenance ledger, then reconstruction of a candidate source tree.
 
 
 ## Raw payload extraction checkpoint — 2026-12-14
@@ -111,7 +111,7 @@ The first dependency slice (Subsystem 1 conversations 1a–1c) has been examined
 - Total: 23 standalone candidates, all preserved under their source conversation recovery directories with provenance. They are not current canonical source.
 - Version conflicts include PolicySnapshot persistence replacements, EvidenceObject schema/implementation variants, package layout, schema paths, hash helper naming and BLAKE3 ID formatting.
 
-See `reconciliation/artifact-reconciliation/1a-ARTIFACT-RECONCILIATION.md`, `1b-ARTIFACT-RECONCILIATION.md` and `1c-ARTIFACT-RECONCILIATION.md`. Source recovery remains blocked until the original working repository/archive is located.
+See `reconciliation/artifact-reconciliation/1a-ARTIFACT-RECONCILIATION.md`, `1b-ARTIFACT-RECONCILIATION.md` and `1c-ARTIFACT-RECONCILIATION.md`. Source reconstruction proceeds from the preserved exports; original on-disk equivalence cannot be established.
 
 
 ## Artifact-level reconciliation progress — Subsystems 1–3
@@ -125,7 +125,7 @@ Known contract conflicts include EvidenceObject schema/path versions, BLAKE3 ID 
 
 Conversations 4a–4c now have artifact-level reconciliation records. Recovered 20 standalone historical schema/source/test candidates from 4b and 9 hardening/integration test candidates from 4c. Subsystem 4a was design/handoff material without a confidently complete standalone file. Cumulative standalone historical candidates reconstructed across Subsystems 1–4: 92.
 
-Key findings: separate DuplicateObject/MislabelObject/DuplicateCluster/CorrectionPlan contracts; shared IdentityScope; schema resource-package requirements; builder API drift; CorrectionPlan schema shape revisions; BLAKE3 scope IDs; and schema-required, shuffle determinism, Tier 3, negative hard-fail and fuzzer-lite tests. No current implementation or test reproduction is possible until the original source tree is recovered.
+Key findings: separate DuplicateObject/MislabelObject/DuplicateCluster/CorrectionPlan contracts; shared IdentityScope; schema resource-package requirements; builder API drift; CorrectionPlan schema shape revisions; BLAKE3 scope IDs; and schema-required, shuffle determinism, Tier 3, negative hard-fail and fuzzer-lite tests. Current implementation and test reproduction require assembling a coherent candidate source tree from recovered payloads.
 
 
 ## Artifact-level reconciliation progress — Subsystem 6a (2026-12-14)
@@ -188,3 +188,16 @@ Conversation 8a has been reviewed through its final handoff and freeze. Seven st
 The design includes AdvisoryPacket v1.0, RetrievalSet caching, quality containment, global governance addenda, a 10-surface leakage matrix, structural invariants, F1–F10 validator taxonomy, inertness proof hooks, interface contracts and external audit mapping. No code or executable schemas/tests were created.
 
 The final 8b handoff is not complete as labeled: its “Project Charter — verbatim” section is only a short summary, and it condenses the six hardening artifacts. The review also found material unresolved ambiguities in packet field evolution, approval_state, citation types, stop-state severity ordering, conflict/failure output, probe suggestions, winner terminology, semantic language validation, retrieval cache reproducibility, external-source security, failure record schema, inertness proof, interface side effects and LoRA governance. See reconciliation/artifact-reconciliation/8a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 5 consolidated recovery — 2026-12-14
+
+All five active-branch Markdown conversations have undergone targeted artifact recovery. Current tree inventory: 107 recovery-directory files plus 3 standalone reports (110 files). Counts include indexes, excerpts and duplicate report text, not unique executable artifacts. Historical versions remain separate; no canonical runtime is established.
+
+5a specifies plan hashing, evidence binding and execution-time re-verification; 5b supplies core schema/validator variants; 5c introduces safety builders and scope locks; 5d repairs timestamp-dependent IDs and exposes schema/evaluator mismatches; 5e aligns report shape, normalizes upstream IDs and freezes explicit NOOP_PLACEHOLDER semantics. The final evaluator validates an IDs-only plan, compares snapshot identifiers and emits UNKNOWN_PENDING with approval_request_allowed=false and no ApprovalRequest. It does not resolve upstream actions, simulate actual operations, authenticate approval or enforce execution-time validity.
+
+Historical 5e terminal output indicates 25 safety tests and a completed full-suite run; the historical completion declaration records 41 directories / 246 files and Core v1.0 LOCKED (2026-02-01). No independent runtime replay, exact full-suite count or historical Git tag is established.
+
+The user clarified that no original repository exists to recover. Reconstruction proceeds from preserved exports and recovered payloads; absence of an original repository is not a blocker to reconstruction. A coherent source tree, dependency integration, raw JSON equivalence and reproducible tests remain outstanding. Historical locks are preserved as historical governance, not newly ratified.
+
+See [consolidated reconciliation](reconciliation/artifact-reconciliation/SUBSYSTEM-5-CONSOLIDATED.md).
