@@ -300,3 +300,10 @@ The reconciliation record identifies material differences between the implementa
 ## Subsystem 6c historical recovery
 
 The full 6c transcript and matching raw JSON are preserved. The Core v1.0 Project Charter has been copied verbatim into the recovery archive, and the final 6c specification block has been preserved exactly as issued. The reconciliation identifies the hardening rules and adversarial audit material as conceptual design, not executable implementation. The final 6d handoff is incomplete without the separate verbatim Charter and full source transcript. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/6c-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 6d historical implementation recovery
+
+The 6d conversation contains 26 initial implementation payloads and five later revisions/additions, all now preserved separately in the recovery archive. The user reported 30 termination tests passing after runtime additions and a full repository test run reaching 100%.
+
+The artifact-level audit found material untested gaps in schema enforcement, claim completeness, dependency/absence accounting, post-halt enforcement, scope-sensitive propagation, terminal completeness, deep immutability and runtime bypass prevention. The 51-directory/322-file tree predates the runtime additions, so it is not a verified final tree. The historical completion/lock statement is preserved as a claim, not promoted to independently verified completeness. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/6d-ARTIFACT-RECONCILIATION.md.
