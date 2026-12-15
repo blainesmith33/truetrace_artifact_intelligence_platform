@@ -279,3 +279,12 @@ The first three dependency domains now have artifact-level reconciliation record
 ## Artifact reconciliation — Subsystem 4
 
 Subsystem 4a–4c now have artifact-level reconciliation records, including 29 standalone historical schema/source/test candidates. The recovered history distinguishes DuplicateObject, MislabelObject, DuplicateCluster, CorrectionPlan and IdentityScope contracts, and preserves schema/API revisions and hardening tests. These are historical candidates, not current implementation certification.
+
+
+## Historical artifact reconciliation — Subsystem 6a
+
+The 6a Archive & Catalog Generator conversation has now been reviewed at active-branch Markdown level. Its matching raw JSON export is preserved and its source identity checked. A provenance-bearing reconciliation record inventories 20 historical specification families, including archive entry contracts, safety-routed naming proposals, evidence/policy snapshot rules, shared governance addenda and the final naming-policy handoff.
+
+The same conversation contains two related but distinct workstreams: Archive & Catalog Generator design, and later Naming & Presentation Policy hardening. The naming policy was explicitly locked by the user, but no standalone JSON Schemas for the archive/unresolved entries, naming proposals, templates or profiles, no concrete default profile definitions, and no renderer/sanitizer implementation or tests were demonstrated in this transcript.
+
+The record also preserves unresolved contract and handoff questions rather than silently reconciling them. See `reconciliation/artifact-reconciliation/6a-ARTIFACT-RECONCILIATION.md`, `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md` and `reconciliation/CONFLICT_AND_GAP_REGISTER_v0.1.md`. This is historical specification recovery, not a claim of current implementation.
