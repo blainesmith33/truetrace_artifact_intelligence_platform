@@ -517,3 +517,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9d understanding-first recovery — 2026-12-15
 
 65/65 active direct text bodies matched, 20 alternate texts. User-approved general diagnosis harness rename, new fixture root and dual test requirement preserved. Live episodic test produced two findings but both movie encodes were false-positive episodic candidates under the two-member cluster; final three-member threshold rerun pending. Next: 9e. See [9d reconciliation](recovered_artifacts/69815a35-efa8-8330-bc74-71c2b9a84017/understanding-first-reconciliation.md).
+
+## 9e understanding-first recovery — 2026-12-15
+
+99/116 active direct text bodies matched, 6 alternate texts. Critical user scope restored: interactive governed scan/propose/approve/apply/terminate, quality priority video/audio/metadata, and user-authored Master v5 operating contract. Unsafe filename-based fixer preserved as non-executable evidence and its historical disablement recorded. Original locked charter remains UNKNOWN if not located. Next: 9f. See [9e reconciliation](recovered_artifacts/69816bc2-fbd0-8333-8d4a-91dfb0a3b84c/understanding-first-reconciliation.md).
