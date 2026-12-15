@@ -589,3 +589,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## INDEX-D understanding-first recovery — 2026-12-15
 
 50/50 active direct text bodies matched, 0 alternate texts. Recovered the otherwise easy-to-miss completed 10a design and 10b FastAPI handoff, actual entrypoint audit, historical DAMVP identity and mission; qualifies standalone 10a status. See [INDEX-D reconciliation](recovered_artifacts/697fa6db-91bc-8332-ae0b-37be94372ca0/understanding-first-reconciliation.md).
+
+## PROJECT-ANALYSIS understanding-first recovery — 2026-12-15
+
+10/20 active direct text bodies matched, 0 alternate texts. Recovered the original TrueTrace naming and artifact-domain expansion, historical analysis, ten raw-only visible progress messages and README creation provenance; no original external attachment bytes claimed. See [PROJECT-ANALYSIS reconciliation](recovered_artifacts/6a6e4177-4c5c-83e8-8068-2572ccdda491/understanding-first-reconciliation.md).
