@@ -1,0 +1,49 @@
+import shutil
+from pathlib import Path
+from typing import List
+
+# Path where the fixes will be applied
+MEDIA_ROOT = Path("/run/media/deck/20 TB/diagnosis_test/")  # Replace with your media root
+
+# Quarantine folder for duplicates
+QUARANTINE_FOLDER = MEDIA_ROOT / "quarantine"
+QUARANTINE_FOLDER.mkdir(parents=True, exist_ok=True)
+
+# Function to rename misnamed files (example)
+def rename_misnamed_files(file_path: Path, new_name: str) -> None:
+    new_file_path = file_path.parent / new_name
+    if not new_file_path.exists():
+        file_path.rename(new_file_path)
+        print(f"Renamed: {file_path} -> {new_file_path}")
+    else:
+        print(f"Skipping rename, file already exists: {new_file_path}")
+
+# Function to move duplicate files to quarantine
+def move_to_quarantine(file_path: Path) -> None:
+    shutil.move(str(file_path), str(QUARANTINE_FOLDER / file_path.name))
+    print(f"Moved duplicate to quarantine: {file_path}")
+
+# Main fix operator: scanning, identifying issues, and applying fixes
+def fix_library(media_root: Path) -> None:
+    for dirpath, _, filenames in os.walk(media_root):
+        for filename in filenames:
+            file_path = Path(dirpath) / filename
+            
+            # Example check: if file is misnamed
+            if "BAD_NAME" in filename:  # You can refine this logic
+                new_name = filename.replace("BAD_NAME", "CORRECT_NAME")
+                rename_misnamed_files(file_path, new_name)
+
+            # Example check: if file is a duplicate (same hash check logic can be expanded)
+            if filename in os.listdir(QUARANTINE_FOLDER):  # Simplified check, you can add better duplicate logic
+                move_to_quarantine(file_path)
+
+            # Organize files into movie/episode directories based on their name
+            if "Season" in filename:  # Simplified, replace with a more sophisticated check
+                season_folder = media_root / "Seasons" / "Season_1"  # Example, adjust accordingly
+                season_folder.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(file_path), str(season_folder / file_path.name))
+                print(f"Moved to season folder: {file_path} -> {season_folder / file_path.name}")
+                
+# Run the fixing operation
+fix_library(MEDIA_ROOT)
