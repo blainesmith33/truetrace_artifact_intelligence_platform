@@ -37,3 +37,19 @@ The same target path, `policy/snapshot_store.py`, has at least two complete repl
 3. Compare every repeated target path across payloads and subsequent 1c/2a/3a sources.
 4. Recover original source repository to determine which versions actually landed and ran.
 5. Verify no hidden/non-fenced credentials or attachment payloads before broader publication.
+
+
+## Recovery continuation — 2026-12-15
+
+Git tree confirms eleven standalone candidates, not seven. The four omitted test entries were checked against the existing raw fenced extraction; each contains the matching payload body (outer whitespace excluded) and matching message provenance.
+
+| Candidate | Payload | Raw message ID |
+|---|---:|---|
+| test-ids-primitives-v1.py | 37 | 302b34b4-18eb-4ea3-be0e-bc28a287509b |
+| test-extractor-config-v1.py | 76 | 4e77dcf2-75f4-4758-9628-9c4e0c0883df |
+| test-extractor-provenance-v1.py | 188 | bd6d65c3-fca3-443d-91ee-aa8b513efe36 |
+| test-evidence-snapshot-v1.py | 204 | d9f7bf9e-5f37-4a59-9f5b-1bb74ae19ace |
+
+Additional historical variants are preserved together in `recovered_artifacts/69793642-8adc-8326-82e6-56d4e22431c8/additional-historical-versions.md` (commit 4adabcdc1e94e1e2b2a2c0d3057107bf1660f50b). Twenty payloads: 41, 65, 66, 70, 78, 102, 105, 107, 147, 161–167, 199, 200, 209, 213. Includes canonical JSON, policy persistence, ID primitives, evidence snapshot, test variants, pytest configuration and 1c handoff. These are extracted historical versions, not twenty unique new files. No historical commands executed. Extraction ordinals are not chronological order.
+
+Resume within 1b: compare raw message bodies to extraction and Markdown, recover non-fenced source/terminal evidence and attachment leads, classify remaining schema examples versus complete schemas, and reconcile version chronology. Original repository recovery is not applicable per user clarification. No completion certification yet.
