@@ -1,0 +1,117 @@
+# Historical standalone artifact — src/aletheia_forensis/dupe_mislabel/schemas/duplicate_object.schema.json
+
+Conversation: 4b (697e876d-4aa0-8331-bfcc-5b5d3257f764)
+Raw JSON message ID: c9556696-8968-4398-9000-0a484a7fcc56
+Payload ordinal: 58
+Original path: src/aletheia_forensis/dupe_mislabel/schemas/duplicate_object.schema.json
+
+Historical versioned candidate. Not current canonical implementation and not executed here.
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "DuplicateObjectSchema:1",
+  "title": "DuplicateObjectSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "duplicate_object_id",
+    "policy_snapshot_id",
+    "evidence_snapshot_id",
+    "toolchain_manifest_id",
+    "evaluation_timestamp_utc",
+    "files",
+    "tier",
+    "state",
+    "requirements",
+    "evidence_ids",
+    "identity_scope",
+    "blockers",
+    "confidence",
+    "stop_state"
+  ],
+  "properties": {
+    "schema_version": { "const": "DuplicateObjectSchema:1" },
+
+    "duplicate_object_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+    "toolchain_manifest_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+    "evaluation_timestamp_utc": { "type": "string", "format": "date-time" },
+
+    "files": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file_a_id", "file_b_id"],
+      "properties": {
+        "file_a_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+        "file_b_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+      }
+    },
+
+    "tier": {
+      "type": "string",
+      "enum": [
+        "TIER_1_BYTE_IDENTICAL",
+        "TIER_2_STREAM_IDENTICAL",
+        "TIER_3_CONTENT_EQUIVALENT"
+      ]
+    },
+
+    "state": { "type": "string", "enum": ["DUPLICATE", "NOT_DUPLICATE", "UNKNOWN"] },
+
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["satisfied", "missing", "failed"],
+      "properties": {
+        "satisfied": { "type": "array", "items": { "type": "string" } },
+        "missing": { "type": "array", "items": { "type": "string" } },
+        "failed": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+
+    "evidence_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+    },
+
+    "identity_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identity_scope_key", "identity_scope_status"],
+      "properties": {
+        "identity_scope_key": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" },
+        "identity_scope_status": {
+          "type": "string",
+          "enum": [
+            "SCOPE_VALID",
+            "SCOPE_INVALID_IDENTITY_NOT_RESOLVED",
+            "SCOPE_INVALID_CUT_UNDEFINED",
+            "SCOPE_INVALID_POLICY_MISMATCH"
+          ]
+        }
+      }
+    },
+
+    "blockers": { "type": "array", "items": { "type": "string" } },
+
+    "confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW", "NONE"] },
+
+    "notes": { "type": "string" },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    }
+  }
+}
