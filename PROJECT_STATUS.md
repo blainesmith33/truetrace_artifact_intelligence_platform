@@ -419,3 +419,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9g understanding-first recovery — 2026-12-15
 
 168/171 active direct text bodies matched, 0 alternate texts. Actual 130/482 tree, explicit schema selection, corrected live episodic candidate, header-only evidence constraint, derived policy metadata and QualityObject persistence failure preserved. Empty EC penalties and cross-policy reuse remain unresolved; final quality replay pending. Next: 9h. See [9g reconciliation](recovered_artifacts/698808d4-4390-832a-a5e5-143daae7c5f3/understanding-first-reconciliation.md).
+
+## 9h understanding-first recovery — 2026-12-15
+
+112/112 active direct text bodies matched, 0 alternate texts. Recovered 130/486 tree, explicit user charter, observed 3 quality objects initially EC 1.0/PQ UNKNOWN then EC 0.4/PQ UNKNOWN, real filesystem colon incompatibility and encoded IDs. Full and targeted historical tests reached 100%; dedicated filename/ID invariant pending. Next: 9i. See [9h reconciliation](recovered_artifacts/698a9243-9d74-8330-a70b-6dc0acc0fe6a/understanding-first-reconciliation.md).

@@ -1,0 +1,11 @@
+# 9h understanding-first reconciliation
+
+Historical source recovery, 2026-12-15. Raw: `TrueTrace/9h. AI Operator _ Library Doctor_698a9243-9d74-8330-a70b-6dc0acc0fe6a.raw.json` (blob `0a1d25cff99349838c6a2ca64756be142de92d31`); Markdown blob `6beb6a213814abc321e09c54d6c933ac4f61d369`. Historical evidence only, not new authorization or runtime certification.
+
+- 158 raw nodes; 158 active-chain nodes; 112/112 direct text bodies match Markdown; 0 alternate texts preserved. Prior source recovery: [artifact reconciliation](../../reconciliation/artifact-reconciliation/9h-ARTIFACT-RECONCILIATION.md).
+- User supplied another explicit charter (truth, visual > audio > evidence completeness, PQ monotonic, EC variable, no silent acts, reversible approved actions). Preserve alongside 9f alternate descriptor/charter rather than pick a winner. Actual tree 130 directories, 486 files.
+- Three local quality records under empty penalties were actually persisted: PQ UNKNOWN, EC 1.0, REQUIRES_ESCALATION. Then new policy with string weights (canonical JSON rejects floats) reported persisted ID 7b9515cd50f4b10ccbf9bbf2c69df7513df850ff056bedad2755fd18701b78c9. Three final records each EC 0.4 and PQ UNKNOWN, with 0.40 missing video and 0.20 missing audio evidence penalties. No actual playback quality comparisons. Header-only evidence omission is not missing media streams. Cross-policy reuse remains a binding question.
+- Real removable-media probe demonstrated underscore names work while colon names cannot be created or renamed into (FileNotFoundError). No evidence of specific filesystem type from that probe alone. Encoded filename preserves colon in JSON ID, demonstrated three files with actual IDs and policy/snapshot fields. Old output-only module invocation had exited 0 without work, actual CLI subsequently printed three paths and returned 0.
+- Actual full suite output reached 100% in final transcript, targeted 5 dots, real CLI rerun. Test of atomic rename does not prove crash durability, write-once behavior, independent ID verification or complete coverage. Final temp cleanup is historical; do not rerun commands. Exact persisted JSON not provided, do not fabricate. User selected Option B explicit filename/ID invariant test for 9i, pending here. Next: 9i.
+
+Exhaustive source repair and runtime replay reserved for Codex.
