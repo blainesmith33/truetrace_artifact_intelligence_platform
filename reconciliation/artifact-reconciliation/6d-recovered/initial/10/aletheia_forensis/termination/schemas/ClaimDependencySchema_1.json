@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ClaimDependencySchema_1.json",
+  "title": "ClaimDependencyResolution",
+  "description": "Declarative result of dependency gating. Exactly one resolution path is permitted.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "schema_version"
+  ],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1"
+    },
+
+    "resolved_outcome": {
+      "type": "string",
+      "enum": [
+        "TRUE",
+        "UNKNOWN",
+        "HALT_STRUCTURAL",
+        "HALT_CONFLICT"
+      ]
+    },
+
+    "absence_reason": {
+      "type": "string",
+      "enum": [
+        "OUT_OF_SCOPE",
+        "PREREQUISITE_UNMET",
+        "HALT_PROPAGATED",
+        "INSUFFICIENT_ADMISSIBLE_EVIDENCE"
+      ]
+    }
+  },
+
+  "oneOf": [
+    {
+      "required": ["resolved_outcome"],
+      "not": { "required": ["absence_reason"] }
+    },
+    {
+      "required": ["absence_reason"],
+      "not": { "required": ["resolved_outcome"] }
+    }
+  ]
+}
