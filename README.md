@@ -585,3 +585,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## INDEX-C understanding-first recovery — 2026-12-15
 
 129/132 active direct text bodies matched, 2 alternate texts. Recovered original user intent, source and replacement variants, runtime audit, three raw-only operator messages, governance conflict, and handoff continuity. See [INDEX-C reconciliation](recovered_artifacts/697f88b6-f8e4-8327-9c2e-01ddef72d0c0/understanding-first-reconciliation.md).
+
+## INDEX-D understanding-first recovery — 2026-12-15
+
+50/50 active direct text bodies matched, 0 alternate texts. Recovered the otherwise easy-to-miss completed 10a design and 10b FastAPI handoff, actual entrypoint audit, historical DAMVP identity and mission; qualifies standalone 10a status. See [INDEX-D reconciliation](recovered_artifacts/697fa6db-91bc-8332-ae0b-37be94372ca0/understanding-first-reconciliation.md).
