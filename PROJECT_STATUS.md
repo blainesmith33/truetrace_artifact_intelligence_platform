@@ -300,3 +300,8 @@ Recovered 49 governance/specification-bearing messages (22 not fully contained i
 ## 4b governance-first recovery checkpoint — 2026-12-15
 
 54/54 visible messages matched Markdown; 88/88 fenced bodies matched raw by containment. Twenty existing candidates located, individual equivalence not certified (batch tool limit). Fifteen additional archival files: twelve user messages in evidence archive, three governing handoffs/specifications, ten source/test files and payload provenance index. Historical discrepancies retained. No implementation, canonical selection or runtime testing. Bounded governance-first continuation complete; next 4c.
+
+
+## 4c understanding-first recovery — 2026-12-15
+
+Recovered six significant historical artifacts under `recovered_artifacts/697ea1da-4474-832c-a044-cb245432709f/`: incoming locked handoff, formal sealing notice, user-supplied implementation/test source, historical test results, source tree and final scope lock. Subsystem 4 converts evidence, resolved identity and constrained quality inputs into duplicate/mislabel findings and non-destructive correction proposals; execution authority remains with Subsystem 5. Original terminal evidence records 42 passed, 66 deselected in 0.50s. Historical completion and sealing are not current runtime certification. Understanding-first recovery complete; exhaustive comparison deferred to Codex per user direction. Next: 5a — Safety, Dry-Run & Human Approval.
