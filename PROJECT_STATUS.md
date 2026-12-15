@@ -126,3 +126,14 @@ Known contract conflicts include EvidenceObject schema/path versions, BLAKE3 ID 
 Conversations 4a–4c now have artifact-level reconciliation records. Recovered 20 standalone historical schema/source/test candidates from 4b and 9 hardening/integration test candidates from 4c. Subsystem 4a was design/handoff material without a confidently complete standalone file. Cumulative standalone historical candidates reconstructed across Subsystems 1–4: 92.
 
 Key findings: separate DuplicateObject/MislabelObject/DuplicateCluster/CorrectionPlan contracts; shared IdentityScope; schema resource-package requirements; builder API drift; CorrectionPlan schema shape revisions; BLAKE3 scope IDs; and schema-required, shuffle determinism, Tier 3, negative hard-fail and fuzzer-lite tests. No current implementation or test reproduction is possible until the original source tree is recovered.
+
+
+## Artifact-level reconciliation progress — Subsystem 6a (2026-12-14)
+
+Conversation 6a, `69750557-6988-8332-b355-e6eb770625bd`, has been reviewed at active-branch Markdown level. The matching raw JSON export is present and its source identity checked; complete raw mapping/branch reconciliation remains outstanding.
+
+A standalone reconciliation record now exists at `reconciliation/artifact-reconciliation/6a-ARTIFACT-RECONCILIATION.md`. It inventories 20 historical artifact/specification families, including ArchiveEntry and UnresolvedItemEntry field contracts, NamingProposal safety routing, evidence/policy snapshot binding, global governance addenda, naming grammar, the 12-part naming hardening lock, and the 6b handoff. These are historical specifications (H/P), not proof of current implementation.
+
+No standalone JSON Schemas for the entry/proposal/template/profile contracts, concrete default profile definitions, renderer/sanitizer implementation, or executable tests were demonstrated in the reviewed transcript. Five material reconciliation findings are recorded, including stop-state and evidence-reference schema evolution, quality-outcome eligibility, ambiguity in the reused 6b handoff label, and naming-profile/template integration with Subsystems 4 and 5.
+
+The canonical repository still contains historical exports and reconciliation records, not a verified application source tree or runnable implementation. No implementation has been added or claimed.
