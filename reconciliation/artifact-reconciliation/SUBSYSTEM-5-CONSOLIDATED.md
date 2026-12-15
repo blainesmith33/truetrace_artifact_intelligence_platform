@@ -140,3 +140,8 @@ The user clarified that no original repository exists to recover. Reconstruction
 ## Next work
 
 Map exact raw JSON messages to recovered versions; recover missing non-fenced source and dependencies; reconcile 5b/5c schema contracts; assemble a separate candidate runtime; reproduce tests and verify later execution integration without altering historical artifacts.
+
+
+## Understanding-first consolidation — 2026-12-15
+
+All five conversations 5a–5e reviewed for governing intent and significant evidence. Twenty-one additional archives preserve original charter variants, adopted amendments, artifact contracts, handoffs, source trees, user schema and terminal evidence. Historical Core v1.0 lock (2026-02-01) closes the first five subsystem foundation, not the entire platform. The intended safety boundary separates analysis, proposal, dry-run, explicit human approval and optional authorized execution. Plan-specific approval and scope digests bind reviewed actions/non-actions; changed evidence invalidates approval. Recovered final evaluator validates IDs-only plans and snapshot consistency, emits UNKNOWN_PENDING with NOOP_PLACEHOLDER and no approval request. It does not demonstrate real simulation, upstream action resolution, policy enforcement or authenticated execution. Historical terminal output shows 25 safety test dots and full-suite completion without visible failures; no current replay. Codex owns exhaustive forensic source reconciliation and runtime verification; this consolidation is historical interpretation, not a new lock or authorization. Next: 6a — Archive & Catalog Generator.
