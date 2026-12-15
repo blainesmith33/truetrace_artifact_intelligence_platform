@@ -288,3 +288,10 @@ The 6a Archive & Catalog Generator conversation has now been reviewed at active-
 The same conversation contains two related but distinct workstreams: Archive & Catalog Generator design, and later Naming & Presentation Policy hardening. The naming policy was explicitly locked by the user, but no standalone JSON Schemas for the archive/unresolved entries, naming proposals, templates or profiles, no concrete default profile definitions, and no renderer/sanitizer implementation or tests were demonstrated in this transcript.
 
 The record also preserves unresolved contract and handoff questions rather than silently reconciling them. See `reconciliation/artifact-reconciliation/6a-ARTIFACT-RECONCILIATION.md`, `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md` and `reconciliation/CONFLICT_AND_GAP_REGISTER_v0.1.md`. This is historical specification recovery, not a claim of current implementation.
+
+
+## Subsystem 6b historical artifact recovery
+
+The 6b conversation's 19 numbered implementation payloads and later corrective versions have been preserved as separate historical files in the reconciliation archive. The original exports remain unchanged. The final local archive test result was 19 passing tests, as reported by the user; a full-repository test run and end-to-end Safety execution were not shown.
+
+The reconciliation record identifies material differences between the implementation payloads and the locked 6a contracts. These remain explicit unresolved findings, not silent amendments. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/6b-ARTIFACT-RECONCILIATION.md.
