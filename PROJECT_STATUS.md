@@ -89,3 +89,14 @@ Current repository root and documentation were inspected. Historical findings de
 - Canonical application source and tests remain absent from this repository. Implementation verification is blocked pending recovery of the original working repository/source archive.
 
 Next: message-level and attachment-level raw JSON reconciliation, complete artifact extraction and hashing, version/provenance ledger, then recovery of the original source tree.
+
+
+## Raw payload extraction checkpoint — 2026-12-14
+
+- All 48 raw JSON exports structurally parsed.
+- Visible fenced payload extraction completed across all 48 exports: 3,342 payloads, stored under `reconciliation/payload-extraction/` with message-level provenance.
+- Internal thoughts/reasoning message types were excluded; visible user/assistant/tool text parts were included.
+- Limited credential-pattern scan found no matches in extracted fenced payload bodies. This is not a complete secret audit of non-fenced text or attachments.
+- Artifact classification, exact payload hashing/deduplication, version/supersession mapping, non-fenced attachment extraction and comparison with original source remain outstanding.
+
+See `reconciliation/payload-extraction/INDEX_v0.1.md` and `reconciliation/MASTER_ARTIFACT_REGISTER_v0.1.md`.
