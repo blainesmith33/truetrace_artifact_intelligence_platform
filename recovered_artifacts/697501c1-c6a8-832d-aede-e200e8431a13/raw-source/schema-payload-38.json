@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aletheia-forensis.local/schema/identity_object.schema.json",
+  "title": "IdentityObject",
+  "type": "object",
+
+  "required": [
+    "schema_version",
+    "identity_object_id",
+    "identity_id",
+    "identity_decision_id",
+    "file_id",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "stop_state",
+    "identity_confidence",
+    "safe_for_action",
+    "identity_components",
+    "cut_descriptor_id",
+    "evidence_ids",
+    "evidence_gap_ids",
+    "determinism_envelope",
+    "citations",
+    "rejected_hypotheses",
+    "created_at"
+  ],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["IdentityObjectSchema:1.0"]
+    },
+
+    "identity_object_id": {
+      "type": "string",
+      "description": "Stable content-addressed identifier for this IdentityObject instance (decision artifact)."
+    },
+
+    "identity_id": {
+      "type": "string",
+      "description": "Stable identity grouping node id (title/year/cut boundary + policy/ruleset)."
+    },
+
+    "identity_decision_id": {
+      "type": "string",
+      "description": "Deterministic decision closure hash (identity_id + evidence basis + envelope)."
+    },
+
+    "file_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$",
+      "description": "Authoritative bytes hash of the file (which bytes are being evaluated)."
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$",
+      "description": "Immutable snapshot binding for all authoritative evidence referenced."
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^blake3:[0-9a-f]{64}$",
+      "description": "Immutable policy binding for the rules used."
+    },
+
+    "ruleset_id": {
+      "type": "string",
+      "description": "Optional: named ruleset within a policy snapshot (if you introduce this concept)."
+    },
+
+    "stop_state": {
+      "type": "string",
+      "enum": [
+        "RESOLVED",
+        "UNKNOWN",
+        "UNKNOWN_PENDING",
+        "BLOCKED_HUMAN",
+        "CONFLICT",
+        "HALT_CONFLICT",
+        "HALT_STRUCTURAL"
+      ]
+    },
+
+    "identity_confidence": {
+      "type": "string",
+      "enum": ["CONFIRMED", "AMBIGUOUS", "UNKNOWN"]
+    },
+
+    "safe_for_action": {
+      "type": "string",
+      "enum": ["SAFE_FOR_ACTION", "NOT_SAFE_FOR_ACTION"],
+      "description": "Safety-compatible gating field for Subsystem 5 consumption."
+    },
+
+    "identity_components": {
+      "type": "object",
+      "required": ["title", "release_year", "cut_descriptor_id"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "release_year": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1888, "maximum": 2200 },
+            { "type": "string", "enum": ["UNKNOWN"] }
+          ]
+        },
+        "cut_descriptor_id": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "string", "enum": ["UNKNOWN"] }
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "cut_descriptor_id": {
+      "type": "string",
+      "description": "Canonical identity-defining CutDescriptor id. Must exist and be stable when stop_state=RESOLVED."
+    },
+
+    "evidence_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+      "minItems": 1
+    },
+
+    "evidence_gap_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+      "minItems": 0
+    },
+
+    "citations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["evidence_id", "probe_id_or_claim_type"],
+        "properties": {
+          "evidence_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+          "probe_id_or_claim_type": { "type": "string", "minLength": 1 },
+          "mutual_exclusion_group": { "type": "string" },
+          "artifact_locator": {
+            "type": "object",
+            "description": "Optional structured pointer only. No excerpts."
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+
+    "rejected_hypotheses": {
+      "type": "array",
+      "description": "Explicit rejected hypotheses list with reasons + evidence ids.",
+      "items": {
+        "type": "object",
+        "required": ["hypothesis", "reason", "evidence_ids"],
+        "properties": {
+          "hypothesis": { "type": "string", "minLength": 1 },
+          "reason": { "type": "string", "minLength": 1 },
+          "evidence_ids": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+
+    "determinism_envelope": {
+      "type": "object",
+      "required": [
+        "file_id",
+        "extractors",
+        "schema_versions",
+        "policy_snapshot_id",
+        "evidence_snapshot_id",
+        "model_hash",
+        "advisory_retrieval_set_id"
+      ],
+      "properties": {
+        "file_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+        "extractors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["binary_hash", "config_hash"],
+            "properties": {
+              "binary_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+              "config_hash": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" }
+            },
+            "additionalProperties": true
+          }
+        },
+
+        "schema_versions": {
+          "type": "object",
+          "description": "Record schema versions for all referenced artifacts.",
+          "additionalProperties": { "type": "string", "minLength": 1 }
+        },
+
+        "policy_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+        "evidence_snapshot_id": { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+
+        "model_hash": {
+          "description": "If no ML is used, set explicitly to 'NONE' (no implicit defaults).",
+          "oneOf": [
+            { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+            { "type": "string", "enum": ["NONE"] }
+          ]
+        },
+
+        "advisory_retrieval_set_id": {
+          "description": "If no advisory is referenced, set explicitly to 'NONE'.",
+          "oneOf": [
+            { "type": "string", "pattern": "^blake3:[0-9a-f]{64}$" },
+            { "type": "string", "enum": ["NONE"] }
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+
+  "allOf": [
+    {
+      "if": {
+        "properties": { "stop_state": { "const": "RESOLVED" } },
+        "required": ["stop_state"]
+      },
+      "then": {
+        "properties": {
+          "identity_confidence": { "const": "CONFIRMED" },
+          "safe_for_action": { "const": "SAFE_FOR_ACTION" }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stop_state": {
+            "enum": [
+              "UNKNOWN",
+              "UNKNOWN_PENDING",
+              "BLOCKED_HUMAN",
+              "CONFLICT",
+              "HALT_CONFLICT",
+              "HALT_STRUCTURAL"
+            ]
+          }
+        },
+        "required": ["stop_state"]
+      },
+      "then": {
+        "properties": {
+          "safe_for_action": { "const": "NOT_SAFE_FOR_ACTION" }
+        }
+      }
+    }
+  ],
+
+  "additionalProperties": true
+}
