@@ -1,0 +1,22 @@
+CHAT 9i — CHECKPOINT (Option B hardening: quality.persist filename encoding invariants)
+
+WHAT WAS REQUIRED
+- Add one invariant test asserting filesystem-safe filename encoding for QualityObject persistence.
+- Assert encoding replaces ":" -> "_" in persisted filename.
+- Assert canonical IDs inside JSON remain untouched ("blake3:<hex>").
+- No production code changes.
+
+WHAT CHANGED (AUTHORITATIVE)
+- Modified file: src/aletheia_forensis/tests/test_quality_persist.py
+- File content hash (BLAKE3): blake3:91eabcbdcf16118903a25fec8fd5dc545332964c6c62e32e1fffd347b298e6e5
+- New test added: test_persist_quality_object_filename_encoding_preserves_id_integrity
+
+EXECUTION PROOF (AUTHORITATIVE)
+- Log: logs/sessions/quality_persist_optionB_2026-02-10T16:28:37-07:00.log
+- Command recorded: PYTHONPATH=src .venv/bin/python -m pytest -q
+- Result: PASS (100%)
+
+STATUS
+- Option B hardening objective satisfied.
+- Ready for next gated action on user command.
+
