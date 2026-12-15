@@ -1,0 +1,62 @@
+{
+  "$id": "ArchiveListSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "rows"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "ArchiveListSchema:1"
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "identity_object_id",
+          "evidence_snapshot_id",
+          "policy_snapshot_id"
+        ],
+        "properties": {
+          "identity_object_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "quality_object_id": {
+            "type": ["string", "null"],
+            "minLength": 1
+          },
+          "rendered_name": {
+            "type": ["string", "null"],
+            "minLength": 1
+          },
+          "evidence_snapshot_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "policy_snapshot_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  }
+}
