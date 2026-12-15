@@ -170,3 +170,8 @@ The final handoff from 6b calls 6c consumer-only and declares 6b frozen. That is
 ## 10. Verification limits
 
 The active-branch Markdown was read sequentially. The raw JSON source identity/header was checked, but complete raw mapping/branch and attachment reconciliation remains outstanding. Recovered code payloads were not executed in this environment. No current user filesystem was accessed, and no full-repository tests were run here.
+
+
+## 6b understanding-first recovery — 2026-12-15
+
+Four archives preserved under `recovered_artifacts/697f158e-8764-8328-816a-92e56734f455/`: incoming charter/naming policy, final user terminal/tree evidence, Core charter/freeze/6c handoff, and original user source contracts. Catalog architecture includes naming renderer/templates/profiles, ArchiveEntry, UnresolvedItemEntry, NamingProposal, presentation models, ArchiveList, UnresolvedList and CatalogOutput. Historical user output shows 19 archive tests completed without failure and tree of 46 directories/279 files. Historical freeze dated 2026-02-01 is not independent conformance certification. All ten previously documented implementation gaps retained, including schema enforcement, provenance, canonical selection, naming policy and safety integration. Existing 19 first-issued source payloads and later revisions remain intact. No implementation changes; exhaustive engineering verification assigned to Codex. Next: 6c, verify actual historical scope against consumer-only handoff.
