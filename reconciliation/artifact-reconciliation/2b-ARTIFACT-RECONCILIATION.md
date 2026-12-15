@@ -40,3 +40,8 @@ The current TrueTrace repository has no application source or test suite. All re
 2. Check 2c for further identity/cut hardening or supersession.
 3. Reconstruct the final schema, builder, ID and validation test set as a coherent versioned package only after full source comparison.
 4. Reproduce tests in the original environment once recovered.
+
+
+## 2b artifact recovery checkpoint — 2026-12-15
+
+Governance-first recovery: original user locked status declaration (4dcc9ed), ten active contract-bearing messages and four alternate text messages (097d837), user source/evidence and three unmatched Markdown bodies (28bb820). 75/75 existing fenced bodies matched raw messages by containment; 60/63 visible text bodies matched Markdown. Eleven existing standalone candidates located and payload containment register recorded. Four original user artifacts and unwrapped replacement schema preserved. Structural comparison of 2a payload 38 and 2b payload 43 identifies only the cut_descriptor_id oneOf sentinel exclusion change (2b257c1). Original user schema parses as JSON despite historical missing-comma claim. Locked status declaration appears in implementation chat while referring to future 2b; provenance inconsistency retained. No runtime work or canonical selection. Next conversation 2c if present, otherwise 3a; verify tree before proceeding. Exhaustive extraction and non-text tool payload reconciliation not certified.
