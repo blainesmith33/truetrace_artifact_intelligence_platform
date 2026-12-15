@@ -557,3 +557,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9n understanding-first recovery — 2026-12-15
 
 156/156 active direct text bodies matched, 3 alternate texts. Actual first test-media move and full printed apply report recovered; user requires drive-root quarantine. Nested routing failure/partial apply and historical plan byte collision preserved. Actual census 5,786 files; four-file test after quarantine, full-library progress update pending. Next 9o. See [9n reconciliation](recovered_artifacts/698d1189-7b10-8332-afe6-df5b5b266799/understanding-first-reconciliation.md).
+
+## 9o understanding-first recovery — 2026-12-15
+
+106/106 active direct text bodies matched, 2 alternate texts. Recovered real full-library diagnostic scan, harness failure and correction, output provenance, heuristic limits, user mission, and original v4 operating contract/handoff. See [9o reconciliation](recovered_artifacts/698d429b-428c-8331-97ad-3684c255f9c8/understanding-first-reconciliation.md).
