@@ -124,6 +124,3 @@ def persist_policy_snapshot(
             created_utc=created_utc,
             policy=policy_obj,
         )
-
-this one is the first, here is the second
-
