@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "DeterminismEnvelopeSchema_1.json",
+  "title": "DeterminismEnvelope",
+  "description": "Mandatory determinism envelope binding for all Subsystem 6 artifacts.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "file_hash",
+    "extractor_binary_hash",
+    "extractor_config_hash",
+    "schema_version",
+    "policy_snapshot_id",
+    "evidence_snapshot_id"
+  ],
+
+  "properties": {
+    "file_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "file_bytes_hash": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+
+    "extractor_binary_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "extractor_config_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "schema_version": {
+      "type": "string",
+      "const": "1"
+    },
+
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "model_hash": {
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+
+    "advisory_retrieval_set_id": {
+      "type": ["string", "null"],
+      "minLength": 1
+    }
+  }
+}
