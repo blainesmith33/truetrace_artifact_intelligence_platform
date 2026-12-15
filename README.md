@@ -415,3 +415,8 @@ Recovered 49 governance/specification-bearing messages (22 not fully contained i
 ## 4c understanding-first recovery — 2026-12-15
 
 Recovered six significant historical artifacts under `recovered_artifacts/697ea1da-4474-832c-a044-cb245432709f/`: incoming locked handoff, formal sealing notice, user-supplied implementation/test source, historical test results, source tree and final scope lock. Subsystem 4 converts evidence, resolved identity and constrained quality inputs into duplicate/mislabel findings and non-destructive correction proposals; execution authority remains with Subsystem 5. Original terminal evidence records 42 passed, 66 deselected in 0.50s. Historical completion and sealing are not current runtime certification. Understanding-first recovery complete; exhaustive comparison deferred to Codex per user direction. Next: 5a — Safety, Dry-Run & Human Approval.
+
+
+## 5a understanding-first recovery — 2026-12-15
+
+Five governing archives preserved under `recovered_artifacts/697504c5-a578-8330-a1fc-e2a5e2e65436/`: original charter/safety specification, governance patches, locked status and 5b handoff, core Plan/ApprovalRecord/RejectionRecord contracts, and per-action approval/hash-mode amendment history. Safety separates analysis, proposal, dry-run, explicit human approval and optional execution; approval is plan-specific and invalidated by changed evidence. Amendment adoption and implementation remain to be established from later conversations. No new requirements or runtime certification. Next: 5b.
