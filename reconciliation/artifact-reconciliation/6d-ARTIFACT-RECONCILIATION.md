@@ -190,3 +190,8 @@ The project-index completion block was issued despite these untested gaps. It mu
 ## 8. Verification limits
 
 This review used the active-branch Markdown and matching raw JSON source identity. The full raw mapping/alternate branches were not reconciled. Recovered code was not executed in this environment. The user-reported test outputs and tree were not independently reproduced. The current working tree after the final runtime additions is not available here.
+
+
+## 6d understanding-first recovery — 2026-12-15
+
+Five archives preserved under `recovered_artifacts/697f7d23-c678-832d-aa5f-0d4c8411e4d0/`: incoming charter/specification, original terminal evidence, intermediate tree, runtime hardening/correction history, historical lock/handoff. Historical tests progressed from 26 to 30 passing termination tests, with full-suite progress reaching 100%. Existing 26 initial payloads and five revisions retained. All 14 prior defect/omission categories remain unresolved, notably schema_version rejected by manual validator despite schema requirement, removed post-halt guard, incomplete absence accounting, scope-insensitive propagation, mutable dictionaries, missing determinism bindings and unproven non-bypassability. The 51-directory/322-file tree predates final runtime additions. Historical lock is not independent conformance certification. No repairs or runtime testing performed. Next: Subsystem 6 consolidation, then Subsystem 7.
