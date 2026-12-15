@@ -1,0 +1,36 @@
+GLOBAL GOVERNANCE (LOCKED; APPLIES TO ALL SUBSYSTEMS)
+
+Determinism envelope: outputs deterministic iff all identical:
+
+file_hash/file_bytes (authoritative)
+extractor_binary_hash
+extractor_config_hash
+schema_version
+policy_snapshot_id
+evidence_snapshot_id
+toolchain_manifest_id
+model_hash (if used)
+advisory_retrieval_set_id (if referenced)
+
+Any change => new evaluation => new artifact IDs.
+
+Evidence snapshot binding required:
+Every persisted artifact must reference immutable evidence_snapshot_id and policy_snapshot_id.
+
+Schema compatibility & version enforcement:
+Unknown/unsupported schema_version => HARD FAIL.
+
+Stop-state algebra is authoritative and exclusive:
+RESOLVED, UNKNOWN, UNKNOWN_PENDING, BLOCKED_HUMAN, CONFLICT, HALT_CONFLICT, HALT_STRUCTURAL
+No aliases or new states permitted.
+
+Authoritative vs descriptive boundary:
+Filenames/folders/tags are NEVER authoritative and cannot drive decisions.
+
+Advisory outputs are strictly non-authoritative:
+Advisory data may only explain/display; it must never influence decisions, comparisons, or stop-state transitions.
+
+Toolchain Manifest is mandatory for any run producing persisted artifacts:
+All persisted artifacts must reference toolchain_manifest_id. Missing manifest => HARD FAIL.
+
+────────────────────────────────────────

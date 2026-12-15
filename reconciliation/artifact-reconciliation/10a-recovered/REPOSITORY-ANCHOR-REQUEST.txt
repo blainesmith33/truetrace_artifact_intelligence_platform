@@ -1,0 +1,9 @@
+NEXT USER ACTIONS (FOR 10a; USER RUNS, THIS CHAT INTERPRETS)
+────────────────────────────────────────
+Paste outputs for these two commands to anchor 10a:
+1) Where artifacts live / storage entrypoints:
+   rg -n --hidden --no-ignore-vcs -S "artifact|persist|store|evidence_store|output_dir|write_" src/aletheia_forensis
+
+2) How run_library is meant to be called (function surface):
+   sed -n '1,220p' src/aletheia_forensis/run_library.py
+

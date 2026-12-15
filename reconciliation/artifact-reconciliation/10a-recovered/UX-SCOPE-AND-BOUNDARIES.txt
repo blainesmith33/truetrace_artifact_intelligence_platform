@@ -1,0 +1,31 @@
+SUBSYSTEM 10 GOAL (WEB UX SHELL + LOCAL AI INTERFACE)
+────────────────────────────────────────
+Build a local Web UX shell that:
+- provides a clean user interface to run/inspect Aletheia Forensis outputs
+- integrates with local AI for explanations/summaries (advisory only)
+- never compromises determinism, evidence hierarchy, or safety
+
+Critical boundary:
+Subsystem 10 is ALWAYS non-authoritative.
+It may display artifacts, trigger runs, and request advisory explanations,
+but it must never generate/modify authoritative artifacts or drive decisions.
+
+Subsystem 10 must never apply filesystem mutations.
+Any “rename/move/delete” remains proposal-only unless/until an executor exists in a dedicated subsystem.
+
+────────────────────────────────────────
+ALLOWED INTERACTIONS (AUTHORITATIVE SAFE INTERFACE)
+────────────────────────────────────────
+Subsystem 10 may:
+- Read persisted artifacts from storage (QC outputs, identity outputs, quality outputs, archive catalog outputs).
+- Display determinism envelope and evidence/policy snapshot bindings.
+- Trigger a “run” ONLY via an explicit, logged interface (e.g., calling Python entrypoints or a narrow API).
+- Request advisory explanations (from Subsystem 8), explicitly labeled NON-AUTHORITATIVE.
+
+Subsystem 10 may NOT:
+- Create authoritative artifacts itself.
+- Change identity/quality/stop-states.
+- Execute filesystem changes.
+- Treat descriptive metadata as authoritative.
+
+────────────────────────────────────────

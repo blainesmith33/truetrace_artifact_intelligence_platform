@@ -1,0 +1,20 @@
+IMPLEMENTATION OPTIONS (TO BE DECIDED IN 10a; NO CODING HERE)
+────────────────────────────────────────
+Option 10-A: Custom Web App
+- Backend API: FastAPI (Python) for artifact browsing + run triggering. (FastAPI official docs) [cite:turn0search2]
+- Frontend: simple SPA (React/Vite) or server-rendered minimal UI.
+- Best long-term control and governance isolation.
+
+Option 10-B: “Python-first” UI
+- Streamlit for dashboards (artifact browsing, drilldowns, reports). (Streamlit docs) [cite:turn0search0]
+- Fastest path to a usable local UI.
+
+Option 10-C: “Model UI” platform (chat UX)
+- Open WebUI is a self-hosted offline-capable AI interface supporting local runners/openai-compatible APIs. [cite:turn0search4]
+- SECURITY NOTE: Open WebUI has had recent vulnerability reporting; if used, pin versions and disable risky features unless you fully trust endpoints. [cite:turn0news35]
+- This is good for “talking to the system,” but should not replace a deterministic artifact UI.
+
+Subsystem 10 can also combine approaches:
+- Streamlit/FastAPI for deterministic artifact UI + Open WebUI separately for chat/advisory.
+
+────────────────────────────────────────

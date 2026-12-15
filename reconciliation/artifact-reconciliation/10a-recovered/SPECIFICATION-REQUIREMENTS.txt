@@ -1,0 +1,13 @@
+WHAT MUST BE LOCKED IN 10a (SPEC OUTPUT)
+────────────────────────────────────────
+10a must produce a locked spec defining:
+1) UX scope: what pages/views exist (Runs, Library, Titles, Conflicts, Quality compare, Archive catalog, Unresolved list, Evidence drilldown).
+2) Data contract: which artifact schemas are read, how they are located, and what fields are displayed.
+3) Run triggering: exactly what function/API is called; what inputs allowed; logging requirements.
+4) Advisory integration: how Subsystem 8 is invoked; how outputs are labeled non-authoritative; how conflicts are displayed.
+5) Security posture: local-only binding defaults; auth model (if any); threat assumptions.
+6) Determinism display: always show determinism envelope fields and snapshot IDs per artifact.
+
+Once 10a is locked, implementation begins in Subsystem 10b.
+
+────────────────────────────────────────

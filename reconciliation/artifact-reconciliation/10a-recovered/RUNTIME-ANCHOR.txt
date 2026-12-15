@@ -1,0 +1,16 @@
+CURRENT REPO RUNTIME ANCHOR (AUTHORITATIVE AT SUBSYSTEM 10 START)
+────────────────────────────────────────
+Repo: src/aletheia_forensis (51 directories, 328 files; pytest PASS 100% as of 2026-02-01)
+
+Key modules present:
+- archive/ (Naming Conventions & Presentation) — LOCKED post-7a
+- advisory subsystem exists (Subsystem 8) — advisory-only, non-authoritative
+- safety subsystem exists — approvals/dry-run, IDs-only plan wrapper
+
+Option B ground-truth constraints (authoritative context):
+1) run_library has no CLI help surface.
+2) No executor found that applies renames/moves/deletes beyond lock cleanup.
+3) archive/catalog output not wired into run_library/runners by searched integration points.
+4) SafetyPlanSchema:1 is IDs-only; evaluator does not derive executable actions.
+
+────────────────────────────────────────
