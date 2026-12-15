@@ -69,3 +69,8 @@ Raw mapping has 133 nodes, all on current ancestry: 53 user text, 53 assistant t
 | locks-user-v1.py | b5131f6f-4431-42f5-a443-7eeaf8eec2f7 | 4e0788d |
 
 The v2 canonical JSON conversational preamble is excluded from the standalone source, retained in the message archive. User source is historical, not canonical. Remaining: raw fenced extraction body comparison, schema/example classification and chronological version mapping; no exhaustive completion claim.
+
+
+## 1b payload reconciliation checkpoint — 2026-12-15
+
+All 217 existing extracted fenced bodies matched their raw source message after trailing whitespace trimming. Chronological register and all 14 JSON-labelled historical examples preserved in `recovered_artifacts/69793642-8adc-8326-82e6-56d4e22431c8/raw-payload-chronology-and-schema-examples.md` (dd35a19). These examples are not complete JSON Schema documents; no schemas synthesized. Version order mapped using active ancestry, not extraction ordinal. The bounded 1b continuation tasks are complete; extraction exhaustiveness and cross-conversation version reconciliation are not certified. Next artifact recovery target: 1c. No implementation or execution performed.
