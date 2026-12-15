@@ -149,3 +149,11 @@ The 6b historical conversation has been reviewed and its 19 numbered full-file p
 The user supplied the final working-tree snapshot (46 directories, 279 files) and reported 19/19 archive-local tests passing. This does not establish a full-repository regression pass, runtime schema validation, run_library integration, or Safety approval execution.
 
 The review identified material gaps against the locked 6a contract: incomplete ArchiveEntry and UnresolvedItemEntry fields, incomplete NamingProposal/Safety approval binding, absent runtime archive schema enforcement in the final recorded code path, incomplete stop-state and evidence provenance enforcement, missing canonical identity uniqueness enforcement, incomplete naming conformance, and limited test coverage. These are recorded as unresolved; the historical 6b freeze declaration is preserved but is not treated as an independent conformance audit.
+
+
+## Subsystem 6c artifact-level recovery — 2026-12-14
+
+The full 6c active-branch transcript has been reviewed. The full Core v1.0 Project Charter was extracted verbatim into reconciliation/authoritative/ALETHEIA_FORENSIS_PROJECT_CHARTER_CORE_V1.0_VERBATIM.md. The final 6c specification block was preserved as issued in reconciliation/artifact-reconciliation/6c-SUBSYSTEM-6-SPEC-AS-ISSUED.md. The reconciliation report is reconciliation/artifact-reconciliation/6c-ARTIFACT-RECONCILIATION.md.
+
+6c contains seven initial hardening suggestions, Steps 8–30, ten hostile audit vectors and four meta-adversarial vectors. No implementation code, schemas, validators, tests or CI were created. The final 6d handoff block does not include the Project Charter verbatim and is a condensed derivative of the full hardening text. Several unresolved design issues are recorded, including advisory handling contradictions, metadata tie interpretation, claim/run/stop-state vocabulary mapping, missing terminology registry, incomplete rule-to-test mapping, amendment-boundary ambiguity, post-halt accounting boundary, and missing implementation schemas. The claim that all ambiguity was eliminated is not supported by formal verification.
+
