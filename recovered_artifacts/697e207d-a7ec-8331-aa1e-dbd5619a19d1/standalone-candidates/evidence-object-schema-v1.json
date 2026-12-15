@@ -1,0 +1,69 @@
+# Historical standalone artifact — src/aletheia_forensis/schema/schemas/evidence_object.schema.json
+
+Conversation: 1c (697e207d-a7ec-8331-aa1e-dbd5619a19d1)
+Raw JSON message ID: 836e7ab6-858d-46b1-b62f-2c4e05961298
+Payload ordinal: 22
+Original path: src/aletheia_forensis/schema/schemas/evidence_object.schema.json
+Disposition: Complete JSON Schema payload.
+
+Preserved as historical source. Not executed or declared current canonical implementation.
+
+{
+  "$id": "aletheia-forensis/schemas/evidence_object.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceObject (header-only)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "object_type",
+    "evidence_object_id",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "file_hash",
+    "extractor_binary_hash",
+    "extractor_config_hash"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.0$"
+    },
+    "object_type": {
+      "type": "string",
+      "const": "EvidenceObject"
+    },
+
+    "evidence_object_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+
+    "evidence_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+
+    "file_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "file_size": {
+      "type": "integer",
+      "minimum": 0
+    },
+
+    "extractor_binary_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "extractor_config_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}
