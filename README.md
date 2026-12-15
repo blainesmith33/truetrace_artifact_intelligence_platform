@@ -425,3 +425,8 @@ Five governing archives preserved under `recovered_artifacts/697504c5-a578-8330-
 ## 5b understanding-first recovery — 2026-12-15
 
 Four governing/evidence archives preserved under `recovered_artifacts/697eb8ab-b864-832a-bcf4-49054cb082be/`: locked core object contracts, user-adopted action-ID and hash-mode amendments, historical source tree and implementation assessment, charter and final 5c handoff. Plan is the sole approvable object; ApprovalRecord is the sole recorded approval; RejectionRecord is mandatory on blocked plans/approvals. Historical tree shows safety schemas, validators, rejection builder and tests existed; contents and test success not independently established. Canonical hashing, dry-run and execution gating remained unfinished at handoff. Earlier 19 source payloads remain preserved without merging versions. No runtime work. Next: 5c.
+
+
+## 5c understanding-first recovery — 2026-12-15
+
+Three significant archives preserved under `recovered_artifacts/697ef601-3e14-8330-baf9-4243d6940454/`: nine safety boundary/artifact specification steps, original charter and final handoff variants, and original final source tree (41 directories, 234 files). Scope-lock digests bind proposed actions and non-actions; safety artifacts separate plans, reports, approval requests/records, stops and rejections. Existing 37 recovered implementation payloads remain intact. Historical green-test claims not independently supported by user terminal pass output located in this review; earlier findings on incomplete plan hash recomputation, report builders versus simulation, timestamp-sensitive IDs and execution authority retained. No redesign or runtime work. Next: 5d — Safety Evaluator & Orchestration Layer.
