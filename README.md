@@ -314,3 +314,10 @@ The artifact-level audit found material untested gaps in schema enforcement, cla
 The 7a conversation is preserved through the user's explicit freeze confirmation. Twelve full-file replacements have been extracted into the recovery archive. The user reported a full-repository pytest run reaching 100% and supplied a 51-directory/328-file tree.
 
 The artifact audit records cross-chat gaps against 6a, including naming-policy conformance, profile vocabulary, runtime schema validation, same-version schema changes, unresolved-state semantics, NamingProposal safety binding, manifest resolution, deep immutability and determinism. The historical freeze is preserved; unresolved findings are carried forward rather than silently changing frozen code. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/7a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 8a historical design recovery
+
+The 8a design chat is preserved through its freeze confirmation. Seven standalone hardening/handoff documents were extracted into the recovery archive. The tree remained unchanged at 51 directories / 328 files, with no advisory implementation files present.
+
+The artifact audit found unresolved design ambiguities and an incomplete 8b handoff: the handoff does not contain the full verbatim Project Charter or full hardening artifacts, despite claiming completeness. It also lacks a finalized schema/validator contract for several required artifacts. See PROJECT_STATUS.md and reconciliation/artifact-reconciliation/8a-ARTIFACT-RECONCILIATION.md.
