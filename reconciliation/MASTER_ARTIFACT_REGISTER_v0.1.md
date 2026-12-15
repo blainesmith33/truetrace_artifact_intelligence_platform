@@ -85,3 +85,14 @@ Conversation-level recovery is complete. Artifact-level recovery and raw JSON re
 - Extraction includes visible user, assistant and tool message text parts; internal thoughts/reasoning message types are excluded.
 - A limited credential-pattern scan reported zero matches in these fenced payload bodies. This is not a full archive secret audit and does not cover non-fenced text or attachments.
 - Payloads remain candidates. They have not yet been classified as complete standalone files, hashed/deduplicated, versioned, or reconciled against original source code.
+
+
+## Artifact-level extraction progress — first dependency slice
+
+- Subsystem 1a, 1b and 1c now have individual artifact-reconciliation records under `reconciliation/artifact-reconciliation/`.
+- 1a: 178 raw fenced payloads reviewed; examples and normative snippets preserved, but no complete standalone file confidently promoted from that conversation alone.
+- 1b: 217 raw fenced payloads reviewed; 11 standalone historical source/test candidates reconstructed, including two separate PolicySnapshot persistence versions.
+- 1c: 62 raw fenced payloads reviewed; 12 standalone historical schema/source/test/handoff candidates reconstructed, including multiple EvidenceObject schema and implementation versions.
+- Total standalone candidates reconstructed in this first slice: 23. They remain historical candidates, not current canonical code.
+- Concrete conflicts recorded: `util/` vs `utils/`; storage import paths; `blake3_hex` helper naming; bare 64-hex vs `blake3:` identifiers; EvidenceObject package layout and schema path; multiple `snapshot_store.py` replacements.
+- The original working source tree is still required to determine which candidates actually landed and ran.
