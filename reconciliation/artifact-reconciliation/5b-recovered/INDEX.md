@@ -25,3 +25,8 @@ Source: `TrueTrace/5b. Safety, Dry-Run & Human Approval System_697eb8ab-b864-832
 | test_safety_plan_schema_v2-v2.py | 3095 | 5838 |
 
 Later patches and handoff preserved separately. Hash-enforced mode was initially proposed to fail closed until hashing existed, then changed to allow validation without recomputation in Task 1. This is a bootstrap-only gap, not execution authorization. The final handoff acknowledges canonical hashing, dry-run, execution gate and integration harness absent. Schema versions 1 and 2 coexist in historical proposals; do not silently merge. No runtime tests reproduced.
+
+
+## 5b understanding-first recovery — 2026-12-15
+
+Four governing/evidence archives preserved under `recovered_artifacts/697eb8ab-b864-832a-bcf4-49054cb082be/`: locked core object contracts, user-adopted action-ID and hash-mode amendments, historical source tree and implementation assessment, charter and final 5c handoff. Plan is the sole approvable object; ApprovalRecord is the sole recorded approval; RejectionRecord is mandatory on blocked plans/approvals. Historical tree shows safety schemas, validators, rejection builder and tests existed; contents and test success not independently established. Canonical hashing, dry-run and execution gating remained unfinished at handoff. Earlier 19 source payloads remain preserved without merging versions. No runtime work. Next: 5c.
