@@ -127,3 +127,8 @@ These findings are recorded, not silently corrected:
 ## 9. Verification limits
 
 The source Markdown and raw JSON files are present and their blob identities were recorded. This review inspected the complete active-branch Markdown transcript in sequential ranges, plus the raw JSON header. It did not yet perform full raw-JSON mapping/branch reconciliation, extract/hash every embedded fenced payload, or search external/local storage for alternate standalone copies of the schemas, profiles, code or tests. No runtime behavior was tested.
+
+
+## 6a understanding-first recovery — 2026-12-15
+
+Three archives under `recovered_artifacts/69750557-6988-8332-b355-e6eb770625bd/` preserve original charter/archive design, user governance addenda, and naming policy/locked handoff. Archive/catalog consumes authoritative identity and playback quality without promoting descriptive or advisory data into truth; naming-driven changes route through safety. Locked naming v1 specifies missing-field hard failure, optional block omission, canonical formatting, template-owned separators, NFC sanitization, 240 UTF-8 byte limit, no truncation or collision suffixes, structured diagnostics and template/profile identity binding. Naming is presentation, not identity resolution or execution. Design closure historical; implementation not certified. Next: 6b.
