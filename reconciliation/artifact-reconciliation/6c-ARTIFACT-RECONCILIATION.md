@@ -170,3 +170,8 @@ These are not claimed to be absent from every possible storage location; they ar
 ## 9. Verification limits
 
 The active-branch Markdown was read in full sequential ranges. The raw JSON source identity/header was checked but full mapping/alternate-branch reconciliation was not performed. No code, schemas, validators, tests or CI were executed or created in 6c. The report does not claim formal proof or complete closure of all possible ambiguity.
+
+
+## 6c understanding-first recovery — 2026-12-15
+
+Five additional governing archives preserved under `recovered_artifacts/697f28c0-4568-832f-bffc-f7abc0feb5fc/`: incoming charter, full hardening history (24 source messages covering 30 steps), adversarial scenarios (11 source messages covering 14 vectors), formal freeze/specification, and final 6d handoff variants. Actual historical scope shifted from consumer integration to platform-wide governance hardening: atomic claims, dependency graph, evidence admissibility, scope exhaustiveness, explanation firewall, terminal stops, explicit non-production, immutable determinism envelopes, amendments and terminal output contract. No executable implementation created in 6c. Prior eleven ambiguity/conflict categories and implementation-readiness gaps remain intact; condensed specification is not a substitute for full historical sources. Conceptual audits are not formal verification. No new governance or runtime changes. Next: 6d — implementation of governance/output contracts.
