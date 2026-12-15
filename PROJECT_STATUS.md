@@ -112,3 +112,10 @@ The first dependency slice (Subsystem 1 conversations 1a–1c) has been examined
 - Version conflicts include PolicySnapshot persistence replacements, EvidenceObject schema/implementation variants, package layout, schema paths, hash helper naming and BLAKE3 ID formatting.
 
 See `reconciliation/artifact-reconciliation/1a-ARTIFACT-RECONCILIATION.md`, `1b-ARTIFACT-RECONCILIATION.md` and `1c-ARTIFACT-RECONCILIATION.md`. Source recovery remains blocked until the original working repository/archive is located.
+
+
+## Artifact-level reconciliation progress — Subsystems 1–3
+
+Artifact-level records have been created for 1a–1c, 2a–2b and 3a–3c. Sixty-three standalone historical source/schema/test/spec candidates have been reconstructed with provenance (1b: 11; 1c: 12; 2a: 5; 2b: 11; 3b: 19; 3c: 5). Conversations 1a and 3a were primarily design/examples and did not yield complete standalone files with sufficient context.
+
+Known contract conflicts include EvidenceObject schema/path versions, BLAKE3 ID formatting, IdentityObject/identity_id/identity_object_id semantics, UNKNOWN sentinel oneOf exclusivity, PQ monotonicity, policy-only EC penalties, QualityObject canonical form, and a potential schema-validation bypass in a historical QualityObject persistence fallback. These are documented in `reconciliation/artifact-reconciliation/` and are not yet resolved against original source.
