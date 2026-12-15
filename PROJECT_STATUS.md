@@ -157,3 +157,16 @@ The full 6c active-branch transcript has been reviewed. The full Core v1.0 Proje
 
 6c contains seven initial hardening suggestions, Steps 8–30, ten hostile audit vectors and four meta-adversarial vectors. No implementation code, schemas, validators, tests or CI were created. The final 6d handoff block does not include the Project Charter verbatim and is a condensed derivative of the full hardening text. Several unresolved design issues are recorded, including advisory handling contradictions, metadata tie interpretation, claim/run/stop-state vocabulary mapping, missing terminology registry, incomplete rule-to-test mapping, amendment-boundary ambiguity, post-halt accounting boundary, and missing implementation schemas. The claim that all ambiguity was eliminated is not supported by formal verification.
 
+
+
+## Subsystem 6d artifact-level recovery — 2026-12-14
+
+The full 6d active-branch transcript has been reviewed. Twenty-six initial full-file payloads and five later revisions/additions were extracted into the TrueTrace recovery archive. See:
+- reconciliation/artifact-reconciliation/6d-ARTIFACT-RECONCILIATION.md
+- reconciliation/artifact-reconciliation/6d-recovered/INDEX.md
+
+The user reported 26 termination tests passing after the initial implementation, then 30 termination tests passing after runtime additions, and a full repository pytest run reaching 100%. These are retained as bounded historical evidence.
+
+The review found unresolved implementation gaps despite those passing tests: schema_version contradiction between ClaimSchema and validator allowlist; no runtime invocation of JSON Schema validation; missing determinism/snapshot bindings on several artifact schemas; incomplete claim fields; broken missing-claim absence accounting in the orchestrator; no integrated post-halt evaluation guard; scope-insensitive halt propagation; terminal assembly ignoring expected claim IDs; mutable dictionaries in a frozen result; and no proof that existing runners cannot bypass run_library.
+
+The user-provided 51-directory/322-file tree was captured before the runtime additions. No final tree after those additions was supplied. Subsystem 6d's historical lock and Project Index completion claims are preserved, but cannot be treated as proof of complete conformance.
