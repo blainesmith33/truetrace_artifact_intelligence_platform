@@ -45,3 +45,8 @@ No application source or tests are present in the current TrueTrace repository. 
 - Extract remaining full test files and any missing shared-core modules.
 - Reconcile 3a/3b/3c and 9g PolicySnapshot/EC compatibility.
 - Recover original source tree and run the full tests before declaring Subsystem 3 complete.
+
+
+## 3b governance-first recovery checkpoint — 2026-12-15
+
+113 raw/active nodes, 84/85 visible text bodies matched Markdown, 109/109 fenced bodies matched raw by containment. Thirteen original governance and implementation evidence messages archived, including unmatched body (fba1d39). Locked status and authoritative tree preserved independently; twelve additional source files recovered, including missing builder v2, signals, core helpers and tests. Existing standalone directory contains 18 files rather than reported 19. Historical version register records EC and QualityObject chronology without merging. No original repository recovery, implementation or runtime testing. Bounded recovery continuation complete; exhaustive extraction and cross-conversation equivalence not certified. Next: 3c.
