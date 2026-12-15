@@ -411,3 +411,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9e understanding-first recovery — 2026-12-15
 
 99/116 active direct text bodies matched, 6 alternate texts. Critical user scope restored: interactive governed scan/propose/approve/apply/terminate, quality priority video/audio/metadata, and user-authored Master v5 operating contract. Unsafe filename-based fixer preserved as non-executable evidence and its historical disablement recorded. Original locked charter remains UNKNOWN if not located. Next: 9f. See [9e reconciliation](recovered_artifacts/69816bc2-fbd0-8333-8d4a-91dfb0a3b84c/understanding-first-reconciliation.md).
+
+## 9f understanding-first recovery — 2026-12-15
+
+95/95 active direct text bodies matched, 2 alternate texts. Recovered exact user charter, actual source inventories, Safety bridge test evidence and live location-index failure with placeholder IDs. Handoff mislabeled a different charter as verbatim and asserted only dev ergonomics despite unresolved approval/provenance concerns. Next: 9g. See [9f reconciliation](recovered_artifacts/6987edff-d5a8-8326-b150-0bf6d0cc1501/understanding-first-reconciliation.md).
