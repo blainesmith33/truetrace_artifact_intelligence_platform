@@ -56,3 +56,8 @@ Recovered 37 historical payload files, including two proposed diffs, full-file r
 | scope_lock-v2.py | 5738 |
 | test_build_min-v2.py | 5841 |
 | HANDOFF-5d.md | 6348 |
+
+
+## 5c understanding-first recovery — 2026-12-15
+
+Three significant archives preserved under `recovered_artifacts/697ef601-3e14-8330-baf9-4243d6940454/`: nine safety boundary/artifact specification steps, original charter and final handoff variants, and original final source tree (41 directories, 234 files). Scope-lock digests bind proposed actions and non-actions; safety artifacts separate plans, reports, approval requests/records, stops and rejections. Existing 37 recovered implementation payloads remain intact. Historical green-test claims not independently supported by user terminal pass output located in this review; earlier findings on incomplete plan hash recomputation, report builders versus simulation, timestamp-sensitive IDs and execution authority retained. No redesign or runtime work. Next: 5d — Safety Evaluator & Orchestration Layer.
