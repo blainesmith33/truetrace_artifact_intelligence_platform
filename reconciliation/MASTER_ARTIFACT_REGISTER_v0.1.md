@@ -30,8 +30,8 @@ A historical completion claim is not V. A path mentioned in a conversation is no
 | 3 Quality (PQ/EC) | QualityObject, PQ/EC signals, penalty config, PolicySnapshot binding, evidence coverage/gaps, comparison, persistence, snapshot runner, CLI, schemas/tests | 3a–3c; 9g | H/P; no current source | G: reconcile EC semantics, penalty versions, PolicySnapshot and compatibility |
 | 4 Duplicate & Mislabel | DuplicateObject, MislabelObject, DuplicateCluster, tier requirements, identity scope, CorrectionPlan, strict validators, negative/integration/determinism tests | 4a–4c | H/P; no current source | G: reconcile tiers, equivalence rules and physical-occurrence targeting |
 | 5 Safety & Approval | PlanSchema revisions, DryRunReport, ApprovalRequest/Record, RejectionRecord, StopArtifact, scope locks, evaluator/types, policy checks, determinism binding, tests | 5a–5e | H/P; no current source | G: reconcile schema revisions and execution-time authorization validity |
-| 6 Archive & Termination | ArchiveEntry, UnresolvedItemEntry, archive/list/catalog schemas, builders/assemblers, naming outputs, claims/dependencies/admissibility, stop states, DeterminismEnvelope, TerminalOutput, propagation/tests | 6a–6d | H/P; no current source | G: reconcile final 6c specification with 6d implementation payloads |
-| 7 Naming & Presentation | Naming templates, presentation profiles, sanitization, schemas, renderers, archive integration and tests | 7a; 6b/6d | H/P; no current source | G: verify naming authority, compatibility and archive integration |
+| 6 Archive & Termination | ArchiveEntry, UnresolvedItemEntry, archive/list/catalog schemas, builders/assemblers, NamingProposal, claims/dependencies/admissibility, stop states, DeterminismEnvelope, TerminalOutput, propagation/tests | 6a–6d | H/P; no current source | 6a reviewed: prose contracts and naming-policy lock recovered; standalone schemas/profiles/renderer/tests not demonstrated. G: reconcile 6a schema/governance evolution, 6b naming handoff label, final 6c specification and 6d implementation payloads |
+| 7 Naming & Presentation | Naming templates, presentation profiles, sanitization, schemas, renderers, archive integration and tests | 7a; 6a; 6b/6d | H/P; no current source | 6a adds a locked 12-part naming policy and 6b handoff; G: reconcile 6a/7a scope and implementation destination, verify concrete profiles, schema, renderer, compatibility and archive integration |
 | 7 Content Filtering & Editing (historical designation) | EditTimeline v1.0, EditedOutputPlan v1.0, output segregation, quality-preservation constraint, design lock | 11a | H/P/R; standalone extracts exist | G: design-only; implementation/distribution authorization unverified |
 | 8 Advisory Intelligence | AdvisoryPacket, RetrievalSet, retrieval binding/validation, advisory config/runner, hypotheses/explanations, language guard, post-run integration, CLI, boundary/inertness/non-consumption tests | 8a–8d | H/P; no current source | G: contracts/tests are not proof of live local model or RAG runtime |
 | 9 AI Operator / Library Doctor | DoctorReport, OperatorRun/Scope, evidence/occurrence discovery, diagnostics, CorrectionPlans, Safety Bundle, dry-run, approval, executor, quarantine, CLI/runners, persistence/tests | 9a–9p | H/P; no current source | G: historical states conflict on executor existence and full lifecycle completion |
@@ -42,6 +42,7 @@ A historical completion claim is not V. A path mentioned in a conversation is no
 ## Standalone historical artifacts already reconstructed
 - Subsystem 1–8 hardening specifications from Project Index (a).
 - Subsystem 6c final specification.
+- Subsystem 6a Archive & Catalog / Naming & Presentation Policy reconciliation record (`reconciliation/artifact-reconciliation/6a-ARTIFACT-RECONCILIATION.md`).
 - Project Index (c) recovery handoff.
 - Project charter and mission statement extracts.
 - Subsystem 9 completion-gap/recovery record.
@@ -110,3 +111,14 @@ Key unresolved contracts include EvidenceObject schema and package-path evolutio
 Artifact-level records now cover 4a–4c. 4a yielded no confidently complete standalone file; 4b yielded 20 standalone historical schema/source/test candidates; 4c yielded 9 standalone hardening/integration test candidates. Total standalone candidates reconstructed across Subsystems 1–4 is now 92.
 
 Subsystem 4 findings include separate DuplicateObject, MislabelObject, DuplicateCluster and CorrectionPlan contracts; shared IdentityScope; strict schema package/resource loading; builder API drift; CorrectionPlan schema-shape revisions; BLAKE3 identity-scope requirements; and additional schema-required, shuffle-determinism, tier-3, negative-hard-fail and fuzzer-lite tests. These remain historical candidates pending original source recovery and reproducible execution.
+
+
+## Artifact-level extraction progress — Subsystem 6a
+
+- Reviewed the active-branch Markdown export for 6a and checked its matching raw JSON source identity.
+- Created `reconciliation/artifact-reconciliation/6a-ARTIFACT-RECONCILIATION.md`.
+- Recovered 20 artifact/specification families, including the original charter, archive/unresolved entry contracts, NamingProposal safety routing, evidence/policy snapshot rules, governance addenda, naming grammar, renderer/sanitizer contract, diagnostics and 6b handoff.
+- All 20 are classified H/P (historical material present in preserved exports); none is promoted to current canonical implementation or independently verified behavior.
+- No standalone JSON Schemas, concrete default profile definitions, renderer/sanitizer implementation or executable tests were demonstrated in the reviewed 6a transcript.
+- Five material reconciliation findings were recorded: stop-state enum drift; evidence-reference evolution; quality-outcome/catalog eligibility; ambiguity in the reused 6b handoff label; and naming-profile/template integration with Subsystems 4 and 5.
+- Full raw JSON message/branch reconciliation and payload-level hashing remain outstanding.
