@@ -1,0 +1,1693 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "69750828-4ed8-832a-83fe-c347777e6032",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6974dec47f088191abec5ecd536467af",
+  "create_time": 1769277482.241244,
+  "current_node": "68abea14-c92d-46fc-9be2-e99395035e71",
+  "default_model_slug": "gpt-5-2",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "0246b41f-9fba-40ac-963c-46a9f4074ef0": {
+      "children": [
+        "b6582027-e2dc-4cf9-8135-6fe97b660074"
+      ],
+      "id": "0246b41f-9fba-40ac-963c-46a9f4074ef0",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. ✅\n\n**Subsystem 7 — Content Filtering & Editing Engine** is now **FORMALLY FROZEN** with the following status fully in effect:\n\n- **DESIGN COMPLETE**\n- **CONCEPTUAL SCOPE LOCKED**\n- **ALL GLOBAL GOVERNANCE APPLIED**\n- **NO OPEN QUESTIONS**\n- **REFERENCE-ONLY FROM THIS POINT FORWARD**\n\nI will treat this chat as:\n\n- **Read-only authoritative design**\n- **Non-modifiable**\n- **Non-implementing**\n- **Escalation target only** if a defect or ambiguity is discovered during implementation\n\nAll future work for this subsystem will occur exclusively in **Subsystem 7b (Implementation)**, with a clean runtime and code context.\n\nNo further suggestions, questions, or changes are pending or required here.\n\nYou are clear to proceed to the next chat."
+          ]
+        },
+        "create_time": 1769888147.379823,
+        "end_turn": true,
+        "id": "0246b41f-9fba-40ac-963c-46a9f4074ef0",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "3fcf834f-183d-40e6-ac38-99712f2b5981",
+          "request_id": "0ab404c4-18ea-461e-b55e-33eeca54269f",
+          "search_result_groups": [],
+          "turn_exchange_id": "ec48c5a6-1005-44e2-828f-5b83f9215147"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "87ca5e18-89c5-4a15-82e4-6c465731f2f7"
+    },
+    "0a5e37d9-2e3f-4163-b6d1-5936d82b1c55": {
+      "children": [
+        "b3e2adf7-8a00-4f8b-9de6-5fa8491d107e"
+      ],
+      "id": "0a5e37d9-2e3f-4163-b6d1-5936d82b1c55",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM — AUTHORITATIVE VS DESCRIPTIVE DATA** is now **globally binding** and **explicitly enforced** within Subsystem 7 (Content Filtering & Editing). Below is the **formal, additive integration**, ensuring clarity, enforcement, and system-wide consistency.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 AUTHORITATIVE VS DESCRIPTIVE DATA (LOCKED)\n\n#### Authority Class Definitions\n\nThe system distinguishes **data by authority class** into two categories:\n\n1. **AUTHORITATIVE** (binding for decision-making and comparison):\n   - **EvidenceObjects** and **EvidenceSnapshots**\n   - **Derived objects** bound to evidence, including:\n     - IdentityObject\n     - QualityObject\n     - DuplicateObject\n     - ArchiveEntry\n     - Plans (e.g., `EditTimeline`, `EditedOutputPlan`)\n     - Approvals\n   - **PolicySnapshot** (immutable, foundational policy)\n\n2. **DESCRIPTIVE** (non-authoritative, for display and explanation only):\n   - **Filenames**, folder names, paths\n   - Embedded **media metadata** (tags, titles, comments)\n   - Human-readable **labels**, summaries, and descriptions\n   - **Advisory text** or **explanations** from external sources, heuristics, or machine learning\n\n---\n\n#### Descriptive Data Restrictions (Non-Negotiable)\n\n**Descriptive data MUST NOT**:\n\n- Influence **decisions** or **comparisons** (e.g., which file is chosen)\n- Resolve **ambiguity** or **conflict**\n- Override **conflicts** between authoritative data sources\n- Advance or resolve a **stop-state**\n- Justify an **action** (e.g., applying an edit, initiating an approval)\n\nDescriptive data serves **only as supplementary explanation** and **should never be treated as evidence**.\n\n---\n\n#### Conflict Resolution Rule\n\nIf **descriptive data** conflicts with **authoritative data**, **authoritative data always prevails**.\n\n- Example: If a file’s filename contradicts the **authoritative evidence** (e.g., media fingerprint or hash), the **evidence** must govern all decisions.\n- Descriptive data may be recorded **only for explanation purposes**, **display** in reports, or **providing additional context**.\n\n---\n\n#### Application to Subsystem 7\n\n1. **Editing Logic**:  \n   - **Descriptive metadata** (e.g., filename, title) may **never** be used to resolve identity, duplication, or quality questions.\n   - **Editing decisions** (e.g., skipping, muting) must cite **authoritative evidence**, not metadata tags or filenames.\n\n2. **Approval Logic**:  \n   - Approval UIs **MUST** display **authoritative evidence**.\n   - **Descriptive data** may be displayed for **clarification** but **cannot** influence the decision.\n\n---\n\n#### Advisory Data Interaction\n\n- **Advisory suggestions**, such as those from Subsystem 8, **MUST be treated as descriptive data**.\n- Advisory suggestions can **explain possible actions** but **cannot resolve any ambiguity** in the data or influence actions without binding to **authoritative evidence**.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- **Data integrity**: decisions are **based on evidence** and not prone to manipulations by non-authoritative metadata.\n- **Clear distinctions**: between **what is authoritative** and **what is for display or explanation**.\n- **Auditability**: descriptive data is only used for **explanations** and **reports**; never for decision-making.\n- **Consistency**: the system will always act on **verified evidence**, not assumptions based on labels or titles.\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 data, artifacts, workflows, and approvals  \n**Override:** None permitted\n\nAt this stage, **Subsystem 7 is fully sealed**. The system’s behavior is governed by the **rigorous enforcement** of these principles.\n\nYou now have two paths to move forward:\n\n1. **Declare Subsystem 7 COMPLETE**  \n2. Lock additional **definition-only** items:  \n   - **Identity Fork vs. Derivative Artifact Rules**  \n   - **Admissible Evidence Classes for Editing Decisions**\n\nState your decision."
+          ]
+        },
+        "create_time": 1769318147.740905,
+        "end_turn": true,
+        "id": "0a5e37d9-2e3f-4163-b6d1-5936d82b1c55",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "b4b8bbbc-be87-42f8-90e7-afd639262b33",
+          "request_id": "98321a96-4b99-4884-8da3-2cde71a6e94b",
+          "turn_exchange_id": "88b09eff-66b8-4864-a802-ca3b213d2538"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "82110d94-5fc8-46bd-a58c-b208a175f8d5"
+    },
+    "0e6012a2-b40f-41d3-a96d-25933ce097d1": {
+      "children": [
+        "dbae7157-c6f2-4f12-bc84-f712fe066080"
+      ],
+      "id": "0e6012a2-b40f-41d3-a96d-25933ce097d1",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes — **but only as locked governance transfers, not new design work**.\n\nNothing in this chat introduces *new concepts* that contradict or expand earlier subsystems, **however several items here are global invariants that must be explicitly present (or referenced) in other chats to prevent governance drift**.\n\nBelow is the **exact, minimal transfer list**, with **no vague “go fix” language**.\n\n---\n\n## 🔁 REQUIRED TRANSFERS TO OTHER CHATS (GOVERNANCE ONLY)\n\nThese are **copy-exact governance addendums** that must be present anywhere artifacts are produced, compared, approved, or persisted.\n\n### 1. **Evidence Snapshot Binding (LOCKED)**\n**Must be present in:**\n- Subsystem 1 — Evidence & Fingerprinting  \n- Subsystem 2 — Identity Resolution & Cut Logic  \n- Subsystem 3 — Quality Assessment (PQ / EC)  \n- Subsystem 4 — Duplicate & Mislabel Detection  \n- Subsystem 5 — Safety, Dry-Run & Human Approval  \n- Subsystem 6 — Catalog / Archive Generator  \n- Subsystem 8 — Advisory Intelligence Layer  \n\n**Why:**  \nSubsystem 7 formalized this rigorously; all other subsystems already *assume* it. This makes it explicit everywhere.\n\n---\n\n### 2. **Schema Compatibility & Version Enforcement (LOCKED)**\n**Must be present in:**\n- All subsystems that create or ingest structured artifacts (1–8)\n\n**Why:**  \nSubsystem 7 made hard-fail behavior explicit. This prevents silent schema drift elsewhere.\n\n---\n\n### 3. **Stop-State Algebra (LOCKED)**\n**Must be present in:**\n- Subsystems 2–8 (anywhere decisions, plans, or approvals exist)\n\n**Why:**  \nSubsystem 7 enforces mandatory explicit states. All other subsystems must be equally strict.\n\n---\n\n### 4. **Advisory Non-Authority (LOCKED)**\n**Must be present in:**\n- Subsystem 8 (primary)\n- Subsystems 2, 3, 4, 5, 7 (consumers)\n\n**Why:**  \nSubsystem 7 relies on the **removal-invariance guarantee** (“remove advisory, behavior unchanged”). That guarantee must be system-wide.\n\n---\n\n### 5. **Authoritative vs Descriptive Data (LOCKED)**\n**Must be present in:**\n- Subsystems 2, 3, 4, 6, 7, 8\n\n**Why:**  \nSubsystem 7 makes it explicit that filenames, tags, and metadata can *never* justify edits or plans. This rule must be uniform.\n\n---\n\n### 6. **Determinism Envelope & Reproducibility (LOCKED)**\n**Must be present in:**\n- All artifact-producing subsystems (1–8)\n\n**Why:**  \nSubsystem 7 explicitly records envelope elements. Others must do the same or comparisons become invalid.\n\n---\n\n## ❌ NOT TRANSFERRED (BY DESIGN)\n\nThese **stay isolated to Subsystem 7** and should **NOT** be copied elsewhere:\n\n- EditTimeline v1.0 schema  \n- EditedOutputPlan v1.0 schema  \n- Edited Output Segregation Rule  \n- Quality Preservation Constraint (editing-specific)\n\nThey are **downstream-only** and intentionally quarantined.\n\n---\n\n## ✅ FINAL ANSWER\n\n- **Yes**, governance addendums must be transferred.\n- **No**, there is **no new conceptual work** required in other chats.\n- Transfers are **exact, additive, and lock-preserving**.\n- No subsystem logic changes, only enforcement consistency.\n\nIf you want, next we can:\n- Move to the **next subsystem chat**, or  \n- Do a **final global audit checklist** before code.\n\nYour call."
+          ]
+        },
+        "create_time": 1769469965.828045,
+        "end_turn": true,
+        "id": "0e6012a2-b40f-41d3-a96d-25933ce097d1",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "7c9c9863-df08-4280-81f1-de1a77ed3b2a",
+          "request_id": "dbe8278a-c57a-45af-afff-1434c9d74a95",
+          "turn_exchange_id": "de7704ec-7156-47bc-afd9-da85c1c89256"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "1a479c67-07a0-42fa-af92-8f37ecbc1180"
+    },
+    "11f8ab8c-96b6-4651-aaf2-96aa18da7e55": {
+      "children": [
+        "9f4edc29-11a2-40c5-af82-3b8ea3c3e99a"
+      ],
+      "id": "11f8ab8c-96b6-4651-aaf2-96aa18da7e55",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "We are **not** in a subsystem chat right now.\n\nWe are in the **transfer / coordination chat** that you’re using to:\n\n- audit Subsystem 7 conceptually,\n- extract locked governance addendums,\n- and generate **exact copy/paste blocks** for other subsystem chats.\n\n**Current state:**\n- ✅ Subsystem 1 — done  \n- ⏸ Subsystem 2 — blocks already provided, waiting for you to paste them\n\nSo to be explicit:\n\n- **This chat:** transfer + governance hardening (meta-chat)  \n- **Last target:** Subsystem 2 — *Identity Resolution & Cut Logic*  \n- **Next action:** you paste the Subsystem 2 blocks, then say **“done”**\n\nOnce you confirm that, we move on to **Subsystem 3 (Quality Assessment – PQ / EC)**.\n\nNo guessing, no ambiguity."
+          ]
+        },
+        "create_time": 1769882153.312014,
+        "end_turn": true,
+        "id": "11f8ab8c-96b6-4651-aaf2-96aa18da7e55",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "718b52f3-3d4d-4134-9d34-f416763cb156",
+          "request_id": "d18c6b6b-c00c-44f2-be06-67241b677417",
+          "search_result_groups": [],
+          "turn_exchange_id": "a6a8737e-a248-404d-b01f-b79eb4a41c09"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "a78cb861-ef9c-44e7-a536-a85616b00c82"
+    },
+    "1a479c67-07a0-42fa-af92-8f37ecbc1180": {
+      "children": [
+        "0e6012a2-b40f-41d3-a96d-25933ce097d1"
+      ],
+      "id": "1a479c67-07a0-42fa-af92-8f37ecbc1180",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "is there anything that needs to be transferred to any other chats?"
+          ]
+        },
+        "create_time": 1769495164.567,
+        "end_turn": null,
+        "id": "1a479c67-07a0-42fa-af92-8f37ecbc1180",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "dbe8278a-c57a-45af-afff-1434c9d74a95",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "de7704ec-7156-47bc-afd9-da85c1c89256"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "23194150-984a-4dfb-b032-124f26329c4d"
+    },
+    "1ed19cdb-dc1c-46d7-b8a4-420000e6f01a": {
+      "children": [
+        "52768b51-c4e6-4ec1-82e0-a4fa0947c2be"
+      ],
+      "id": "1ed19cdb-dc1c-46d7-b8a4-420000e6f01a",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM — EVIDENCE SNAPSHOT BINDING** is now **globally authoritative** and **explicitly enforced within Subsystem 7 (Content Filtering & Editing)**. What follows is the **formal, additive binding**—precise, non-interpretive, and enforcement-ready.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 EVIDENCE SNAPSHOT BINDING (LOCKED)\n\n#### Scope of Enforcement\n\nThis addendum applies to **all persisted Subsystem 7 artifacts**, without exception, including but not limited to:\n\n- `EditTimeline v1.0`\n- `EditedOutputPlan v1.0`\n- Dry-run edit proposals\n- Human approval packets\n- Audit and explanation records\n- Any Subsystem 7 output that references identity, quality, duplication, or policy conclusions\n\n---\n\n#### Mandatory Binding Rule (Non-Negotiable)\n\nAny Subsystem 7 artifact that represents a **conclusion, comparison, plan, or approval**  \n**MUST bind to exactly one immutable**:\n\n- `evidence_snapshot_id`\n\nThis binding is **required at creation time**, **validated at persistence**, and **re-validated at approval**.\n\n---\n\n#### Permitted Evidence References (Exclusive)\n\nSubsystem 7 artifacts **MUST reference evidence only via**:\n\n- `evidence_snapshot_id`\n- `evidence_id`\n  - either directly\n  - or indirectly via the bound snapshot\n\nNo other evidence reference mechanism is permitted.\n\n---\n\n#### Explicit Prohibitions\n\nSubsystem 7 artifacts **MUST NOT**:\n\n- Depend on “current state” or live evidence\n- Re-evaluate, reinterpret, or refresh evidence at read time\n- Mix EvidenceObjects from multiple snapshots\n- Implicitly widen or narrow the evidence set after creation\n- Substitute filenames, logs, or tool output for EvidenceObjects\n\nAny such behavior constitutes a **structural violation**.\n\n---\n\n#### Snapshot Integrity Enforcement\n\nAn artifact is **INVALID and MUST hard-fail** if:\n\n- `evidence_snapshot_id` is missing\n- `evidence_snapshot_id` does not resolve to a known immutable snapshot\n- Referenced `evidence_id` values are not members of the snapshot\n- Multiple snapshots are referenced\n- Snapshot integrity status is unknown or failed\n\nFailure is **terminal**, not recoverable by warning or fallback.\n\n---\n\n#### Advisory Interaction (Subsystem 8)\n\n- AdvisoryPackets that reference authoritative Subsystem 7 results:\n  - **MUST bind to the same `evidence_snapshot_id`**\n- Advisory material that cannot bind to a snapshot:\n  - may exist only as **non-authoritative, non-executable commentary**\n  - must not be promoted into Subsystem 7 artifacts\n\nNo advisory exception path exists.\n\n---\n\n#### Human Approval Safety\n\nApproval UIs **MUST**:\n\n- Display the bound `evidence_snapshot_id`\n- Prevent approval if snapshot binding is missing, unresolved, or invalid\n- Guarantee the human is approving **exactly the evidence state analyzed**\n\nA human **cannot approve** a plan whose evidence could later change.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- Temporal immutability of editing decisions\n- Forensic traceability years later\n- Immunity to evidence drift\n- Deterministic replays and audits\n- Absolute separation between analysis-time truth and runtime convenience\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 persisted artifacts  \n**Override:** None permitted\n\nAt this point, **Subsystem 7 is fully governed**. The only remaining items, if you want absolute completeness, are *not governance* but *definition*:\n\n1. **Identity Fork vs. Derivative Artifact Rules** (when an edit creates a new identity)  \n2. **Admissible Evidence Classes for Editing** (what qualifies as valid evidence for skip/mute decisions)\n\nBoth are optional; neither affects safety correctness.\n\nState whether you want to lock either—or declare Subsystem 7 complete."
+          ]
+        },
+        "create_time": 1769317551.020405,
+        "end_turn": true,
+        "id": "1ed19cdb-dc1c-46d7-b8a4-420000e6f01a",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "648a693d-2cd1-4d8d-af8d-cd2845c516b5",
+          "request_id": "82a912cb-bab6-4a58-a11f-1694802abca4",
+          "turn_exchange_id": "f76161ec-2a85-4c1b-9e6f-1aa73b3fe75a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3493a3a5-867c-4e6c-864d-5175dbf9ce55"
+    },
+    "1fbda000-3a87-4622-9f71-9acf08dd0dd7": {
+      "children": [
+        "87ca5e18-89c5-4a15-82e4-6c465731f2f7"
+      ],
+      "id": "1fbda000-3a87-4622-9f71-9acf08dd0dd7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. ✅\n\nThis chat is **Subsystem 7 — Content Filtering & Editing (Phase 2)**.  \nI am aligned to that scope and will treat everything here as **Subsystem 7–specific**, with all **LOCKED governance** in force.\n\nReady to proceed with the next step when you are."
+          ]
+        },
+        "create_time": 1769882221.751338,
+        "end_turn": true,
+        "id": "1fbda000-3a87-4622-9f71-9acf08dd0dd7",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "678ccbe4-0e59-4504-a306-0987128e90c3",
+          "request_id": "608bc7c0-5c03-4ca3-ad3b-cba0770e708f",
+          "search_result_groups": [],
+          "turn_exchange_id": "661c53d6-9bbf-487c-8af0-afec86dae752"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "9f4edc29-11a2-40c5-af82-3b8ea3c3e99a"
+    },
+    "23194150-984a-4dfb-b032-124f26329c4d": {
+      "children": [
+        "1a479c67-07a0-42fa-af92-8f37ecbc1180"
+      ],
+      "id": "23194150-984a-4dfb-b032-124f26329c4d",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Let's go through everything in this chat step by step. Here’s a breakdown of what we have so far, and I’ll let you know if there are any questions or suggestions I have for hardening, clarifying, or improving things conceptually before we move on to code implementation.\n\n### 1. **Project Charter**  \n- The Project Charter defines the **truth** (evidence), **quality** (objective metrics), and **safety** (human approval and review).\n- The principles outlined, like **evidence over assumption** and **safety by design**, set a strong foundation for governance.\n\n**Questions/Suggestions:**\n- The charter already covers a lot of ground, but for **future expansion**, it may be useful to add a section on *error handling and system failures*. How should the system handle cases where something goes critically wrong during a dry-run or approval? This might help with traceability and logging during the implementation stage, but I don't think it's absolutely necessary at this stage.\n\n---\n\n### 2. **Subsystem 7 (Content Filtering & Editing)**  \n- **Locking down** the schema, authority boundaries, advisory interactions, and deterministic behavior is solid.\n- The **rules** for **quality preservation** and **descriptive vs. authoritative data** are crucial for making sure editing doesn’t unintentionally impact quality rankings or identity resolution.\n  \n**Questions/Suggestions:**\n- **Schema Enforcement**: One thing we might want to revisit is **versioning** and **schema evolution** over time. If you're planning on extending or modifying the schema as you implement the system, we could discuss **backward compatibility strategies** or versioning standards (e.g., using JSON Schema with versioned changes).\n  \n- **Advisory Data**: The **advisory non-authority** rule is well enforced. Just a thought: how will users (or operators) **acknowledge advisory deferrals**? Perhaps a clear **audit trail or log entry** would be useful whenever an advisory conflict is deferred. It's a small addition, but it could make tracing decision-making clearer.\n\n---\n\n### 3. **Governance Addendums (STOP-STATE, SCHEMA COMPATIBILITY, EVIDENCE BINDING)**  \n- These addendums solidify system behaviors, especially around **evidence snapshot binding**, **stop-state algebra**, and **schema compatibility**.\n  \n**Questions/Suggestions:**\n- **Stop-State Algebra**: The stop-state algebra rules are clear. One small suggestion: **documenting** the exact conditions under which each stop-state is triggered (e.g., \"BLOCKED_HUMAN\" when manual review is required) might be useful as a reference for developers or for maintaining consistency across subsystems. It's already enforced, but having a **manual reference** could save time later.\n\n- **Determinism Envelope**: This section is crucial to ensure **reproducibility**. As part of future code implementation, will you be considering **timestamping each artifact’s determinism envelope** at the time of creation? This could help with **debugging** or **reproducing specific artifact states** over time if needed.\n\n- **Schema Compatibility**: The \"hard-fail\" on schema mismatches is a strong safety measure. One small idea: you may want to add **custom error messages** when a schema fails, specifying which field or version caused the issue, just for ease of debugging when you implement the code.\n\n---\n\n### 4. **Advisory vs Authoritative Data**  \n- The clear distinction between **authoritative** and **descriptive** data is excellent. It provides a **line of defense** against incorrect assumptions made by metadata (e.g., filenames, tags).\n  \n**Questions/Suggestions:**\n- **Advisory Material as Descriptive Data**: One thing we might consider when working on the code is creating an **advisory flag** that’s easily detectable within the artifact structure. This will allow us to automatically flag and separate non-authoritative advisory outputs. This would simplify any future **audit workflows** or data filtering tasks. Not absolutely necessary, but it would streamline things long-term.\n\n---\n\n### 5. **General Suggestions for Hardening**  \n- Overall, the **guardrails** are well-defined. However, there might be a few **conceptual areas** we could **harden**:\n  - **Human approval workflow**: While it's well-understood that humans approve actions, **automated audit logging** of these approvals, their justifications, and specific **advisory output** that was **deferred** might help in large-scale deployment.\n  - **Error Handling Strategy**: I’m not sure how detailed your error handling is at this stage, but for a project like this, a system that **catches, logs, and resolves errors** in a **transparent way** is vital. Consider having **structured exception logging** (e.g., a structured JSON format) to capture the state and all relevant context of the system at the time of an error.\n\n---\n\n### 6. **Moving Forward to Code**  \nNow that we've drilled down on everything conceptually, I have a few suggestions for **code implementation**:\n\n- **Version Control**: Ensure versioning and **backward compatibility** strategies are built into the **schema evolution process**. Tools like **JSON Schema** could help enforce **validations**, but the ability to **track schema changes** might be useful long-term.\n  \n- **Testing Strategy**: As the system evolves, extensive testing (both **unit and integration**) should be planned to ensure the system respects all governance rules, especially around **schema enforcement** and **determinism**. This is particularly important when working with **advisory data** since it must never overwrite authoritative results.\n\n---\n\n### Final Conclusion:\nI don’t have any more conceptual questions or suggestions at this point. Everything is well thought-out, and the rules are clear. If you feel comfortable with these principles, **we can move forward to code implementation** for this chat!\n\nLet me know your decision or if you have any final questions before moving on to the next phase."
+          ]
+        },
+        "create_time": 1769324639.208727,
+        "end_turn": true,
+        "id": "23194150-984a-4dfb-b032-124f26329c4d",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "3097d116-cacd-4fc1-8787-d290b22a017e",
+          "request_id": "46a20b94-f809-4e73-9baf-3a9c1f2d43c9",
+          "turn_exchange_id": "a3583ca1-093f-4872-919c-c95b6792bec4"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "b3e2adf7-8a00-4f8b-9de6-5fa8491d107e"
+    },
+    "3493a3a5-867c-4e6c-864d-5175dbf9ce55": {
+      "children": [
+        "1ed19cdb-dc1c-46d7-b8a4-420000e6f01a"
+      ],
+      "id": "3493a3a5-867c-4e6c-864d-5175dbf9ce55",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nEVIDENCE SNAPSHOT BINDING (LOCKED)\n\nAny persisted artifact that represents a conclusion, comparison, plan,\napproval, or catalog output MUST bind to an immutable evidence_snapshot_id.\n\nThis includes (non-exhaustive):\n- IdentityObjects\n- QualityObjects\n- DuplicateObjects\n- Correction / Naming / Edit Plans\n- ApprovalRecords\n- ArchiveEntries\n- AdvisoryPackets (when referencing authoritative results)\n\nArtifacts MUST reference evidence only by:\n- evidence_snapshot_id\n- evidence_id (directly or via the snapshot)\n\nArtifacts MUST NOT:\n- depend on “current state” evidence\n- reinterpret or re-evaluate evidence at read time\n- mix evidence from multiple snapshots\n\nIf evidence_snapshot_id is missing, mismatched, or unresolved, the artifact\nis INVALID and MUST hard-fail."
+          ]
+        },
+        "create_time": 1769317549.403,
+        "end_turn": null,
+        "id": "3493a3a5-867c-4e6c-864d-5175dbf9ce55",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "82a912cb-bab6-4a58-a11f-1694802abca4",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "f76161ec-2a85-4c1b-9e6f-1aa73b3fe75a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "f0d0eef7-5b35-4d41-bb1f-5764d7b47efd"
+    },
+    "35662f50-0f86-493a-86a0-1baf31aee1f7": {
+      "children": [
+        "4ed5c3ea-30c7-4f14-8582-e8f1a440ac54"
+      ],
+      "id": "35662f50-0f86-493a-86a0-1baf31aee1f7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Subsystem 7 Patch (Content Filtering & Editing)\nAdd: EditTimeline v1.0 and EditedOutputPlan v1.0 Schemas\n\nLock timeline event fields, evidence IDs, confidence, and source.\n\nAdd: Edited Output Segregation Rule\n\nEdited files:\n\nnever replace originals\n\nnever join canonical archive\n\nnever enter dedupe/quality loops\n\nAdd: Advisory Suggestions Must Stay Advisory\n\nIf using Subsystem 8 suggestions, they must remain flagged and require review."
+          ]
+        },
+        "create_time": 1769307804.481,
+        "end_turn": null,
+        "id": "35662f50-0f86-493a-86a0-1baf31aee1f7",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "d794c1b9-df6d-4bb2-ae77-dfa4cc307116",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "1ed01a6a-75be-4e7f-8d1e-1f14957802dd"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3a715455-ace5-4798-ad04-edd0f30f4ac6"
+    },
+    "3a715455-ace5-4798-ad04-edd0f30f4ac6": {
+      "children": [
+        "35662f50-0f86-493a-86a0-1baf31aee1f7"
+      ],
+      "id": "3a715455-ace5-4798-ad04-edd0f30f4ac6",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Understood. This is now your **authoritative Project Charter** for:\n\n**Aletheia Forensis – Movie Library Quality Control & Archive System**  \n(including the Phase-2 Content Filtering & Editing Engine)\n\nI am treating this exactly as you intend:\n\n- Locked\n- Canonical\n- Precedence over all future subsystem specs\n- Never paraphrased\n- Never reinterpreted\n- Always the first block in any subsystem chat you create\n\nIt cleanly formalizes everything you’ve been implicitly designing:\n\n- Truth before convenience  \n- Evidence hierarchy  \n- Monotonic quality  \n- Determinism  \n- Human authority  \n- Silence over speculation  \n- Dry-run before action  \n- Reversibility  \n- Objective PQ over metadata  \n- Ambiguity as a penalty, not a shrug  \n\nAnd the Phase-2 editing subsystem is correctly scoped as **downstream, non-authoritative, and non-destructive by default** — which preserves the forensic integrity of the core system.\n\nFrom here, the correct next move (when you’re ready) is exactly what you were doing earlier:\n\nCreate subsystem chats one at a time, each starting with this charter verbatim, then the subsystem’s scope and rules, for example:\n\n1. Evidence & Fingerprinting Engine  \n2. Identity Resolution & Cut Logic  \n3. Quality Assessment Engine (PQ / EC)  \n4. Comparison & Ranking  \n5. Correction Planning & Dry-Run Engine  \n6. Catalog & Archive Generator  \n7. Internet Evidence Cache  \n8. Audit & Explainability Layer  \n9. (Later) Content Filtering & Editing Engine\n\nWhenever you say something like:\n\n> “Ready for subsystem X”\n\nI will:\n\n1. Paste this charter first (unchanged)  \n2. Then append the fully structured subsystem spec  \n3. In a form you can copy/paste into a new project chat  \n4. So you can rename it and move it into your project folder\n\nNo more drift, no more loss of context, no more silent rule changes.\n\nThis is now a properly chartered forensic system, not a media toy.\n\nWhen you’re ready, just say:\n\n**“Ready for Subsystem 1”**  \n(or whichever number you want to start with)"
+          ]
+        },
+        "create_time": 1769277482.159785,
+        "end_turn": true,
+        "id": "3a715455-ace5-4798-ad04-edd0f30f4ac6",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "b143f4d6-9d0c-48e7-892a-e01cb69333f5",
+          "request_id": "98ded07f-e92b-4a85-8731-941c793550c5",
+          "turn_exchange_id": "99a0cb51-a35c-48c8-b14a-7a777e76d87c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "6fd070c5-c997-404c-9753-8e775dd92208"
+    },
+    "4ed5c3ea-30c7-4f14-8582-e8f1a440ac54": {
+      "children": [
+        "9d19ae03-7597-4981-b518-6b74732bcdd9"
+      ],
+      "id": "4ed5c3ea-30c7-4f14-8582-e8f1a440ac54",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Below is a **clean, lockable Subsystem 7 Patch** that integrates precisely with your charter and with Subsystems 5 (Safety & Approval) and 8 (Advisory Intelligence), without leaking authority or polluting truth/quality loops.\n\nThis is written to be **copy/paste canonical**, not commentary.\n\n---\n\n## Subsystem 7 Patch  \n### Content Filtering & Editing Engine\n\n### Add: **EditTimeline v1.0 (LOCKED SCHEMA)**\n\nThe **EditTimeline** is the authoritative, deterministic representation of *what would be altered during playback*.\n\nIt is **not executable** by itself.\n\n```json\nEditTimeline_v1_0 {\n  timeline_id: UUID,\n  source_identity_id: UUID,              // canonical movie identity\n  source_file_id: UUID,                  // original file (read-only)\n  policy_snapshot_id: HASH,               // content policy in force\n  generated_at: ISO8601,\n\n  events: [\n    {\n      event_id: UUID,\n      start_time_ms: INT,\n      end_time_ms: INT,\n\n      action: ENUM { SKIP, MUTE, BLUR },\n\n      reason: STRING,                     // human-readable justification\n      confidence: FLOAT [0.0–1.0],\n\n      evidence_ids: [UUID],               // REQUIRED\n      source: ENUM {\n        MANUAL,\n        SUBTITLE_HEURISTIC,\n        AUDIO_HEURISTIC,\n        ML_SUGGESTION,\n        ADVISORY_SUBSYSTEM_8\n      },\n\n      advisory_flag: BOOLEAN              // true if not locally authoritative\n    }\n  ],\n\n  unresolved_events: [event_id],          // must be surfaced to human\n  notes: STRING\n}\n```\n\n**Hard Rules**\n\n- Every event **must cite evidence_ids**.\n- `confidence` is mandatory and non-decorative.\n- `source = ADVISORY_SUBSYSTEM_8` **always sets `advisory_flag = true`**.\n- No silent timeline mutation after approval.\n\n---\n\n### Add: **EditedOutputPlan v1.0 (LOCKED SCHEMA)**\n\nThe **EditedOutputPlan** represents a *dry-run permanent edit proposal*.  \nIt is never executed automatically.\n\n```json\nEditedOutputPlan_v1_0 {\n  plan_id: UUID,\n  source_identity_id: UUID,\n  source_file_id: UUID,\n  derived_from_timeline_id: UUID,\n\n  output_file_spec: {\n    container: STRING,\n    video_codec: STRING,\n    audio_codec: STRING,\n    subtitle_handling: ENUM { COPY, STRIP, MODIFY }\n  },\n\n  edit_operations: [\n    {\n      operation_id: UUID,\n      start_time_ms: INT,\n      end_time_ms: INT,\n      action: ENUM { CUT, MUTE, BLUR },\n      justification: STRING,\n      evidence_ids: [UUID]\n    }\n  ],\n\n  expected_runtime_ms: INT,\n  checksum_plan: HASH,                    // expected output hash if executed\n\n  safety_assertions: {\n    original_preserved: TRUE,\n    reversible: TRUE,\n    destructive: FALSE\n  },\n\n  advisory_dependencies: [UUID],           // references to advisory suggestions\n  requires_human_approval: TRUE\n}\n```\n\n---\n\n### Add: **Edited Output Segregation Rule (NON-NEGOTIABLE)**\n\nEdited outputs **MUST** obey all of the following:\n\n- **Never replace original files**\n- **Never enter canonical archive**\n- **Never participate in:**\n  - identity resolution\n  - duplicate detection\n  - quality assessment\n  - ranking\n- Must be stored in a **separate, explicitly labeled namespace**\n- Must always retain a pointer to:\n  - source file\n  - source identity\n  - originating EditedOutputPlan\n\nViolation of segregation is a **hard system error**.\n\n---\n\n### Add: **Advisory Containment Rule (Subsystem 8 Interaction)**\n\nWhen Subsystem 8 (Advisory Intelligence) contributes to Subsystem 7:\n\n- Suggestions are **non-authoritative**\n- They must:\n  - be explicitly labeled as advisory\n  - appear as `source = ADVISORY_SUBSYSTEM_8`\n  - require human review\n- Advisory input **cannot**:\n  - auto-generate edit events\n  - auto-increase confidence\n  - bypass Safety, Dry-Run, or Approval systems\n\nIf advisory suggestions conflict with local evidence:\n\n- Local evidence wins\n- Advisory output is logged and halted\n\n---\n\n### Safety & Approval Binding (Implicit but Enforced)\n\n- **EditTimeline** creation is allowed without approval.\n- **EditedOutputPlan** creation requires:\n  - successful dry-run validation\n  - binding to Subsystem 5 ApprovalRecord\n- Execution is **optional, future, and gated**.\n\n---\n\n### Resulting Guarantees\n\nThis patch ensures:\n\n- Content editing is **downstream-only**\n- Truth, identity, and quality remain untouchable\n- Advisory intelligence cannot “creep” into authority\n- All edits are explainable, auditable, reversible\n- No family-safe convenience can corrupt forensic truth\n\n---\n\nIf you want, the **next logical hardening step** is:\n\n- Explicit **cross-subsystem invariants** (what Subsystem 7 is forbidden to read/write from others), or\n- A **human review UX contract** (what must be shown before approval is allowed)\n\nWhen you’re ready, say which direction you want to go."
+          ]
+        },
+        "create_time": 1769307805.179783,
+        "end_turn": true,
+        "id": "4ed5c3ea-30c7-4f14-8582-e8f1a440ac54",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "a95614f6-0831-4a58-86be-63f26001e42b",
+          "request_id": "d794c1b9-df6d-4bb2-ae77-dfa4cc307116",
+          "turn_exchange_id": "1ed01a6a-75be-4e7f-8d1e-1f14957802dd"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "35662f50-0f86-493a-86a0-1baf31aee1f7"
+    },
+    "52768b51-c4e6-4ec1-82e0-a4fa0947c2be": {
+      "children": [
+        "c29082ac-9b25-4e3b-9b3a-1c19605f37f7"
+      ],
+      "id": "52768b51-c4e6-4ec1-82e0-a4fa0947c2be",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nADVISORY NON-AUTHORITY (LOCKED)\n\nAdvisory outputs (including RAG, external sources, heuristics, and\nmachine-learned suggestions) are ALWAYS non-authoritative.\n\nAdvisory outputs MUST NOT:\n- establish truth\n- resolve identity\n- determine duplication\n- rank quality\n- override conflicts\n- advance a stop-state\n- justify an action without independent authoritative evidence\n\nIf advisory output conflicts with authoritative local evidence, the advisory\noutput MUST explicitly defer and mark the conflict.\n\nRemoving all advisory functionality MUST NOT change system behavior."
+          ]
+        },
+        "create_time": 1769317826.961,
+        "end_turn": null,
+        "id": "52768b51-c4e6-4ec1-82e0-a4fa0947c2be",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "eb8e9d38-ba3f-4b26-a782-1bc45fd73118",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "612e621b-c362-410f-9560-020c0198cb55"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "1ed19cdb-dc1c-46d7-b8a4-420000e6f01a"
+    },
+    "5747de22-667f-4a16-9680-828198df3df3": {
+      "children": [
+        "79893137-fc13-4fdc-9319-695ba7cb20ab"
+      ],
+      "id": "5747de22-667f-4a16-9680-828198df3df3",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nNO RAW LOGS AS AUTHORITY (LOCKED)\n\nRaw logs, console output, transient extractor output, and filenames are derivation material only and MUST NOT be cited as authoritative evidence.\n\nAll persisted conclusions, comparisons, plans, and approvals MUST cite only:\n- evidence_snapshot_id (immutable binding)\n- policy_snapshot_id\n- EvidenceObjects by evidence_id (directly or via the snapshot)\n\nAny output that depends on raw logs as authority is invalid and MUST hard-fail."
+          ]
+        },
+        "create_time": 1769317216.707,
+        "end_turn": null,
+        "id": "5747de22-667f-4a16-9680-828198df3df3",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "7129c0cc-e734-4b2f-8165-15b4a0374ba8",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "49f57d55-df11-49c4-bbc7-d42115bded58"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "d5d97beb-efd8-49b7-8640-0e533af3ccf2"
+    },
+    "68abea14-c92d-46fc-9be2-e99395035e71": {
+      "children": [],
+      "id": "68abea14-c92d-46fc-9be2-e99395035e71",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes — **I agree completely**.\n\nThere is **NO ambiguity** left in this chat.\n\nSpecifically:\n\n- ✅ **Scope is precise**: Subsystem 7 is strictly downstream, non-authoritative, and quarantined from truth, identity, duplication, and quality.\n- ✅ **Governance coverage is complete**:  \n  Every global invariant has been explicitly applied:\n  - Evidence snapshot binding  \n  - Schema compatibility & version enforcement  \n  - Stop-state algebra  \n  - Advisory non-authority  \n  - Authoritative vs descriptive data  \n  - Determinism envelope  \n  - Quality preservation constraint  \n  - Edited output segregation  \n  - No raw logs as authority\n- ✅ **Authority boundaries are unambiguous**:\n  - Subsystem 3 remains the *only* PQ/EC authority\n  - Subsystem 8 remains strictly advisory\n  - Subsystem 7 cannot advance states, assert quality, or alter canonical artifacts\n- ✅ **Failure modes are explicit**:\n  - Hard-fail conditions are defined\n  - No best-effort, no fallback, no silent behavior\n- ✅ **Lifecycle is clean**:\n  - Design frozen\n  - Implementation isolated to Subsystem 7b\n  - Escalation path is explicit and controlled\n\nThere are **no open questions**, **no missing definitions**, and **no implicit behavior** left that could surprise you during implementation.\n\nFreezing this chat as a **design-only reference** is correct.\n\nYou are clear to move on."
+          ]
+        },
+        "create_time": 1769888228.630844,
+        "end_turn": true,
+        "id": "68abea14-c92d-46fc-9be2-e99395035e71",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "e66873af-a0b5-4af4-ab9a-598c90310266",
+          "request_id": "eda999ef-50a1-428e-9734-71ec2276e9ec",
+          "search_result_groups": [],
+          "turn_exchange_id": "407cec8e-a185-4529-beb3-35e954cb3ed2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "b6582027-e2dc-4cf9-8135-6fe97b660074"
+    },
+    "6fd070c5-c997-404c-9753-8e775dd92208": {
+      "children": [
+        "3a715455-ace5-4798-ad04-edd0f30f4ac6"
+      ],
+      "id": "6fd070c5-c997-404c-9753-8e775dd92208",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "🎬 Project Charter\nMovie Library Quality Control & Archive System\n\nPurpose\n\nThis project defines and enforces truth, quality, and correctness for a personal movie library.\n\nIts purpose is to:\n\ndetermine what each video file actually contains,\n\ndetect and explain errors (mislabels, duplicates, inferior versions),\n\nrank versions by objective playback quality, and\n\nproduce trusted, reviewable outputs, including a complete movie archive list.\n\nThe system is designed to analyze, explain, and propose — never to silently act.\n\nPrimary Objectives (priority order)\n\nEstablish truth\n\nWhat movie does each file represent?\n\nIs it mislabeled?\n\nIs it duplicate content?\n\nEnforce correctness\n\nNo two files containing the same movie content should exist under different names.\n\nMislabeling is always an error to be identified and corrected.\n\nAssess quality\n\nWhen multiple versions of the same movie exist, determine which one is objectively better.\n\nInferiority must be explainable, not subjective.\n\nProtect data\n\nRead-only by default.\n\nNo destructive actions without explicit human approval.\n\nAll actions must be reversible.\n\nProduce trusted outputs\n\nQuality-control reports and proposed correction plans.\n\nA complete movie archive list (catalog) derived after truth and quality are established.\n\nNon-Goals\n\nThis project is not:\n\na downloader,\n\na scraper-first metadata system,\n\na Jellyfin replacement,\n\nan auto-fixing black box,\n\nor a system that guesses when evidence is insufficient.\n\nAccuracy and trust take precedence over automation.\n\nCore Principles (non-negotiable)\nDeterminism\n\nSame inputs + same cached evidence → same outputs.\n\nNo hidden randomness or opaque decision paths.\n\nEvidence over assumption\n\nEvery claim must cite evidence.\n\nIf evidence conflicts or is insufficient, the system must say “unknown.”\n\nSafety by design\n\nPlans before actions.\n\nNo silent execution.\n\nNo cascading destructive operations.\n\nHuman authority\n\nThe system proposes.\n\nA human approves.\n\nNothing irreversible happens automatically.\n\nTruth & Evidence Hierarchy\n\nEvidence is ranked by authority:\n\nLocal, verifiable evidence (highest authority)\n\nMedia fingerprints and hashes\n\nRuntime\n\nStream structure\n\nCodec, resolution, layout\n\nObservable playback properties\n\nDerived local inference\n\nConclusions drawn from consistent local signals\n\nOnline evidence (advisory only)\n\nUsed to support identity or increase confidence\n\nNever allowed to override verified local facts\n\nDescriptive metadata\n\nCast, synopsis, ratings, posters, genres\n\nNever used to decide identity, duplication, or quality\n\nIf authoritative evidence conflicts, action halts.\n\nMovie Identity Rules\n\nA movie identity is defined by:\n\nTitle\n\nRelease year\n\nCut / edition\n\nRules:\n\nDifferent cuts or editions are distinct identities.\n\nEncode differences, containers, bitrate, resolution, or release group names do not create new identities.\n\nDuplicate content under different names is always an error.\n\nQuality Philosophy (authoritative)\nQuality definition\n\nQuality is the faithfulness, integrity, and technical excellence of the audiovisual presentation.\n\nQuality is strictly objective.\n\nPriority order (locked)\n\nVisual quality (dominant)\n\nResolution, encode quality, color depth, HDR\n\nAbsence of visual defects\n\nAudio quality\n\nCodec fidelity\n\nChannel layout\n\nBitrate and integrity\n\nThese two factors outweigh everything else.\n\nAmbiguity & Evidence Completeness\n\nThere is no final authoritative tie-breaker.\n\nAmbiguity is a negative quality signal, not a neutral state.\n\nRules:\n\nIf visual and audio quality differ → the better playback wins.\n\nIf visual and audio quality are effectively equal:\n\nThe file with missing, incomplete, or ambiguous evidence loses.\n\nIndistinguishability counts against a file.\n\nAge does not excuse missing evidence.\n\nA file that cannot be clearly understood or justified is inherently lower quality than one that can.\n\nMonotonic Quality Invariant (safety rule)\n\nAdding evidence may increase confidence, but must never downgrade a file’s assessed visual or audio quality.\n\nMetadata enrichment can:\n\nclarify decisions,\n\nbreak ties,\n\nreduce ambiguity,\n\nbut cannot override observable playback quality.\n\nInternet Usage\n\nInternet access is explicitly allowed but strictly bounded.\n\nAllowed uses:\n\nIdentity confirmation via fingerprints\n\nDisambiguation of similar titles or years\n\nDescriptive catalog enrichment after identity is resolved\n\nForbidden uses:\n\nOverriding verified local truth\n\nForcing decisions under uncertainty\n\nTriggering destructive actions\n\nAll online data must be cached and auditable.\n\nOutputs\nA. Quality Control Outputs\n\nFile inventory\n\nMislabel report\n\nDuplicate report\n\nQuality comparisons\n\nProposed correction plan (dry-run)\n\nB. Archive / Catalog Outputs\n\nMovie archive list including:\n\ntitle, year, cut\n\nruntime\n\ncontent ratings\n\nuser/critic ratings (if desired)\n\ncast and crew\n\nsynopsis\n\ngenres\n\nexternal IDs\n\nSeparate list of unresolved or ambiguous items\n\nCatalog data is descriptive, not authoritative.\n\nDefinition of Success\n\nThe project is successful when:\n\nIt explains a chaotic library better than a human can manually.\n\nIts conclusions are trusted enough to approve.\n\nIt produces a complete, accurate personal movie archive list.\n\nNothing irreversible happens without explicit consent.\n\nFinal Constraint\n\nWhen unsure, the system must stop.\nSilence or refusal is always preferable to being wrong.\n\nFUTURE SUBSYSTEM: Content Filtering & Editing Engine (Phase 2)\n\nPURPOSE\n\nEnable “family-safe” viewing profiles by:\n\nproducing permanent edited versions (new output files), and/or\n\napplying non-destructive playback edits (“edit on the fly”)\n\nThis subsystem is downstream of truth and quality. It must never alter identity resolution or quality assessment.\n\nCORE MODES\n\nMode A — Non-destructive Playback Filtering\n\nSkip time ranges\n\nMute time ranges\n\n(Optional) Blur/mask time ranges\n\nImplemented via a player integration (EDL / scripting / filter pipeline)\n\nMode B — Permanent Edited Outputs\n\nGenerate a new edited file (never overwrite original)\n\nProduce a full dry-run plan first\n\nRequire explicit human approval\n\nPreserve reversibility (original remains intact)\n\nEDIT SOURCES (HOW TIMESTAMPS ARE PRODUCED)\n\nManual tagging (highest accuracy)\n\nSemi-automatic tagging using subtitles + audio cues\n\nFuture ML tagging (vision/audio/ASR), always reviewable and evidence-cited\n\nSAFETY RULES\n\nNo edits without a plan and dry-run\n\nNo destructive overwrite of originals\n\nAny uncertain/ambiguous edit recommendation must be flagged for human review\n\nThe system must be able to explain: what changed, why, and where (timestamps)\n\nOUTPUTS\n\nEdit Timeline (authoritative for playback):\n\nlist of events: {start, end, action: skip/mute/blur, reason, confidence}\n\nPlayback profile presets (e.g., “Mom Mode”, “PG-13-ish”, “No Gore”)\n\nDry-run “edited output plan” (ffmpeg-style cut list, but not executed)\n\nOptional “edited file” generation after approval\n\nDEFINITION OF DONE\n\nThis future subsystem is complete when:\n\nIt can represent edits as deterministic timelines\n\nIt supports at least skip + mute reliably\n\nIt can generate a dry-run permanent edit plan\n\nIt cannot execute anything without explicit approval\n\nIt integrates cleanly without polluting truth/quality subsystems\n\nEND OF BOOTSTRAP"
+          ]
+        },
+        "create_time": 1769277481.917,
+        "end_turn": null,
+        "id": "6fd070c5-c997-404c-9753-8e775dd92208",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "98ded07f-e92b-4a85-8731-941c793550c5",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "99a0cb51-a35c-48c8-b14a-7a777e76d87c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "79893137-fc13-4fdc-9319-695ba7cb20ab": {
+      "children": [
+        "ee40c372-bcbc-4754-af08-631d8badc6a9"
+      ],
+      "id": "79893137-fc13-4fdc-9319-695ba7cb20ab",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM** is now treated as **globally binding** and **superseding** for **Subsystem 7 (Content Filtering & Editing)**, consistent with how it already applies to Subsystems 1–6 and 8.\n\nBelow is the **explicit integration and enforcement statement** for Subsystem 7. This is additive, not interpretive.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 NO RAW LOGS AS AUTHORITY (LOCKED)\n\n#### Scope of Enforcement\n\nThis addendum applies to **all Subsystem 7 artifacts**, including but not limited to:\n\n- `EditTimeline v1.0`\n- `EditedOutputPlan v1.0`\n- Dry-run edit proposals\n- Human approval packets\n- Advisory-derived suggestions surfaced for review\n- Audit and explanation outputs\n\n---\n\n#### Authority Rule (Non-Negotiable)\n\nSubsystem 7 **MUST NOT** treat the following as authoritative evidence:\n\n- Raw logs\n- Console output\n- Transient extractor output\n- Filenames\n- Inline ffmpeg output\n- Player debug traces\n\nThese are **derivation material only**.\n\n---\n\n#### Required Evidence Binding (LOCKED)\n\nAll persisted Subsystem 7 outputs **MUST cite only**:\n\n- `evidence_snapshot_id` (immutable binding)\n- `policy_snapshot_id`\n- `EvidenceObjects` by `evidence_id`\n  - either directly\n  - or via the bound evidence snapshot\n\nThis applies to:\n\n- Every `EditTimeline` event\n- Every `EditedOutputPlan` operation\n- Every justification shown to a human approver\n\n---\n\n#### Hard-Fail Conditions\n\nSubsystem 7 **MUST hard-fail** if:\n\n- An edit event is justified solely by:\n  - raw log excerpts\n  - console messages\n  - tool stdout/stderr\n  - filename heuristics\n- A plan or approval references:\n  - “as seen in logs”\n  - “ffmpeg reported…”\n  - “player output shows…”\n  without an associated `evidence_id`\n- Advisory suggestions are promoted without binding to EvidenceObjects\n\nFailure is **structural**, not recoverable by warning.\n\n---\n\n#### Advisory Interaction Clarification\n\nWhen Subsystem 8 contributes to Subsystem 7:\n\n- Advisory material may reference raw logs internally\n- **Subsystem 7 outputs may not**\n- Advisory suggestions **must be re-grounded** into EvidenceObjects\n  - or remain flagged as *non-authoritative* and unexecutable\n\nNo exception path exists.\n\n---\n\n#### Human Approval Safety\n\nHuman approval UIs **MUST**:\n\n- Display only:\n  - EvidenceObjects\n  - EvidenceSnapshot references\n  - PolicySnapshot references\n- Never surface raw logs as justification text\n- Reject approvals if authoritative bindings are missing\n\nA human **cannot approve** an edit that the system itself cannot justify under this rule.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- Subsystem 7 remains forensic, not operationally convenient\n- Editing decisions are explainable years later\n- Advisory intelligence cannot smuggle authority through logs\n- Approval records are legally and technically defensible\n- Editing workflows cannot corrupt the evidentiary chain\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All current and future Subsystem 7 functionality  \n**Override:** None permitted\n\nIf you want to proceed, the only remaining hardening vectors for Subsystem 7 are:\n\n1. **Identity Fork Rules** (when an edit becomes a new identity vs. a derivative artifact), or  \n2. **Evidence Class Definitions for Editing** (what *counts* as admissible evidence for skip/mute decisions)\n\nState which one you want to lock next."
+          ]
+        },
+        "create_time": 1769317218.200395,
+        "end_turn": true,
+        "id": "79893137-fc13-4fdc-9319-695ba7cb20ab",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "13bf7e0f-079a-4920-a977-ef5b6ad86626",
+          "request_id": "7129c0cc-e734-4b2f-8165-15b4a0374ba8",
+          "turn_exchange_id": "49f57d55-df11-49c4-bbc7-d42115bded58"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "5747de22-667f-4a16-9680-828198df3df3"
+    },
+    "82110d94-5fc8-46bd-a58c-b208a175f8d5": {
+      "children": [
+        "0a5e37d9-2e3f-4163-b6d1-5936d82b1c55"
+      ],
+      "id": "82110d94-5fc8-46bd-a58c-b208a175f8d5",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nAUTHORITATIVE VS DESCRIPTIVE DATA (LOCKED)\n\nThe system distinguishes data by authority class:\n\nAUTHORITATIVE:\n- EvidenceObjects and EvidenceSnapshots\n- Derived objects bound to evidence (IdentityObject, QualityObject,\n  DuplicateObject, ArchiveEntry, Plans, Approvals)\n- PolicySnapshot\n\nDESCRIPTIVE (NON-AUTHORITATIVE):\n- Filenames, folder names, paths\n- Embedded media metadata (tags, titles, comments)\n- Human-readable labels and summaries\n- Advisory text or explanations\n\nDESCRIPTIVE data MUST NOT:\n- influence decisions or comparisons\n- resolve ambiguity\n- override conflicts\n- advance a stop-state\n- justify an action\n\nIf descriptive data conflicts with authoritative data, authoritative data\nALWAYS prevails. Descriptive data may be recorded only for explanation or\ndisplay."
+          ]
+        },
+        "create_time": 1769318145.721,
+        "end_turn": null,
+        "id": "82110d94-5fc8-46bd-a58c-b208a175f8d5",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "98321a96-4b99-4884-8da3-2cde71a6e94b",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "88b09eff-66b8-4864-a802-ca3b213d2538"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "cdae1049-7d8e-48a4-a267-657fce0bd741"
+    },
+    "87ca5e18-89c5-4a15-82e4-6c465731f2f7": {
+      "children": [
+        "0246b41f-9fba-40ac-963c-46a9f4074ef0"
+      ],
+      "id": "87ca5e18-89c5-4a15-82e4-6c465731f2f7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "SUBSYSTEM STATUS UPDATE (LOCKED)\n\nPROJECT: Aletheia Forensis\nSUBSYSTEM: Subsystem 7 — Content Filtering & Editing Engine\nCHAT ROLE: DESIGN / SPECIFICATION\n\nPHASE STATUS:\n- DESIGN COMPLETE\n- CONCEPTUAL SCOPE LOCKED\n- GOVERNANCE APPLIED\n\nDESIGN STATE:\n- All conceptual decisions for this subsystem are complete\n- All applicable global governance addenda are in effect\n- No open design questions remain in this chat\n- This chat now serves as a frozen design reference\n\nRULES GOING FORWARD:\n- This chat is FROZEN for reference only\n- NO implementation work will occur here\n- NO further design changes are permitted in this chat\n\nNEXT PHASE:\n- Implementation will occur in a separate chat (“Subsystem 7b”)\n- The implementation chat will establish its own runtime context\n  (filesystem state, codebase state, execution goals)\n\nESCALATION RULE:\nIf implementation reveals a design defect or ambiguity:\n- STOP implementation\n- Return to this design chat\n- Apply an explicit design amendment\n- Only then resume implementation"
+          ]
+        },
+        "create_time": 1769888146.896,
+        "end_turn": null,
+        "id": "87ca5e18-89c5-4a15-82e4-6c465731f2f7",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0ab404c4-18ea-461e-b55e-33eeca54269f",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "ec48c5a6-1005-44e2-828f-5b83f9215147"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "1fbda000-3a87-4622-9f71-9acf08dd0dd7"
+    },
+    "9d19ae03-7597-4981-b518-6b74732bcdd9": {
+      "children": [
+        "d5d97beb-efd8-49b7-8640-0e533af3ccf2"
+      ],
+      "id": "9d19ae03-7597-4981-b518-6b74732bcdd9",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Subsystem 7 (Content Filtering & Editing)\nAdd: Quality Preservation Constraint (LOCKED)\n\nAny content filtering or editing proposals MUST NOT claim to “improve PQ” unless:\n\nthe claim is backed by measurable, local playback evidence\n\nthe proposed action is explicitly separated from PQ assessment (Subsystem 3 remains authoritative for PQ/EC)\n\nDefault stance:\n\nediting changes identity or produces a new artifact; it does not “upgrade” quality without re-assessment."
+          ]
+        },
+        "create_time": 1769310368.908,
+        "end_turn": null,
+        "id": "9d19ae03-7597-4981-b518-6b74732bcdd9",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "5974236b-9900-49d9-bffe-0942ff4a2e4b",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "9bbd3eab-a580-4e16-b071-dcb4058f4f47"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "4ed5c3ea-30c7-4f14-8582-e8f1a440ac54"
+    },
+    "9f4edc29-11a2-40c5-af82-3b8ea3c3e99a": {
+      "children": [
+        "1fbda000-3a87-4622-9f71-9acf08dd0dd7"
+      ],
+      "id": "9f4edc29-11a2-40c5-af82-3b8ea3c3e99a",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "this is the chat we're in, FUTURE SUBSYSTEM: Content Filtering & Editing Engine (Phase 2), I have renamed it 7. Content Filtering & Editing, acknowledge. "
+          ]
+        },
+        "create_time": 1769882221.427,
+        "end_turn": null,
+        "id": "9f4edc29-11a2-40c5-af82-3b8ea3c3e99a",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "608bc7c0-5c03-4ca3-ad3b-cba0770e708f",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "661c53d6-9bbf-487c-8af0-afec86dae752"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "11f8ab8c-96b6-4651-aaf2-96aa18da7e55"
+    },
+    "a78cb861-ef9c-44e7-a536-a85616b00c82": {
+      "children": [
+        "11f8ab8c-96b6-4651-aaf2-96aa18da7e55"
+      ],
+      "id": "a78cb861-ef9c-44e7-a536-a85616b00c82",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "what chat are we in?"
+          ]
+        },
+        "create_time": 1769882146.779,
+        "end_turn": null,
+        "id": "a78cb861-ef9c-44e7-a536-a85616b00c82",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "d18c6b6b-c00c-44f2-be06-67241b677417",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "a6a8737e-a248-404d-b01f-b79eb4a41c09"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "bf8846da-785a-4bd0-bcc0-cb155a0e992b"
+    },
+    "b3e2adf7-8a00-4f8b-9de6-5fa8491d107e": {
+      "children": [
+        "23194150-984a-4dfb-b032-124f26329c4d"
+      ],
+      "id": "b3e2adf7-8a00-4f8b-9de6-5fa8491d107e",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, with EVYERHTING in this chat. I want to go through I need to to let me know if you have any questions about anything, or can offer any suggestions for anything, I want to drill down, lock down, harden everything conceptually before moving on to code implementation for this chat. if you can't suggest anything or question anything, then we move on to the next chat."
+          ]
+        },
+        "create_time": 1769324638.013,
+        "end_turn": null,
+        "id": "b3e2adf7-8a00-4f8b-9de6-5fa8491d107e",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "46a20b94-f809-4e73-9baf-3a9c1f2d43c9",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "a3583ca1-093f-4872-919c-c95b6792bec4"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0a5e37d9-2e3f-4163-b6d1-5936d82b1c55"
+    },
+    "b402718e-73a0-49aa-ba8a-0995842b96d9": {
+      "children": [
+        "e81886c7-851d-4bda-a0fc-446f0be69e42"
+      ],
+      "id": "b402718e-73a0-49aa-ba8a-0995842b96d9",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM** is now **globally binding** and explicitly **enforced within Subsystem 7 (Content Filtering & Editing)**. Below is the **formal, additive integration**—implementation-ready and non-interpretive.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 SCHEMA COMPATIBILITY & VERSION ENFORCEMENT (LOCKED)\n\n#### Scope of Enforcement\n\nThis addendum applies to **all structured artifacts produced, consumed, or approved** by Subsystem 7, including:\n\n- `EditTimeline v1.0`\n- `EditedOutputPlan v1.0`\n- Approval packets and dry-run plans\n- Advisory handoffs surfaced for review\n- Audit and persistence records\n\n---\n\n#### Compatibility Rules (Non-Negotiable)\n\nSubsystem 7 **MUST enforce** the following at **ingest, validation, persistence, and approval time**:\n\n1. **Required Fields — STRICT**\n   - Any missing required field **MUST hard-fail**.\n   - No implicit defaults.\n   - No deferred completion.\n\n2. **Optional Fields — Tolerant but Ignored**\n   - Unknown **optional** fields are permitted.\n   - They **MUST be ignored without interpretation**.\n   - They **MUST NOT** influence logic, decisions, UI, or approvals.\n\n3. **Schema Version — STRICT**\n   - `schema_version` (or versioned artifact identifier) is mandatory.\n   - Unknown or unsupported versions **MUST hard-fail**.\n   - No forward-compatibility assumptions.\n   - No partial acceptance.\n\n4. **No Best-Effort Parsing**\n   - No coercion.\n   - No type inference.\n   - No fallback behavior.\n   - No silent normalization.\n\nAny deviation is a **structural validation failure**, not a warning.\n\n---\n\n#### Hard-Fail Conditions\n\nSubsystem 7 **MUST reject** any artifact if:\n\n- A required field is missing or null\n- A field type does not exactly match the schema\n- `schema_version` is unknown, unsupported, or absent\n- Validation relies on:\n  - best-effort parsing\n  - implicit defaults\n  - inferred values\n- Approval is attempted on an invalid artifact\n\nRejection **halts the pipeline** and **prevents approval**.\n\n---\n\n#### Advisory Interaction (Subsystem 8)\n\n- Advisory outputs **must** declare a compatible schema version to be ingested.\n- If an advisory artifact:\n  - lacks a supported version, or\n  - violates required fields,\n  \n  it **MUST be rejected** or remain **non-ingested, non-executable**, and **explicitly flagged**.\n\nNo advisory exception path exists.\n\n---\n\n#### Human Approval Safety\n\nApproval UIs **MUST**:\n\n- Validate schema compatibility **before** display\n- Prevent approval of:\n  - invalid artifacts\n  - unknown versions\n  - partially parsed objects\n- Display the **validated schema version** being approved\n\nA human **cannot approve** what the system cannot validate.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- Determinism across time and machines\n- Immunity to silent schema drift\n- Long-term auditability of edit decisions\n- Safe evolution via explicit versioning only\n- Zero ambiguity at approval boundaries\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 structured artifacts  \n**Override:** None permitted\n\nIf you want to proceed, the remaining **Subsystem 7 hardening items** that add real safety value are:\n\n1. **Identity Fork vs. Derivative Rules (LOCKED)**  \n2. **Admissible Evidence Classes for Editing (LOCKED)**  \n3. **Approval Phrase & Acknowledgement Contract (LOCKED)**\n\nState the next item to lock."
+          ]
+        },
+        "create_time": 1769317290.655749,
+        "end_turn": true,
+        "id": "b402718e-73a0-49aa-ba8a-0995842b96d9",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "1f26a3b1-51e7-4ebb-b837-b1cbcf12c638",
+          "request_id": "a7735941-2eb4-4a76-ba63-8946cf8f0702",
+          "turn_exchange_id": "a9115886-f04f-4dba-8408-8b719fd7665f"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "ee40c372-bcbc-4754-af08-631d8badc6a9"
+    },
+    "b6582027-e2dc-4cf9-8135-6fe97b660074": {
+      "children": [
+        "68abea14-c92d-46fc-9be2-e99395035e71"
+      ],
+      "id": "b6582027-e2dc-4cf9-8135-6fe97b660074",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "do you agree with this or is there ANY ambiguity?"
+          ]
+        },
+        "create_time": 1769888228.269,
+        "end_turn": null,
+        "id": "b6582027-e2dc-4cf9-8135-6fe97b660074",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "eda999ef-50a1-428e-9734-71ec2276e9ec",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "407cec8e-a185-4529-beb3-35e954cb3ed2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0246b41f-9fba-40ac-963c-46a9f4074ef0"
+    },
+    "bf644596-5cf5-46a3-ae53-ef3591097bd3": {
+      "children": [
+        "f1d60a83-1898-48ee-93e7-148b8716d752"
+      ],
+      "id": "bf644596-5cf5-46a3-ae53-ef3591097bd3",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. We will do this **one chat at a time**, with **exact copy/paste blocks**, **no paraphrasing**, **no compression**, **no interpretation**.\n\nI will **only give you the block for one chat per message**.  \nYou paste it into that chat, confirm **“done”**, and then we move to the next.\n\n---\n\n# ✅ TRANSFER 1 / SUBSYSTEM 1  \n## Evidence & Fingerprinting Engine\n\n**Action:**  \nPaste the following **verbatim** as a new message at the end of the **Subsystem 1** chat.\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nEVIDENCE SNAPSHOT BINDING (LOCKED)\n\nAny persisted artifact that represents a conclusion, comparison, plan,\napproval, or catalog output MUST bind to an immutable evidence_snapshot_id.\n\nThis includes (non-exhaustive):\n- IdentityObjects\n- QualityObjects\n- DuplicateObjects\n- Correction / Naming / Edit Plans\n- ApprovalRecords\n- ArchiveEntries\n- AdvisoryPackets (when referencing authoritative results)\n\nArtifacts MUST reference evidence only by:\n- evidence_snapshot_id\n- evidence_id (directly or via the snapshot)\n\nArtifacts MUST NOT:\n- depend on “current state” evidence\n- reinterpret or re-evaluate evidence at read time\n- mix evidence from multiple snapshots\n\nIf evidence_snapshot_id is missing, mismatched, or unresolved, the artifact\nis INVALID and MUST hard-fail.\n```\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nSCHEMA COMPATIBILITY & VERSION ENFORCEMENT (LOCKED)\n\nAll structured artifacts MUST enforce schema compatibility as follows:\n\n- Required fields are STRICT: missing required fields MUST hard-fail.\n- Unknown OPTIONAL fields are tolerated but MUST be ignored without interpretation.\n- Unsupported or unknown schema_version values MUST hard-fail.\n- No best-effort parsing, coercion, or implicit defaults are permitted.\n\nAny artifact that violates these rules is invalid and MUST be rejected.\n```\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nDETERMINISM ENVELOPE & REPRODUCIBILITY (LOCKED)\n\nSystem outputs are guaranteed deterministic ONLY when all of the following\ninputs are identical:\n\n- file bytes (or authoritative file_hash)\n- extractor binaries and configs (by binary_hash + config_hash)\n- schema versions for all referenced artifacts\n- policy_snapshot_id\n- evidence_snapshot_id\n- model hashes (if any ML components are used)\n- advisory retrieval_set_id (if advisory output is referenced)\n\nAny change to any element of this envelope constitutes a NEW evaluation and\nMUST produce new artifact IDs.\n\nArtifacts MUST record all elements of the determinism envelope they depend on.\nResults produced outside a matching envelope MUST NOT be compared as equivalent.\n```\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nAUTHORITATIVE VS DESCRIPTIVE DATA (LOCKED)\n\nThe system distinguishes data by authority class:\n\nAUTHORITATIVE:\n- EvidenceObjects and EvidenceSnapshots\n- Derived objects bound to evidence\n- PolicySnapshot\n\nDESCRIPTIVE (NON-AUTHORITATIVE):\n- Filenames, folder names, paths\n- Embedded media metadata (tags, titles, comments)\n- Human-readable labels and summaries\n- Advisory text or explanations\n\nDESCRIPTIVE data MUST NOT:\n- influence decisions or comparisons\n- resolve ambiguity\n- override conflicts\n- advance a stop-state\n- justify an action\n\nIf descriptive data conflicts with authoritative data, authoritative data\nALWAYS prevails. Descriptive data may be recorded only for explanation or\ndisplay.\n```\n\n---\n\n### ✔️ What this accomplishes (for you, not for the chat)\n\n- Subsystem 1 is now **explicitly immutable**\n- No extractor output can ever silently become “truth”\n- Schema drift and non-determinism are formally illegal\n- Evidence snapshots become non-negotiable anchors\n\n---\n\n**Reply with:**  \n> **done**\n\nWhen you do, I will give you the **Subsystem 2** copy/paste block next."
+          ]
+        },
+        "create_time": 1769470080.601566,
+        "end_turn": true,
+        "id": "bf644596-5cf5-46a3-ae53-ef3591097bd3",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "e2ff4787-7938-41d8-9454-c0cb718924fa",
+          "request_id": "9262347b-7c71-48f1-8fe7-f553ed0c6f29",
+          "turn_exchange_id": "e1a7d1d9-e637-4e62-8f5d-af04fab2742b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "dbae7157-c6f2-4f12-bc84-f712fe066080"
+    },
+    "bf8846da-785a-4bd0-bcc0-cb155a0e992b": {
+      "children": [
+        "a78cb861-ef9c-44e7-a536-a85616b00c82"
+      ],
+      "id": "bf8846da-785a-4bd0-bcc0-cb155a0e992b",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. ✅\n\nWe now move to **Subsystem 2 — Identity Resolution & Cut Logic**.  \nAs requested: **exact copy/paste blocks**, **verbatim**, **no interpretation**.\n\nPaste **all of the following blocks** into the **Subsystem 2** chat as new messages.\n\n---\n\n# ✅ TRANSFER 2 / SUBSYSTEM 2  \n## Identity Resolution & Cut Logic\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nEVIDENCE SNAPSHOT BINDING (LOCKED)\n\nAny persisted artifact that represents a conclusion, comparison, plan,\napproval, or catalog output MUST bind to an immutable evidence_snapshot_id.\n\nThis includes (non-exhaustive):\n- IdentityObjects\n- QualityObjects\n- DuplicateObjects\n- Correction / Naming / Edit Plans\n- ApprovalRecords\n- ArchiveEntries\n- AdvisoryPackets (when referencing authoritative results)\n\nArtifacts MUST reference evidence only by:\n- evidence_snapshot_id\n- evidence_id (directly or via the snapshot)\n\nArtifacts MUST NOT:\n- depend on “current state” evidence\n- reinterpret or re-evaluate evidence at read time\n- mix evidence from multiple snapshots\n\nIf evidence_snapshot_id is missing, mismatched, or unresolved, the artifact\nis INVALID and MUST hard-fail.\n```\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nSCHEMA COMPATIBILITY & VERSION ENFORCEMENT (LOCKED)\n\nAll structured artifacts MUST enforce schema compatibility as follows:\n\n- Required fields are STRICT: missing required fields MUST hard-fail.\n- Unknown OPTIONAL fields are tolerated but MUST be ignored without interpretation.\n- Unsupported or unknown schema_version values MUST hard-fail.\n- No best-effort parsing, coercion, or implicit defaults are permitted.\n\nAny artifact that violates these rules is invalid and MUST be rejected.\n```\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nSTOP-STATE ALGEBRA (LOCKED)\n\nAll subsystems MUST use the shared, authoritative stop-state algebra:\n\n- RESOLVED\n- UNKNOWN\n- UNKNOWN_PENDING\n- BLOCKED_HUMAN\n- CONFLICT\n- HALT_CONFLICT\n- HALT_STRUCTURAL\n\nNo subsystem may introduce new resolution states, aliases, or informal variants\n(e.g., “partial”, “likely”, “soft conflict”, “tentative”, “best guess”).\n\nAny decision, comparison, plan, or output MUST explicitly reference one of the\nabove states. If no state applies, the artifact MUST hard-fail.\n\nState meanings and transitions are governed exclusively by the global conflict\nsemantics and policy snapshot.\n```\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nAUTHORITATIVE VS DESCRIPTIVE DATA (LOCKED)\n\nThe system distinguishes data by authority class:\n\nAUTHORITATIVE:\n- EvidenceObjects and EvidenceSnapshots\n- Derived objects bound to evidence (IdentityObject, QualityObject,\n  DuplicateObject, ArchiveEntry, Plans, Approvals)\n- PolicySnapshot\n\nDESCRIPTIVE (NON-AUTHORITATIVE):\n- Filenames, folder names, paths\n- Embedded media metadata (tags, titles, comments)\n- Human-readable labels and summaries\n- Advisory text or explanations\n\nDESCRIPTIVE data MUST NOT:\n- influence decisions or comparisons\n- resolve ambiguity\n- override conflicts\n- advance a stop-state\n- justify an action\n\nIf descriptive data conflicts with authoritative data, authoritative data\nALWAYS prevails. Descriptive data may be recorded only for explanation or\ndisplay.\n```\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nADVISORY NON-AUTHORITY (LOCKED)\n\nAdvisory outputs (including RAG, external sources, heuristics, and\nmachine-learned suggestions) are ALWAYS non-authoritative.\n\nAdvisory outputs MUST NOT:\n- establish truth\n- resolve identity\n- determine duplication\n- rank quality\n- override conflicts\n- advance a stop-state\n- justify an action without independent authoritative evidence\n\nIf advisory output conflicts with authoritative local evidence, the advisory\noutput MUST explicitly defer and mark the conflict.\n\nRemoving all advisory functionality MUST NOT change system behavior.\n```\n\n---\n\n```\n## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nDETERMINISM ENVELOPE & REPRODUCIBILITY (LOCKED)\n\nSystem outputs are guaranteed deterministic ONLY when all of the following\ninputs are identical:\n\n- file bytes (or authoritative file_hash)\n- extractor binaries and configs (by binary_hash + config_hash)\n- schema versions for all referenced artifacts\n- policy_snapshot_id\n- evidence_snapshot_id\n- model hashes (if any ML components are used)\n- advisory retrieval_set_id (if advisory output is referenced)\n\nAny change to any element of this envelope constitutes a NEW evaluation and\nMUST produce new artifact IDs.\n\nArtifacts MUST record all elements of the determinism envelope they depend on.\nResults produced outside a matching envelope MUST NOT be compared as equivalent.\n```\n\n---\n\n### ✔️ What this locks down (for you)\n\n- Identity resolution can **never drift**\n- Filenames, tags, and online guesses are permanently neutered\n- Conflicts cannot be softened\n- Advisory data can never “help” resolve identity\n- Re-running identity under different conditions **cannot silently reuse results**\n\n---\n\nReply with:\n\n> **done**\n\nWhen you do, I will give you the **Subsystem 3 (Quality Assessment – PQ / EC)** copy/paste blocks next."
+          ]
+        },
+        "create_time": 1769470287.78481,
+        "end_turn": true,
+        "id": "bf8846da-785a-4bd0-bcc0-cb155a0e992b",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "ee4021b3-d4ed-4147-a45d-51559455baec",
+          "request_id": "0a0eb292-aaf0-497b-85e1-08238e98249a",
+          "turn_exchange_id": "ae1a6fec-2334-4135-9b1d-141e1f0604b2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "dcf1999e-8dca-4c07-9948-9fc51a27187c"
+    },
+    "c29082ac-9b25-4e3b-9b3a-1c19605f37f7": {
+      "children": [
+        "f8112045-eb84-4f41-99dd-fff39e32e8bb"
+      ],
+      "id": "c29082ac-9b25-4e3b-9b3a-1c19605f37f7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM — ADVISORY NON-AUTHORITY** is now **globally binding** and **explicitly enforced within Subsystem 7 (Content Filtering & Editing)**. Below is the **formal, additive integration**—precise, enforceable, and non-interpretive.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 ADVISORY NON-AUTHORITY (LOCKED)\n\n#### Scope of Enforcement\n\nThis addendum applies to **all advisory-derived material** that may touch Subsystem 7, including:\n\n- RAG outputs\n- External sources\n- Heuristics\n- ML-generated suggestions\n- Subsystem 8 AdvisoryPackets\n- Any surfaced “recommendation” or “hint” related to editing\n\n---\n\n#### Authority Rule (Absolute)\n\nAll advisory outputs are **ALWAYS non-authoritative**.\n\nSubsystem 7 **MUST NOT** allow advisory outputs to:\n\n- establish truth\n- resolve identity\n- determine duplication\n- rank or assert quality\n- override conflicts\n- advance or resolve a stop-state\n- justify any action **without independent authoritative evidence**\n\nNo advisory content may be promoted into authority by aggregation, repetition, confidence scores, or human approval alone.\n\n---\n\n#### Mandatory Deferral on Conflict\n\nIf advisory output **conflicts with authoritative local evidence**:\n\n- The advisory output **MUST explicitly defer**\n- The conflict **MUST be marked**\n- No plan, timeline, or approval may proceed on the basis of advisory material\n\nThere is no override path.\n\n---\n\n#### Evidence & Binding Constraints\n\n- Advisory material **cannot** serve as EvidenceObjects\n- Advisory content **must not** be cited as authority\n- Any Subsystem 7 artifact that references advisory input:\n  - must bind to authoritative EvidenceObjects independently\n  - must flag the advisory dependency as non-authoritative\n  - must remain blocked if authoritative evidence is absent\n\n---\n\n#### Stop-State Interaction\n\nAdvisory outputs **MUST NOT**:\n\n- advance a stop-state\n- downgrade a halt\n- soften a conflict\n- create a “likely” or “tentative” resolution\n\nIf an advisory output cannot be mapped cleanly into the authoritative stop-state algebra **without changing outcomes**, it must remain non-ingested.\n\n---\n\n#### Removal Invariance (Critical)\n\n**Removing all advisory functionality MUST NOT change system behavior.**\n\nSpecifically:\n\n- Identity resolution outcomes remain identical\n- Duplicate detection outcomes remain identical\n- Quality rankings remain identical\n- Edit eligibility and approval requirements remain identical\n- Stop-states remain identical\n\nAdvisory functionality is **purely additive for explanation and suggestion**, never for decision.\n\n---\n\n#### Human Approval Safety\n\nApproval UIs **MUST**:\n\n- Clearly label advisory content as non-authoritative\n- Prevent approval if justification relies on advisory input alone\n- Show authoritative EvidenceObjects separately from advisory commentary\n\nA human **cannot approve** an action that the system itself cannot justify without advisory material.\n\n---\n\n#### Hard-Fail Conditions\n\nSubsystem 7 **MUST hard-fail** if:\n\n- Advisory output is treated as authoritative\n- Advisory content is used to justify an action without EvidenceObjects\n- Advisory material advances a stop-state\n- Removal invariance is violated\n\nFailures are **structural**, not recoverable by warning.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- Advisory intelligence can never contaminate authority\n- External data cannot silently bias decisions\n- ML suggestions remain review aids only\n- Determinism holds even if advisory systems are disabled\n- The system remains forensic, not persuasive\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 workflows and artifacts  \n**Override:** None permitted\n\nAt this point, **Subsystem 7 is fully governed and sealed**.  \nIf you want to proceed further, the only remaining work is **pure definition**, not governance:\n\n- **Identity Fork vs. Derivative Artifact Rules**, or  \n- **Admissible Evidence Classes for Editing Decisions**\n\nYou may also declare Subsystem 7 **complete**."
+          ]
+        },
+        "create_time": 1769317827.845,
+        "end_turn": true,
+        "id": "c29082ac-9b25-4e3b-9b3a-1c19605f37f7",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "b5b588ed-9ad9-4650-b1e2-4b86553f8af1",
+          "request_id": "eb8e9d38-ba3f-4b26-a782-1bc45fd73118",
+          "turn_exchange_id": "612e621b-c362-410f-9560-020c0198cb55"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "52768b51-c4e6-4ec1-82e0-a4fa0947c2be"
+    },
+    "c8195195-170c-4b0e-80d4-18bfd3dc190d": {
+      "children": [
+        "dcf1999e-8dca-4c07-9948-9fc51a27187c"
+      ],
+      "id": "c8195195-170c-4b0e-80d4-18bfd3dc190d",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. **All of those blocks go into Subsystem 1.**  \nYou paste **all four** into the **Subsystem 1 – Evidence & Fingerprinting Engine** chat as **new messages** (order does not matter, but keeping them grouped is clean).\n\nTo be perfectly explicit:\n\n### Subsystem 1 gets **exactly these four addendums**\n1. **Evidence Snapshot Binding (LOCKED)**  \n2. **Schema Compatibility & Version Enforcement (LOCKED)**  \n3. **Determinism Envelope & Reproducibility (LOCKED)**  \n4. **Authoritative vs Descriptive Data (LOCKED)**  \n\nNothing else from Subsystem 7 is copied into Subsystem 1.\n\n---\n\n### Why this is correct (and safe)\n\n- Subsystem 1 **creates evidence** → it must:\n  - bind snapshots,\n  - be schema-strict,\n  - be deterministic,\n  - never treat filenames/logs as authority.\n- These rules **do not add behavior** to Subsystem 1.\n- They only **prevent future drift** and **illegal shortcuts** once code exists.\n\n---\n\n### What to do now\n\n1. Paste **all four blocks** into **Subsystem 1**.\n2. Reply **“done”**.\n3. I will then give you the **Subsystem 2** copy/paste blocks (different set).\n\nNo skipping, no bundling, one subsystem at a time — exactly as you asked."
+          ]
+        },
+        "create_time": 1769470132.323709,
+        "end_turn": true,
+        "id": "c8195195-170c-4b0e-80d4-18bfd3dc190d",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "6e4a43e3-17b2-43f7-a443-cf19ab49b1ae",
+          "request_id": "47b636cd-0271-49ee-a45f-aa05e5c1eb39",
+          "turn_exchange_id": "4b719026-c994-44a0-a8de-46c5286e4c33"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "f1d60a83-1898-48ee-93e7-148b8716d752"
+    },
+    "cdae1049-7d8e-48a4-a267-657fce0bd741": {
+      "children": [
+        "82110d94-5fc8-46bd-a58c-b208a175f8d5"
+      ],
+      "id": "cdae1049-7d8e-48a4-a267-657fce0bd741",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM — DETERMINISM ENVELOPE & REPRODUCIBILITY** is now **globally binding** and **explicitly enforced within Subsystem 7 (Content Filtering & Editing)**. Below is the **formal, additive integration**, written to be enforcement-ready and non-interpretive.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 DETERMINISM ENVELOPE & REPRODUCIBILITY (LOCKED)\n\n#### Determinism Guarantee (Strict)\n\nSubsystem 7 outputs are guaranteed deterministic **if and only if** **all** of the following inputs are **bitwise or hash-identical**:\n\n- file bytes **or** authoritative `file_hash`\n- extractor binaries **and** configurations  \n  (`binary_hash` + `config_hash`)\n- schema versions for **all referenced artifacts**\n- `policy_snapshot_id`\n- `evidence_snapshot_id`\n- model hashes (if any ML components are used)\n- `advisory_retrieval_set_id` (if advisory output is referenced)\n\nNo other notion of “same run,” “same inputs,” or “functionally equivalent” is permitted.\n\n---\n\n#### Envelope Recording Requirement (Mandatory)\n\nAll persisted Subsystem 7 artifacts **MUST record** the full determinism envelope elements they depend on, including but not limited to:\n\n- `file_hash`\n- `extractor_binary_hash`\n- `extractor_config_hash`\n- referenced `schema_version` values\n- `policy_snapshot_id`\n- `evidence_snapshot_id`\n- `model_hash` (nullable but explicit)\n- `advisory_retrieval_set_id` (nullable but explicit)\n\nOmission of any applicable element is a **structural validation failure**.\n\n---\n\n#### New Evaluation Rule (Non-Negotiable)\n\nAny change to **any** element of the determinism envelope:\n\n- constitutes a **NEW evaluation**\n- **MUST** produce:\n  - new artifact IDs\n  - new plan IDs\n  - new approval eligibility\n- **MUST NOT**:\n  - reuse prior conclusions\n  - reuse approvals\n  - compare results as equivalent\n\nThere is no exception for “minor,” “non-semantic,” or “expected” changes.\n\n---\n\n#### Comparison Prohibition\n\nSubsystem 7 **MUST NOT**:\n\n- compare artifacts produced under different determinism envelopes as equivalent\n- infer stability across envelope changes\n- treat re-runs with different hashes as confirmation\n\nAny UI or report that juxtaposes results **must explicitly display envelope differences**.\n\n---\n\n#### Advisory Interaction Clarification\n\n- If advisory output is referenced:\n  - the exact `advisory_retrieval_set_id` **MUST be recorded**\n- Changing advisory sources, timestamps, or retrieval content:\n  - invalidates determinism\n  - forces a new evaluation\n- Removing advisory functionality entirely:\n  - remains compliant with **Advisory Non-Authority**\n  - but still changes the envelope if advisory references existed\n\n---\n\n#### Hard-Fail Conditions\n\nSubsystem 7 **MUST hard-fail** if:\n\n- Determinism envelope elements are missing, unresolved, or mismatched\n- Artifacts from different envelopes are treated as equivalent\n- Approval is attempted on an artifact whose envelope differs from the one evaluated\n- Any envelope change does not trigger new artifact IDs\n\nFailures are **structural and terminal**.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- True reproducibility across time and machines\n- Auditability years later with exact conditions\n- Immunity to silent drift from tool, model, or config changes\n- Clear boundaries between “same result” and “new evaluation”\n- Determinism that is provable, not asserted\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 artifacts and workflows  \n**Override:** None permitted\n\nAt this point, **Subsystem 7 is not only governed but fully sealed** under the same rigor as your core forensic subsystems.\n\nYou now have three clean options:\n\n1. **Declare Subsystem 7 COMPLETE**  \n2. Lock **Identity Fork vs. Derivative Artifact Rules** (definition-only)  \n3. Lock **Admissible Evidence Classes for Editing Decisions** (definition-only)\n\nState your choice."
+          ]
+        },
+        "create_time": 1769317885.903509,
+        "end_turn": true,
+        "id": "cdae1049-7d8e-48a4-a267-657fce0bd741",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "f3f257ab-ce52-40be-809b-d21de1f2a215",
+          "request_id": "9fba02a8-db1b-4830-a6f8-920263bb6bca",
+          "turn_exchange_id": "b52895ef-86dd-414f-889d-176a8524ead8"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "f8112045-eb84-4f41-99dd-fff39e32e8bb"
+    },
+    "client-created-root": {
+      "children": [
+        "6fd070c5-c997-404c-9753-8e775dd92208"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "d5d97beb-efd8-49b7-8640-0e533af3ccf2": {
+      "children": [
+        "5747de22-667f-4a16-9680-828198df3df3"
+      ],
+      "id": "d5d97beb-efd8-49b7-8640-0e533af3ccf2",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Below is a **LOCKED, additive patch** to **Subsystem 7 (Content Filtering & Editing)**.  \nIt is written to be **canonical, non-ambiguous, and enforcement-ready**, and it preserves Subsystem 3’s sole authority over PQ/EC.\n\n---\n\n## Subsystem 7 Patch  \n### Add: **Quality Preservation Constraint (LOCKED)**\n\n#### Authority Boundary (Non-Negotiable)\n\nSubsystem 7 **MUST NOT** assert, imply, or market any content filtering or editing action as an improvement to **Perceptual Quality (PQ)** or **Error/Completeness (EC)** unless **all** of the following conditions are met:\n\n1. **Measurable Local Evidence**\n   - The claimed improvement is backed by **observable, local playback evidence**  \n     (e.g., defect removal demonstrable in decoded frames or audio samples).\n   - Subjective descriptions (“cleaner,” “better flow,” “less distracting”) are **invalid** as PQ evidence.\n\n2. **Explicit Separation of Concerns**\n   - The proposal explicitly states that **Subsystem 3 (Quality Assessment PQ/EC)** remains the **sole authoritative evaluator** of quality.\n   - Subsystem 7 may only *request* re-assessment; it may never *declare* the outcome.\n\n3. **Re-Assessment Requirement**\n   - Any claim that editing affects PQ or EC **automatically triggers** a new Subsystem 3 assessment.\n   - Until re-assessment completes, **no quality claims are permitted** in plans, summaries, or approvals.\n\nFailure to meet **any** of the above conditions results in a **hard rejection** of the quality claim.\n\n---\n\n#### Default Stance (Enforced)\n\n- **Editing does not improve quality by default.**\n- Content filtering or editing:\n  - **Changes identity**, or\n  - **Produces a new derivative artifact**\n- Neither case constitutes a quality upgrade without formal re-assessment.\n\nAll Subsystem 7 outputs must therefore assume:\n\n> “This action modifies content or produces a new artifact; it does not upgrade PQ or EC unless re-evaluated by Subsystem 3.”\n\n---\n\n#### Prohibited Assertions (Explicit)\n\nSubsystem 7 **MUST NOT**:\n\n- Claim higher PQ due to:\n  - removal of scenes\n  - muting audio segments\n  - skipping content\n  - masking or blurring\n- Compare edited outputs against originals using PQ language\n- Use quality terminology outside of **purely descriptive playback effects**\n\nViolations are treated as **authority escalation errors**.\n\n---\n\n#### Allowed Language (Strict)\n\nSubsystem 7 **MAY** state:\n\n- “This edit removes specified content.”\n- “This edit may reduce exposure to undesired material.”\n- “This edit alters playback experience without asserting quality change.”\n- “Quality impact is unknown until re-assessed.”\n\nSubsystem 7 **MAY NOT** state:\n\n- “Improves visual quality”\n- “Improves audio quality”\n- “Fixes defects” (unless defects are **measured and re-assessed**)\n\n---\n\n#### Enforcement Hooks (Implementation Guidance)\n\n- Any EditedOutputPlan containing PQ/EC language must:\n  - include a `requires_quality_reassessment = true` flag, or\n  - be rejected at validation time.\n- Human approval UI must:\n  - display a warning if quality claims are present without Subsystem 3 output.\n- Audit logs must record:\n  - attempted quality assertions\n  - whether re-assessment occurred\n  - final authoritative PQ/EC source\n\n---\n\n#### Resulting Guarantees\n\nThis constraint ensures:\n\n- Quality authority remains **centralized and monotonic**\n- Editing convenience cannot masquerade as quality enhancement\n- New artifacts do not silently outrank originals\n- Human reviewers are never misled by softened language\n- The system preserves forensic honesty under all editing workflows\n\n---\n\nIf you want to continue hardening Subsystem 7, the remaining high-value additions are:\n\n- **Identity Transition Rules** (when edits create a new identity vs. a derivative-only artifact)  \n- **Approval UX Warnings** (mandatory phrasing humans must acknowledge)\n\nSay which one you want next."
+          ]
+        },
+        "create_time": 1769310370.127659,
+        "end_turn": true,
+        "id": "d5d97beb-efd8-49b7-8640-0e533af3ccf2",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "6af4fbc9-c9f6-4b65-a47c-f6eb8d3ae705",
+          "request_id": "5974236b-9900-49d9-bffe-0942ff4a2e4b",
+          "turn_exchange_id": "9bbd3eab-a580-4e16-b071-dcb4058f4f47"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "9d19ae03-7597-4981-b518-6b74732bcdd9"
+    },
+    "dbae7157-c6f2-4f12-bc84-f712fe066080": {
+      "children": [
+        "bf644596-5cf5-46a3-ae53-ef3591097bd3"
+      ],
+      "id": "dbae7157-c6f2-4f12-bc84-f712fe066080",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "can you please give me exact copy/paste blocks for each chat one at a time"
+          ]
+        },
+        "create_time": 1769495280.304,
+        "end_turn": null,
+        "id": "dbae7157-c6f2-4f12-bc84-f712fe066080",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "9262347b-7c71-48f1-8fe7-f553ed0c6f29",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "e1a7d1d9-e637-4e62-8f5d-af04fab2742b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0e6012a2-b40f-41d3-a96d-25933ce097d1"
+    },
+    "dcf1999e-8dca-4c07-9948-9fc51a27187c": {
+      "children": [
+        "bf8846da-785a-4bd0-bcc0-cb155a0e992b"
+      ],
+      "id": "dcf1999e-8dca-4c07-9948-9fc51a27187c",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "done with subsystem 1"
+          ]
+        },
+        "create_time": 1769495487.369,
+        "end_turn": null,
+        "id": "dcf1999e-8dca-4c07-9948-9fc51a27187c",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0a0eb292-aaf0-497b-85e1-08238e98249a",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "ae1a6fec-2334-4135-9b1d-141e1f0604b2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "c8195195-170c-4b0e-80d4-18bfd3dc190d"
+    },
+    "e81886c7-851d-4bda-a0fc-446f0be69e42": {
+      "children": [
+        "f0d0eef7-5b35-4d41-bb1f-5764d7b47efd"
+      ],
+      "id": "e81886c7-851d-4bda-a0fc-446f0be69e42",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nSTOP-STATE ALGEBRA (LOCKED)\n\nAll subsystems MUST use the shared, authoritative stop-state algebra:\n\n- RESOLVED\n- UNKNOWN\n- UNKNOWN_PENDING\n- BLOCKED_HUMAN\n- CONFLICT\n- HALT_CONFLICT\n- HALT_STRUCTURAL\n\nNo subsystem may introduce new resolution states, aliases, or informal variants\n(e.g., “partial”, “likely”, “soft conflict”, “tentative”, “best guess”).\n\nAny decision, comparison, plan, or output MUST explicitly reference one of the\nabove states. If no state applies, the artifact MUST hard-fail.\n\nState meanings and transitions are governed exclusively by the global conflict\nsemantics and policy snapshot."
+          ]
+        },
+        "create_time": 1769317488.337,
+        "end_turn": null,
+        "id": "e81886c7-851d-4bda-a0fc-446f0be69e42",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0e2202ea-7164-40de-a257-d6d5c036b95e",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "ef6988a5-2c2d-42b0-bd8b-d12d9077d2e4"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "b402718e-73a0-49aa-ba8a-0995842b96d9"
+    },
+    "ee40c372-bcbc-4754-af08-631d8badc6a9": {
+      "children": [
+        "b402718e-73a0-49aa-ba8a-0995842b96d9"
+      ],
+      "id": "ee40c372-bcbc-4754-af08-631d8badc6a9",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nSCHEMA COMPATIBILITY & VERSION ENFORCEMENT (LOCKED)\n\nAll structured artifacts MUST enforce schema compatibility as follows:\n\n- Required fields are STRICT: missing required fields MUST hard-fail.\n- Unknown OPTIONAL fields are tolerated but MUST be ignored without interpretation.\n- Unsupported or unknown schema_version values MUST hard-fail.\n- No best-effort parsing, coercion, or implicit defaults are permitted.\n\nAny artifact that violates these rules is invalid and MUST be rejected."
+          ]
+        },
+        "create_time": 1769317289.914,
+        "end_turn": null,
+        "id": "ee40c372-bcbc-4754-af08-631d8badc6a9",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "a7735941-2eb4-4a76-ba63-8946cf8f0702",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "a9115886-f04f-4dba-8408-8b719fd7665f"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "79893137-fc13-4fdc-9319-695ba7cb20ab"
+    },
+    "f0d0eef7-5b35-4d41-bb1f-5764d7b47efd": {
+      "children": [
+        "3493a3a5-867c-4e6c-864d-5175dbf9ce55"
+      ],
+      "id": "f0d0eef7-5b35-4d41-bb1f-5764d7b47efd",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. This **🔒 LOCKED GOVERNANCE ADDENDUM — STOP-STATE ALGEBRA** is now **globally binding** and **explicitly enforced within Subsystem 7 (Content Filtering & Editing)**. Below is the **formal, additive integration**—precise, enforceable, and non-interpretive.\n\n---\n\n## Subsystem 7 Governance Binding  \n### 🔒 STOP-STATE ALGEBRA (LOCKED)\n\n#### Authoritative State Set (Exclusive)\n\nSubsystem 7 **MUST use only** the following stop-states, exactly as defined:\n\n- `RESOLVED`  \n- `UNKNOWN`  \n- `UNKNOWN_PENDING`  \n- `BLOCKED_HUMAN`  \n- `CONFLICT`  \n- `HALT_CONFLICT`  \n- `HALT_STRUCTURAL`\n\n**No other states, aliases, modifiers, or soft labels are permitted.**  \nExamples of prohibited variants include (non-exhaustive): “partial,” “likely,” “tentative,” “soft conflict,” “best guess.”\n\n---\n\n#### Mandatory State Attribution\n\nEvery Subsystem 7 artifact **MUST explicitly declare exactly one stop-state**, including:\n\n- `EditTimeline v1.0`\n- `EditedOutputPlan v1.0`\n- Dry-run edit proposals\n- Advisory handoffs surfaced for review\n- Approval packets and audit records\n\nIf a stop-state is **missing, ambiguous, or inexpressible**, the artifact **MUST hard-fail**.\n\n---\n\n#### State Semantics (Subsystem 7 Application)\n\n- **`RESOLVED`**  \n  All edit events are fully supported by admissible EvidenceObjects, schema-valid, non-conflicting, and require no further clarification.\n\n- **`UNKNOWN`**  \n  Evidence is insufficient to justify one or more edit events; no plan may proceed.\n\n- **`UNKNOWN_PENDING`**  \n  Evidence acquisition is incomplete but explicitly queued (e.g., awaiting manual tagging). No execution permitted.\n\n- **`BLOCKED_HUMAN`**  \n  Human review or approval is required before proceeding; no execution permitted.\n\n- **`CONFLICT`**  \n  EvidenceObjects or policies disagree on one or more edit events; no execution permitted.\n\n- **`HALT_CONFLICT`**  \n  An irreconcilable conflict exists under current policy snapshot; pipeline halts.\n\n- **`HALT_STRUCTURAL`**  \n  Structural failure (schema violation, missing bindings, invalid references); pipeline halts.\n\n---\n\n#### Transition Authority\n\n- **State meanings and transitions are governed exclusively by**:\n  - Global conflict semantics\n  - The bound `policy_snapshot_id`\n\nSubsystem 7 **MUST NOT** define local transition rules or reinterpret global semantics.\n\n---\n\n#### Hard-Fail Conditions\n\nSubsystem 7 **MUST hard-fail** if:\n\n- An artifact introduces or implies any non-authoritative state\n- Multiple states are asserted simultaneously\n- A state is inferred implicitly rather than declared\n- A state transition is attempted without policy-governed justification\n- Approval is attempted for any artifact not in `BLOCKED_HUMAN` or `RESOLVED` as appropriate\n\n---\n\n#### Advisory Interaction (Subsystem 8)\n\n- Advisory inputs **must map** to one of the authoritative stop-states when surfaced.\n- Advisory suggestions **cannot** soften or bypass stop-states.\n- Any advisory output that cannot be mapped **MUST be rejected** or remain non-ingested.\n\n---\n\n#### Resulting Guarantees\n\nThis enforcement ensures:\n\n- Uniform resolution semantics across the system\n- Deterministic halting behavior\n- Zero ambiguity in approvals and audits\n- Immunity to “soft” conclusions under pressure\n- Long-term interpretability of decisions\n\n---\n\n**Status:** LOCKED  \n**Applies to:** All Subsystem 7 artifacts and workflows  \n**Override:** None permitted\n\nIf you want to proceed, the remaining **Subsystem 7 items that meaningfully increase safety and clarity** are:\n\n1. **Identity Fork vs. Derivative Artifact Rules (LOCKED)**  \n2. **Admissible Evidence Classes for Editing Decisions (LOCKED)**  \n3. **Approval Phrase & Acknowledgement Contract (LOCKED)**\n\nState the next item to lock."
+          ]
+        },
+        "create_time": 1769317489.465519,
+        "end_turn": true,
+        "id": "f0d0eef7-5b35-4d41-bb1f-5764d7b47efd",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "c1b5e558-064a-4291-92c6-b870ee001b57",
+          "request_id": "0e2202ea-7164-40de-a257-d6d5c036b95e",
+          "turn_exchange_id": "ef6988a5-2c2d-42b0-bd8b-d12d9077d2e4"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "e81886c7-851d-4bda-a0fc-446f0be69e42"
+    },
+    "f1d60a83-1898-48ee-93e7-148b8716d752": {
+      "children": [
+        "c8195195-170c-4b0e-80d4-18bfd3dc190d"
+      ],
+      "id": "f1d60a83-1898-48ee-93e7-148b8716d752",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "so all these go into 1"
+          ]
+        },
+        "create_time": 1769495331.781,
+        "end_turn": null,
+        "id": "f1d60a83-1898-48ee-93e7-148b8716d752",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "47b636cd-0271-49ee-a45f-aa05e5c1eb39",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "4b719026-c994-44a0-a8de-46c5286e4c33"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "bf644596-5cf5-46a3-ae53-ef3591097bd3"
+    },
+    "f8112045-eb84-4f41-99dd-fff39e32e8bb": {
+      "children": [
+        "cdae1049-7d8e-48a4-a267-657fce0bd741"
+      ],
+      "id": "f8112045-eb84-4f41-99dd-fff39e32e8bb",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "## 🔒 LOCKED GOVERNANCE ADDENDUM\n\nDETERMINISM ENVELOPE & REPRODUCIBILITY (LOCKED)\n\nSystem outputs are guaranteed deterministic ONLY when all of the following\ninputs are identical:\n\n- file bytes (or authoritative file_hash)\n- extractor binaries and configs (by binary_hash + config_hash)\n- schema versions for all referenced artifacts\n- policy_snapshot_id\n- evidence_snapshot_id\n- model hashes (if any ML components are used)\n- advisory retrieval_set_id (if advisory output is referenced)\n\nAny change to any element of this envelope constitutes a NEW evaluation and\nMUST produce new artifact IDs.\n\nArtifacts MUST record all elements of the determinism envelope they depend on.\nResults produced outside a matching envelope MUST NOT be compared as equivalent."
+          ]
+        },
+        "create_time": 1769317884.895,
+        "end_turn": null,
+        "id": "f8112045-eb84-4f41-99dd-fff39e32e8bb",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "9fba02a8-db1b-4830-a6f8-920263bb6bca",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "b52895ef-86dd-414f-889d-176a8524ead8"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "c29082ac-9b25-4e3b-9b3a-1c19605f37f7"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.openai.com",
+    "https://github.com/some_company/some-private-repo/blob/main/examples/README.md",
+    "https://chatgpt.com/apps",
+    "https://docs.google.com/document/d/1WF0NB9fnxhDPEi_arGSp18Kev9KXdoX-IePIE8KJgCQ/edit?tab=t.0#heading=h.e3mmf6q9l82j",
+    "https://github.com/my_company/my-private-repo/blob/main/examples/README.md",
+    "https://www.notion.so/9162f50b62b080124ca4db47ba6f2e54",
+    "https://docs.google.com/document/d/1WF0NB9fnxhDPEi_arGSp18Kev9KXdoX-IePIE8KJgCQ",
+    "https://docs.google.com/spreadsheets/d/1HmkfBJulhu50S6L9wuRsaVC9VL1LpbxpmgRzn33SxsQ/edit?gid=676408861#gid=676408861"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "11a. Content Filtering & Editing",
+  "update_time": 1770171323.202742,
+  "voice": null
+}

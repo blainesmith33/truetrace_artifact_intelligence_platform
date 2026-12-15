@@ -1,0 +1,132 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "697ff4cb-2204-832e-b2b8-22aef4ef40b6",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6974dec47f088191abec5ecd536467af",
+  "create_time": 1769993467.803393,
+  "current_node": "d7b3c673-e3ce-4aee-a065-9b01902825e9",
+  "default_model_slug": "gpt-5-2",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "cc03d0d7-9087-4b6d-9762-b065763c14c0": {
+      "children": [
+        "d7b3c673-e3ce-4aee-a065-9b01902825e9"
+      ],
+      "id": "cc03d0d7-9087-4b6d-9762-b065763c14c0",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "PROJECT: Aletheia Forensis — The Reel Forensics Engine\nCHAT: Subsystem 10a — Web UX Shell & Local AI Interface (DESIGN / SPEC)\nDATE: 2026-02-01\nTIMEZONE: America/Phoenix\n\nNON-NEGOTIABLE RULES FOR THIS CHAT\n\nThis chat is DESIGN / SPECIFICATION for Subsystem 10 only.\nNO implementation work occurs here.\n\nIf we discover changes required in locked subsystems: STOP and escalate to the relevant frozen design chat.\n\nFull-file replacement only (no patch blocks) applies to implementation chats only (10b+).\nUser does NOT edit.\nAssistant must provide complete replacement files when fixes are required (implementation chats only).\n\n────────────────────────────────────────\nPROJECT CHARTER (AUTHORITATIVE – DO NOT MODIFY) 🎬\n────────────────────────────────────────\nPurpose\n\nAletheia Forensis defines and enforces truth, quality, and correctness for a personal movie library. Its purpose is to:\n\ndetermine what each video file actually contains\n\ndetect and explain errors (mislabels, duplicates, inferior versions)\n\nrank versions by objective playback quality\n\nproduce trusted, reviewable outputs, including a complete movie archive list\n\nThe system analyzes, explains, and proposes — it never silently acts.\n\nPrimary Objectives (priority order)\nEstablish truth\n\nWhat movie does each file represent?\n\nIs it mislabeled?\n\nIs it duplicate content?\n\nEnforce correctness\n\nDuplicate content under different names is always an error\n\nMislabeling must be identified and explained\n\nAssess quality\n\nQuality is objective, explainable, and evidence-based\n\nVisual quality dominates, audio second\n\nProtect data\n\nRead-only by default\n\nNo destructive actions without explicit human approval\n\nAll actions reversible\n\nProduce trusted outputs\n\nQC reports\n\nProposed correction plans (dry-run)\n\nCanonical movie archive list\n\nCore Principles (non-negotiable)\n\nDeterminism\n\nEvidence over assumption\n\nSafety by design\n\nHuman authority\n\nSilence/refusal is preferable to being wrong\n\nEvidence Hierarchy (highest to lowest authority)\n\nLocal, verifiable evidence (fingerprints, hashes, runtime, streams, observable playback)\n\nDerived local inference\n\nOnline evidence (advisory only)\n\nDescriptive metadata (never authoritative)\n\nConflicting authoritative evidence halts action.\n\nIdentity Rules\n\nA movie identity is defined by:\n\nTitle\n\nRelease year\n\nCut / edition\n\nDifferent cuts are always separate identities.\n\nQuality Rules (locked)\n\nQuality is objective playback quality\n\nVisual > Audio > Evidence Completeness\n\nAny lack of evidence lowers score\n\nAmbiguity is a negative signal\n\nPlayback Quality (PQ) is monotonic\n\nEvidence Completeness (EC) may change as evidence is added\n\nFinal Constraint\n\nWhen unsure, the system must stop.\n\nEND PROJECT CHARTER\n────────────────────────────────────────\n\nGLOBAL GOVERNANCE (LOCKED; APPLIES TO ALL SUBSYSTEMS)\n\nDeterminism envelope: outputs deterministic iff all identical:\n\nfile_hash/file_bytes (authoritative)\nextractor_binary_hash\nextractor_config_hash\nschema_version\npolicy_snapshot_id\nevidence_snapshot_id\ntoolchain_manifest_id\nmodel_hash (if used)\nadvisory_retrieval_set_id (if referenced)\n\nAny change => new evaluation => new artifact IDs.\n\nEvidence snapshot binding required:\nEvery persisted artifact must reference immutable evidence_snapshot_id and policy_snapshot_id.\n\nSchema compatibility & version enforcement:\nUnknown/unsupported schema_version => HARD FAIL.\n\nStop-state algebra is authoritative and exclusive:\nRESOLVED, UNKNOWN, UNKNOWN_PENDING, BLOCKED_HUMAN, CONFLICT, HALT_CONFLICT, HALT_STRUCTURAL\nNo aliases or new states permitted.\n\nAuthoritative vs descriptive boundary:\nFilenames/folders/tags are NEVER authoritative and cannot drive decisions.\n\nAdvisory outputs are strictly non-authoritative:\nAdvisory data may only explain/display; it must never influence decisions, comparisons, or stop-state transitions.\n\nToolchain Manifest is mandatory for any run producing persisted artifacts:\nAll persisted artifacts must reference toolchain_manifest_id. Missing manifest => HARD FAIL.\n\n────────────────────────────────────────\nCURRENT REPO RUNTIME ANCHOR (AUTHORITATIVE AT SUBSYSTEM 10 START)\n────────────────────────────────────────\nRepo: src/aletheia_forensis (51 directories, 328 files; pytest PASS 100% as of 2026-02-01)\n\nKey modules present:\n- archive/ (Naming Conventions & Presentation) — LOCKED post-7a\n- advisory subsystem exists (Subsystem 8) — advisory-only, non-authoritative\n- safety subsystem exists — approvals/dry-run, IDs-only plan wrapper\n\nOption B ground-truth constraints (authoritative context):\n1) run_library has no CLI help surface.\n2) No executor found that applies renames/moves/deletes beyond lock cleanup.\n3) archive/catalog output not wired into run_library/runners by searched integration points.\n4) SafetyPlanSchema:1 is IDs-only; evaluator does not derive executable actions.\n\n────────────────────────────────────────\nSUBSYSTEM 10 GOAL (WEB UX SHELL + LOCAL AI INTERFACE)\n────────────────────────────────────────\nBuild a local Web UX shell that:\n- provides a clean user interface to run/inspect Aletheia Forensis outputs\n- integrates with local AI for explanations/summaries (advisory only)\n- never compromises determinism, evidence hierarchy, or safety\n\nCritical boundary:\nSubsystem 10 is ALWAYS non-authoritative.\nIt may display artifacts, trigger runs, and request advisory explanations,\nbut it must never generate/modify authoritative artifacts or drive decisions.\n\nSubsystem 10 must never apply filesystem mutations.\nAny “rename/move/delete” remains proposal-only unless/until an executor exists in a dedicated subsystem.\n\n────────────────────────────────────────\nALLOWED INTERACTIONS (AUTHORITATIVE SAFE INTERFACE)\n────────────────────────────────────────\nSubsystem 10 may:\n- Read persisted artifacts from storage (QC outputs, identity outputs, quality outputs, archive catalog outputs).\n- Display determinism envelope and evidence/policy snapshot bindings.\n- Trigger a “run” ONLY via an explicit, logged interface (e.g., calling Python entrypoints or a narrow API).\n- Request advisory explanations (from Subsystem 8), explicitly labeled NON-AUTHORITATIVE.\n\nSubsystem 10 may NOT:\n- Create authoritative artifacts itself.\n- Change identity/quality/stop-states.\n- Execute filesystem changes.\n- Treat descriptive metadata as authoritative.\n\n────────────────────────────────────────\nIMPLEMENTATION OPTIONS (TO BE DECIDED IN 10a; NO CODING HERE)\n────────────────────────────────────────\nOption 10-A: Custom Web App\n- Backend API: FastAPI (Python) for artifact browsing + run triggering. (FastAPI official docs) [cite:turn0search2]\n- Frontend: simple SPA (React/Vite) or server-rendered minimal UI.\n- Best long-term control and governance isolation.\n\nOption 10-B: “Python-first” UI\n- Streamlit for dashboards (artifact browsing, drilldowns, reports). (Streamlit docs) [cite:turn0search0]\n- Fastest path to a usable local UI.\n\nOption 10-C: “Model UI” platform (chat UX)\n- Open WebUI is a self-hosted offline-capable AI interface supporting local runners/openai-compatible APIs. [cite:turn0search4]\n- SECURITY NOTE: Open WebUI has had recent vulnerability reporting; if used, pin versions and disable risky features unless you fully trust endpoints. [cite:turn0news35]\n- This is good for “talking to the system,” but should not replace a deterministic artifact UI.\n\nSubsystem 10 can also combine approaches:\n- Streamlit/FastAPI for deterministic artifact UI + Open WebUI separately for chat/advisory.\n\n────────────────────────────────────────\nWHAT MUST BE LOCKED IN 10a (SPEC OUTPUT)\n────────────────────────────────────────\n10a must produce a locked spec defining:\n1) UX scope: what pages/views exist (Runs, Library, Titles, Conflicts, Quality compare, Archive catalog, Unresolved list, Evidence drilldown).\n2) Data contract: which artifact schemas are read, how they are located, and what fields are displayed.\n3) Run triggering: exactly what function/API is called; what inputs allowed; logging requirements.\n4) Advisory integration: how Subsystem 8 is invoked; how outputs are labeled non-authoritative; how conflicts are displayed.\n5) Security posture: local-only binding defaults; auth model (if any); threat assumptions.\n6) Determinism display: always show determinism envelope fields and snapshot IDs per artifact.\n\nOnce 10a is locked, implementation begins in Subsystem 10b.\n\n────────────────────────────────────────\nNEXT USER ACTIONS (FOR 10a; USER RUNS, THIS CHAT INTERPRETS)\n────────────────────────────────────────\nPaste outputs for these two commands to anchor 10a:\n1) Where artifacts live / storage entrypoints:\n   rg -n --hidden --no-ignore-vcs -S \"artifact|persist|store|evidence_store|output_dir|write_\" src/aletheia_forensis\n\n2) How run_library is meant to be called (function surface):\n   sed -n '1,220p' src/aletheia_forensis/run_library.py\n\nEND HANDOFF BLOCK\n\nthis is the new chat for 10a acknowledge this please"
+          ]
+        },
+        "create_time": 1769993467.383,
+        "end_turn": null,
+        "id": "cc03d0d7-9087-4b6d-9762-b065763c14c0",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "945176b0-dee9-49ee-8d72-dce83d14ddb5",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "071ef2e9-87e5-4189-a2aa-cd26280e5d1d"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "client-created-root": {
+      "children": [
+        "cc03d0d7-9087-4b6d-9762-b065763c14c0"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "d7b3c673-e3ce-4aee-a065-9b01902825e9": {
+      "children": [],
+      "id": "d7b3c673-e3ce-4aee-a065-9b01902825e9",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Acknowledged. ✅\n\n**Subsystem 10a — Web UX Shell & Local AI Interface (DESIGN / SPEC)** is now the active context with all constraints, governance, and the **authoritative Project Charter** accepted **as-is**.\n\nI confirm:\n\n- This chat is **DESIGN/SPEC ONLY** for Subsystem 10.\n- **No implementation** will occur here.\n- All **locked subsystems remain immutable** unless an explicit escalation is required.\n- Subsystem 10 is **strictly non-authoritative** and **read-only** with respect to evidence, identity, quality, stop-states, and filesystem mutations.\n- Determinism envelope, snapshot bindings, stop-state algebra, schema enforcement, advisory non-authority, and toolchain manifest requirements are fully in force.\n- The **Option B ground-truth constraints** are recognized and treated as authoritative context.\n- The required **10a spec outputs** (UX scope, data contracts, run triggering, advisory integration, security posture, determinism display) are understood and will be produced for lock-in before any 10b work.\n\n**Ready for next step:**  \nPlease paste the outputs of the two commands specified at the end of the handoff block to anchor Subsystem 10a:\n\n1) `rg -n --hidden --no-ignore-vcs -S \"artifact|persist|store|evidence_store|output_dir|write_\" src/aletheia_forensis`  \n2) `sed -n '1,220p' src/aletheia_forensis/run_library.py`\n\nOnce those are provided, I will proceed to draft the **locked 10a specification**."
+          ]
+        },
+        "create_time": 1769993467.785364,
+        "end_turn": true,
+        "id": "d7b3c673-e3ce-4aee-a065-9b01902825e9",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6974dec47f088191abec5ecd536467af",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "b2b3ce49-cc23-4b4a-8aba-039ba193f3dd",
+          "request_id": "945176b0-dee9-49ee-8d72-dce83d14ddb5",
+          "search_result_groups": [],
+          "turn_exchange_id": "071ef2e9-87e5-4189-a2aa-cd26280e5d1d"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "cc03d0d7-9087-4b6d-9762-b065763c14c0"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.openai.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "10a. Web UX Shell & Local AI Interface",
+  "update_time": 1770073715.317746,
+  "voice": null
+}
