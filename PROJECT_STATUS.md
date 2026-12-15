@@ -455,3 +455,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9p understanding-first recovery — 2026-12-15
 
 135/135 active direct text bodies matched, 2 alternate texts. Recovered final report interpretation, verified stop-state counts, evidence-reference overlap, user grouping and quality requirements, usability and unsafe historical heuristic handling; no formal seal established. See [9p reconciliation](recovered_artifacts/698e5ff7-6b8c-8332-ba37-5df3b49ac3a8/understanding-first-reconciliation.md).
+
+## 10a understanding-first recovery — 2026-12-15
+
+2/2 active direct text bodies matched, 0 alternate texts. Recovered entire two-message design handoff, user charter, constrained non-authoritative web shell and local AI options. No completed design lock or implementation. See [10a reconciliation](recovered_artifacts/697ff4cb-2204-832e-b2b8-22aef4ef40b6/understanding-first-reconciliation.md).
