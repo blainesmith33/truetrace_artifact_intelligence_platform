@@ -170,3 +170,12 @@ The user reported 26 termination tests passing after the initial implementation,
 The review found unresolved implementation gaps despite those passing tests: schema_version contradiction between ClaimSchema and validator allowlist; no runtime invocation of JSON Schema validation; missing determinism/snapshot bindings on several artifact schemas; incomplete claim fields; broken missing-claim absence accounting in the orchestrator; no integrated post-halt evaluation guard; scope-insensitive halt propagation; terminal assembly ignoring expected claim IDs; mutable dictionaries in a frozen result; and no proof that existing runners cannot bypass run_library.
 
 The user-provided 51-directory/322-file tree was captured before the runtime additions. No final tree after those additions was supplied. Subsystem 6d's historical lock and Project Index completion claims are preserved, but cannot be treated as proof of complete conformance.
+
+
+## Subsystem 7a artifact-level recovery — 2026-12-14
+
+Conversation 7a is reviewed and the user's explicit freeze confirmation is preserved. Twelve assistant-issued full-file replacements have been extracted into the TrueTrace recovery archive. The user reported full repository pytest reaching 100%; the final tree snapshot reports 51 directories and 328 files.
+
+The review confirms toolchain_manifest_id propagation, object-level stop-state checks, deterministic tuple sorting, metadata exclusion from ArchiveEntry IDs, schema updates and test updates. It also records unresolved cross-chat gaps: 6a naming policy requirements not implemented by the unchanged renderer; different default profile vocabularies; no demonstrated runtime JSON Schema validation; incompatible required-field additions under unchanged v1 schema IDs; RESOLVED allowed in UnresolvedItemEntry; missing explicit ArchiveEntry stop_state; incomplete NamingProposal/Safety contract; manifest IDs not resolved; mutable metadata; input-order-dependent build tuples; mismatched template/profile accepted; render diagnostics discarded; and codec-map identity not explicitly bound.
+
+The final tree and test output are user-supplied historical evidence, not independently reproduced. See reconciliation/artifact-reconciliation/7a-ARTIFACT-RECONCILIATION.md.
