@@ -242,3 +242,6 @@ See [final recovery inventory](reconciliation/artifact-reconciliation/FINAL-TARG
 ## Artifact-only recovery continuation — 2026-12-15
 
 Scope is historical artifact recovery and reconciliation only; implementation reconstruction and runtime verification are deferred. Resume within 1b. Eleven existing standalone candidates confirmed; four omitted test inventory entries matched to extracted bodies and source message IDs. Twenty additional historical payload versions preserved in `recovered_artifacts/69793642-8adc-8326-82e6-56d4e22431c8/additional-historical-versions.md` (4adabcd). Individual report updated (34062df). Raw-to-Markdown equivalence, non-fenced evidence, attachments and remaining schema/version classification are outstanding. No historical commands executed and no claim of exhaustive 1b completion.
+
+
+1b continuation: 106/106 visible raw text message bodies found in Markdown (trimmed containment); 28 user evidence messages archived (0804894), four user source versions separately preserved. No attachment metadata or non-string parts detected. Remaining raw fenced body comparison, schema classification and version chronology. Recovery only.
