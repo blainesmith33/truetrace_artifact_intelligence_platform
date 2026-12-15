@@ -439,3 +439,7 @@ Preserved user source/tree (63 directories, 424 files), regression outputs, work
 ## 9l understanding-first recovery — 2026-12-15
 
 138/138 active direct text bodies matched, 0 alternate texts. CLI wrapper now demonstrably presents help and composite plan/dry-run; not full operator. Five physical files and confirmed byte-identical pair reduced to four unique EvidenceObjects; doctor detected duplicate while correction pipeline returned NO_OP. Three-member episode heuristic also false-positive. Toolchain version-tag hash not binary hash. Next 9m. See [9l reconciliation](recovered_artifacts/698bf80f-12bc-832b-aebe-de7943ac7246/understanding-first-reconciliation.md).
+
+## 9m understanding-first recovery — 2026-12-15
+
+138/138 active direct text bodies matched, 1 alternate texts. Confirmed five snapshot entries with repeated content hash, four EvidenceObjects and two mapped relative paths. Location index had seven unique IDs, so membership needs reconciliation. Recovered nonempty plan JSON, ineligible approval generated programmatically and executor outcome APPLIED with zero applied and one skipped. No actual correction. Next 9n. See [9m reconciliation](recovered_artifacts/698cfce0-8c84-8328-95cb-e16bf456d6d3/understanding-first-reconciliation.md).
