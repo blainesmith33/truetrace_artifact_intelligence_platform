@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.run_library --root "/run/media/deck/20 TB/"

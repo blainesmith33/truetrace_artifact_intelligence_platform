@@ -1,0 +1,5 @@
+# if you use pyproject entrypoints
+cat pyproject.toml | sed -n '1,220p' | rg -n "scripts|entry-points|console_scripts" -n
+
+# look for a dedicated cli module
+find src/aletheia_forensis -maxdepth 3 -type f \( -iname "*cli*.py" -o -iname "*main*.py" -o -iname "*orchestrator*.py" -o -iname "*pipeline*.py" \) -print

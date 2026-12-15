@@ -1,0 +1,1 @@
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.run_library --root /path/to/movies

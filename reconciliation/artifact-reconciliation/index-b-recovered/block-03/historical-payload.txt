@@ -1,0 +1,8 @@
+# is there a manifest object/schema/persist module?
+rg -n "ToolchainManifest|toolchain_manifest_id|manifest_id" src/aletheia_forensis
+
+# do all persist funcs require it explicitly?
+rg -n "def persist_.*\(.*toolchain_manifest_id" -S src/aletheia_forensis
+
+# spot-check that persist hard-fails without it (no optional / default)
+rg -n "toolchain_manifest_id.*(Optional|None|default|= None)" -S src/aletheia_forensis

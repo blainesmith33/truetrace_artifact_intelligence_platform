@@ -1,0 +1,4 @@
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.run_library \
+  --root "/path/to/Movies" \
+  --policy-snapshot-id "blake3:..." \
+  --out-root "./work/runs"

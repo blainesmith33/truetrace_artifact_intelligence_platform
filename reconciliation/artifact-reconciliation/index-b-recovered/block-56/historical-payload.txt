@@ -1,0 +1,6 @@
+# dry test on a tiny subset
+mkdir -p /tmp/aletheia_test
+cp "/run/media/deck/20 TB/Movies/SomeMovie.mkv" /tmp/aletheia_test/
+
+PYTHONPATH=src .venv/bin/python -m aletheia_forensis.run_library \
+  --root /tmp/aletheia_test

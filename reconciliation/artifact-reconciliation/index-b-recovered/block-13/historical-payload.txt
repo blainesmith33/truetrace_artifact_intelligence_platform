@@ -1,0 +1,7 @@
+src/aletheia_forensis/toolchain/
+  __init__.py
+  schema.py
+  manifest.py
+  validate.py
+  persist.py
+  schemas/toolchain_manifest.schema.json

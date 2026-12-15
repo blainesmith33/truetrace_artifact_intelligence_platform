@@ -1,0 +1,5 @@
+# 1) Find anything naming-related you added/changed
+rg -n "naming|template|filename|rename|title|year|rating|genre|codec|resolution|audio|pq|ec" src/aletheia_forensis
+
+# 2) Show file timestamps so we can see what got touched recently
+ls -ltR src/aletheia_forensis | head -n 120

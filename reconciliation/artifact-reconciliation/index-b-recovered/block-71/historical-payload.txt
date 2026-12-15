@@ -1,0 +1,3 @@
+cat > src/aletheia_forensis/run_library.py <<'EOF'
+# (PASTE THE ENTIRE FILE CONTENT HERE)
+EOF

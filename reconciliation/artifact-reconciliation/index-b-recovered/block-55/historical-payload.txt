@@ -1,0 +1,2 @@
+aletheia-run Movies "/run/media/deck/20 TB/Movies"
+aletheia-run TV "/run/media/deck/20 TB/TV Shows"

@@ -1,0 +1,1 @@
+perl -i -pe 's/root_policy_dir=\s*Path\("config"\)\s*\/\s*"policies"/root_config_dir=Path("config")/g' src/aletheia_forensis/run_library.py

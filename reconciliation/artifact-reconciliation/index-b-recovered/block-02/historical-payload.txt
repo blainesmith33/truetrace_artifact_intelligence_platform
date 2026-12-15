@@ -1,0 +1,5 @@
+# list runners
+find src/aletheia_forensis -maxdepth 2 -type f -path "*/runners/*" -print
+
+# search for a module that imports multiple subsystems
+rg -n "from aletheia_forensis\.(evidence|identity|quality|dupe_mislabel)" src/aletheia_forensis

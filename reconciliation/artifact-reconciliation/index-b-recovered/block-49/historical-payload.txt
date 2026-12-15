@@ -1,0 +1,2 @@
+rg -n "class EvidenceObject|def build_.*evidence|def .*evidence_object" src/aletheia_forensis/evidence/object.py
+sed -n '1,220p' src/aletheia_forensis/evidence/object.py

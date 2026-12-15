@@ -1,0 +1,1 @@
+rg -n "platform_fingerprint|uname|platform\.|os\.uname|sys\.version|binary_hash|version_string" src/aletheia_forensis | head -n 80

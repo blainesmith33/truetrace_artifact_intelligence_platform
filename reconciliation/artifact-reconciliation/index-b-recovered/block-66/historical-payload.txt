@@ -1,0 +1,4 @@
+policy_snapshot_id = persist_policy_snapshot(
+    root_config_dir=Path("config"),
+    policy_obj=policy_obj,
+)

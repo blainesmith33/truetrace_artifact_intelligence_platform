@@ -1,0 +1,4 @@
+src/aletheia_forensis/tests/
+  test_toolchain_manifest_id.py
+  test_toolchain_manifest_schema_v1.py
+  test_toolchain_manifest_persist.py

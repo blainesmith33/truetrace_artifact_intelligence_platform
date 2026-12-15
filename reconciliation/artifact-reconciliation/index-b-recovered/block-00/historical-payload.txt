@@ -1,0 +1,11 @@
+run_library_scan(
+    library_paths,
+    policy_snapshot_id,
+):
+    create toolchain_manifest
+    enumerate video files
+    build evidence snapshot
+    run identity snapshot
+    run quality snapshot
+    run duplicate/mislabel snapshot
+    emit run summary

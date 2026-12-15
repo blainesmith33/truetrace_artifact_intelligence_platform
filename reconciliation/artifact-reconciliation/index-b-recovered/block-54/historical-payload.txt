@@ -1,0 +1,2 @@
+--root "/run/media/deck/20 TB/Movies" \
+--root "/run/media/deck/20 TB/TV Shows"

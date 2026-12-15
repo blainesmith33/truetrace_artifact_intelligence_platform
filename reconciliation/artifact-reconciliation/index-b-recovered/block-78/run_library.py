@@ -1,0 +1,347 @@
+from __future__ import annotations
+
+import argparse
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Callable, Iterable, Tuple
+import inspect
+import json
+
+from aletheia_forensis.util.canonical_json import canonical_json_bytes
+from aletheia_forensis.ids.primitives import blake3_id, compute_file_id
+
+from aletheia_forensis.toolchain.build import build_toolchain_manifest
+from aletheia_forensis.toolchain.persist import persist_toolchain_manifest
+
+from aletheia_forensis.policy.snapshot_store import persist_policy_snapshot  # type: ignore
+from aletheia_forensis.evidence.snapshot import persist_evidence_snapshot  # type: ignore
+from aletheia_forensis.evidence.object import persist_evidence_object_immutable  # type: ignore
+
+from aletheia_forensis.dupe_mislabel.duplicate_object import build_duplicate_object  # type: ignore
+from aletheia_forensis.dupe_mislabel.duplicate_cluster import build_duplicate_clusters  # type: ignore
+
+
+VIDEO_SUFFIXES = {".mkv", ".mp4", ".avi", ".mov", ".m4v", ".wmv", ".webm"}
+
+
+def _utc_now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _list_video_files(root: Path) -> List[Path]:
+    root = root.resolve()
+    out: List[Path] = []
+    for p in root.rglob("*"):
+        if p.is_file() and p.suffix.lower() in VIDEO_SUFFIXES:
+            out.append(p)
+    out.sort(key=lambda x: x.as_posix())
+    return out
+
+
+def _make_run_id(material: Dict[str, Any]) -> str:
+    payload = b"RunIndex:v1\n" + canonical_json_bytes(material) + b"\n"
+    return blake3_id(payload)
+
+
+def _default_policy_stub() -> Dict[str, Any]:
+    # Replace with a real policy JSON via --policy-json when ready.
+    return {"schema_version": "PolicySnapshotSchema:1", "settings": {}}
+
+
+def _resolve_quality_runner() -> Callable[..., Any]:
+    """
+    Resolve the quality snapshot runner callable from aletheia_forensis.runners.quality_snapshot
+    without assuming a specific exported name.
+    """
+    modname = "aletheia_forensis.runners.quality_snapshot"
+    m = __import__(modname, fromlist=["*"])
+
+    public = {k: v for k, v in m.__dict__.items() if not k.startswith("_")}
+    candidates: List[Callable[..., Any]] = []
+
+    # Prefer run_* containing both "quality" and "snapshot"
+    for name, obj in public.items():
+        if callable(obj):
+            lname = name.lower()
+            if lname.startswith("run_") and ("quality" in lname) and ("snapshot" in lname):
+                candidates.append(obj)
+
+    # Otherwise any run_*
+    if not candidates:
+        for name, obj in public.items():
+            if callable(obj) and name.lower().startswith("run_"):
+                candidates.append(obj)
+
+    # Otherwise try main-like
+    if not candidates:
+        for nm in ("main", "run", "runner"):
+            obj = public.get(nm)
+            if callable(obj):
+                candidates.append(obj)
+
+    if len(candidates) == 1:
+        return candidates[0]
+
+    if len(candidates) > 1:
+        # Prefer the one with the most parameters (usually the orchestrator)
+        candidates.sort(key=lambda f: len(inspect.signature(f).parameters), reverse=True)
+        return candidates[0]
+
+    avail = sorted(public.keys())
+    raise ImportError(
+        f"Could not resolve quality snapshot runner in {modname}. Available symbols: {avail}"
+    )
+
+
+def _resolve_evidence_object_builder() -> Callable[..., Any]:
+    """
+    Resolve an EvidenceObject builder without assuming a specific API name.
+
+    Tries, in order:
+      1) EvidenceObject.from_file (classmethod)
+      2) evidence.object.build_* function
+      3) evidence.object.make_* function
+
+    Returns a callable that can be invoked with keyword args.
+    """
+    modname = "aletheia_forensis.evidence.object"
+    m = __import__(modname, fromlist=["*"])
+    public = {k: v for k, v in m.__dict__.items() if not k.startswith("_")}
+
+    # 1) EvidenceObject.from_file
+    EvidenceObject = public.get("EvidenceObject")
+    if EvidenceObject is not None and hasattr(EvidenceObject, "from_file"):
+        fn = getattr(EvidenceObject, "from_file")
+        if callable(fn):
+            return fn
+
+    # 2) build_* candidates
+    build_candidates: List[Callable[..., Any]] = []
+    for name, obj in public.items():
+        if callable(obj):
+            lname = name.lower()
+            if lname.startswith("build_") and ("evidence" in lname) and ("object" in lname):
+                build_candidates.append(obj)
+
+    # 3) make_* candidates
+    if not build_candidates:
+        for name, obj in public.items():
+            if callable(obj):
+                lname = name.lower()
+                if lname.startswith("make_") and ("evidence" in lname) and ("object" in lname):
+                    build_candidates.append(obj)
+
+    if len(build_candidates) == 1:
+        return build_candidates[0]
+
+    if len(build_candidates) > 1:
+        build_candidates.sort(key=lambda f: len(inspect.signature(f).parameters), reverse=True)
+        return build_candidates[0]
+
+    avail = sorted(public.keys())
+    raise ImportError(
+        f"Could not resolve EvidenceObject builder in {modname}. Available symbols: {avail}"
+    )
+
+
+def _call_with_supported_kwargs(fn: Callable[..., Any], **kwargs: Any) -> Any:
+    """
+    Call a function with only the kwargs it supports (by signature).
+    Hard-fails if no kwargs match (meaning we guessed wrong or signature is unexpected).
+    """
+    sig = inspect.signature(fn)
+    accepted = set(sig.parameters.keys())
+
+    filtered = {k: v for k, v in kwargs.items() if k in accepted}
+    if not filtered:
+        raise RuntimeError(
+            f"Callable {getattr(fn, '__name__', repr(fn))} has unexpected signature: {sig}. "
+            f"Provided keys: {sorted(kwargs.keys())}"
+        )
+    return fn(**filtered)
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    ap = argparse.ArgumentParser(prog="aletheia_forensis.run_library")
+    ap.add_argument("--root", required=True, help="Root directory of the library to analyze (read-only).")
+    ap.add_argument("--evidence-store", default="evidence_store", help="Evidence store dir (default: ./evidence_store).")
+    ap.add_argument("--work-dir", default="work", help="Work dir for run outputs (default: ./work).")
+    ap.add_argument("--policy-json", default=None, help="Optional path to policy snapshot JSON.")
+    ap.add_argument(
+        "--tool",
+        action="append",
+        default=[],
+        help="Tool entry: name,version,binary_hash[,config_hash]. Repeatable.",
+    )
+    args = ap.parse_args(argv)
+
+    lib_root = Path(args.root).resolve()
+    if not lib_root.exists() or not lib_root.is_dir():
+        raise SystemExit(f"--root must be an existing directory: {lib_root}")
+
+    evidence_store = Path(args.evidence_store).resolve()
+    work_dir = Path(args.work_dir).resolve()
+
+    # 1) Policy snapshot
+    if args.policy_json:
+        policy_obj = json.loads(Path(args.policy_json).read_text(encoding="utf-8"))
+    else:
+        policy_obj = _default_policy_stub()
+
+    policy_schema_version = policy_obj.get("schema_version", "PolicySnapshotSchema:1")
+
+    policy_snapshot_id = persist_policy_snapshot(
+        root_config_dir=Path("config"),
+        schema_version=policy_schema_version,
+        policy_obj=policy_obj,
+    )
+
+    # 2) Toolchain manifest
+    tools: List[Dict[str, Any]] = []
+    for item in args.tool:
+        parts = [p.strip() for p in item.split(",")]
+        if len(parts) not in (3, 4):
+            raise SystemExit("--tool must be: name,version,binary_hash[,config_hash]")
+        t: Dict[str, Any] = {"name": parts[0], "version_string": parts[1], "binary_hash": parts[2]}
+        t["config_hash"] = parts[3] if len(parts) == 4 else None
+        tools.append(t)
+
+    if not tools:
+        # Placeholder entry; replace with real hashes when you wire tool hashing.
+        tools = [
+            {
+                "name": "ffprobe",
+                "version_string": "unknown",
+                "binary_hash": "blake3:" + ("0" * 64),
+                "config_hash": None,
+            }
+        ]
+
+    toolchain_manifest = build_toolchain_manifest(policy_snapshot_id=policy_snapshot_id, tools=tools)
+    toolchain_manifest_path = persist_toolchain_manifest(
+        root_evidence_dir=evidence_store,
+        toolchain_manifest=toolchain_manifest,
+    )
+    toolchain_manifest_id = toolchain_manifest["toolchain_manifest_id"]
+
+    # 3) Enumerate files
+    files = _list_video_files(lib_root)
+    if not files:
+        raise SystemExit(f"No video files found under: {lib_root}")
+
+    # 4) Evidence snapshot files list (authoritative file_id == file_hash)
+    file_entries: List[Tuple[str, int]] = []
+    for p in files:
+        fid, size = compute_file_id(p)
+        file_entries.append((fid, size))
+
+    # 5) Evidence snapshot
+    evidence_snapshot = persist_evidence_snapshot(
+        root_evidence_dir=evidence_store,
+        policy_snapshot_id=policy_snapshot_id,
+        extractors=[],
+        files=file_entries,
+    )
+    evidence_snapshot_id = evidence_snapshot["evidence_snapshot_id"]
+
+    # 6) Evidence objects
+    evidence_object_builder = _resolve_evidence_object_builder()
+    evidence_object_ids: List[str] = []
+
+    for p in files:
+        eo = _call_with_supported_kwargs(
+            evidence_object_builder,
+            path=p,
+            file_path=p,
+            policy_snapshot_id=policy_snapshot_id,
+            evidence_snapshot_id=evidence_snapshot_id,
+            toolchain_manifest_id=toolchain_manifest_id,
+        )
+
+        persist_evidence_object_immutable(
+            root_evidence_dir=evidence_store,
+            evidence_object=eo,
+        )
+
+        # Try common attribute / dict shapes
+        eo_id = getattr(eo, "evidence_object_id", None)
+        if eo_id is None and isinstance(eo, dict):
+            eo_id = eo.get("evidence_object_id")
+
+        if not isinstance(eo_id, str):
+            raise RuntimeError(
+                "Could not determine evidence_object_id from built EvidenceObject. "
+                f"type={type(eo)} keys={(list(eo.keys()) if isinstance(eo, dict) else 'n/a')}"
+            )
+
+        evidence_object_ids.append(eo_id)
+
+    # 7) Quality runner
+    quality_runner = _resolve_quality_runner()
+    quality_paths = _call_with_supported_kwargs(
+        quality_runner,
+        root_evidence_dir=evidence_store,
+        policy_snapshot_id=policy_snapshot_id,
+        evidence_snapshot_id=evidence_snapshot_id,
+        toolchain_manifest_id=toolchain_manifest_id,
+    )
+
+    # 8) Duplicate clustering
+    duplicate_objs = [
+        build_duplicate_object(
+            policy_snapshot_id=policy_snapshot_id,
+            evidence_snapshot_id=evidence_snapshot_id,
+            toolchain_manifest_id=toolchain_manifest_id,
+            evidence_object_id=eo_id,
+        )
+        for eo_id in evidence_object_ids
+    ]
+
+    clusters = build_duplicate_clusters(
+        policy_snapshot_id=policy_snapshot_id,
+        evidence_snapshot_id=evidence_snapshot_id,
+        toolchain_manifest_id=toolchain_manifest_id,
+        duplicates=duplicate_objs,
+    )
+    duplicate_cluster_ids = [c["duplicate_cluster_id"] for c in clusters]
+
+    # 9) Run index output
+    run_core = {
+        "policy_snapshot_id": policy_snapshot_id,
+        "toolchain_manifest_id": toolchain_manifest_id,
+        "evidence_snapshot_id": evidence_snapshot_id,
+        "library_root": str(lib_root),
+        "file_count": len(files),
+    }
+    run_id = _make_run_id(run_core)
+
+    run_dir = work_dir / "runs" / run_id
+    run_dir.mkdir(parents=True, exist_ok=True)
+
+    run_index = {
+        "schema_version": "RunIndexSchema:1",
+        "run_id": run_id,
+        "created_utc": _utc_now_iso(),
+        "run_core": run_core,
+        "toolchain_manifest_path": str(toolchain_manifest_path),
+        "evidence_object_ids": evidence_object_ids,
+        "quality_object_paths": [str(p) for p in (quality_paths or [])],
+        "duplicate_cluster_ids": duplicate_cluster_ids,
+    }
+    (run_dir / "run_index.json").write_bytes(canonical_json_bytes(run_index))
+
+    print("RUN_OK")
+    print(f"run_id: {run_id}")
+    print(f"run_dir: {run_dir}")
+    print(f"policy_snapshot_id: {policy_snapshot_id}")
+    print(f"toolchain_manifest_id: {toolchain_manifest_id}")
+    print(f"evidence_snapshot_id: {evidence_snapshot_id}")
+    print(f"files: {len(files)}")
+    print(f"evidence_objects: {len(evidence_object_ids)}")
+    print(f"quality_objects: {len(quality_paths or [])}")
+    print(f"duplicate_clusters: {len(duplicate_cluster_ids)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

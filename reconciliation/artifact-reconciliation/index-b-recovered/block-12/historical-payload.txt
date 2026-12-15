@@ -1,0 +1,2 @@
+rg -n "canonical_json_bytes|blake3_id_from_obj" src/aletheia_forensis | head -n 50
+rg -n "schema_version.*Schema:1|SCHEMA_VERSION" src/aletheia_forensis | head -n 50

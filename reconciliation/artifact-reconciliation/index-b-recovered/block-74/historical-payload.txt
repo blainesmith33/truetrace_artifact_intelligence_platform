@@ -1,0 +1,5 @@
+policy_snapshot_id = persist_policy_snapshot(
+    root_config_dir=Path("config"),
+    schema_version=policy_obj.get("schema_version", "PolicySnapshotSchema:1"),
+    policy_obj=policy_obj,
+)

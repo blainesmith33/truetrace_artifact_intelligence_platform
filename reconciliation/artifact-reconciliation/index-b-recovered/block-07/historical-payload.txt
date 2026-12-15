@@ -1,0 +1,2 @@
+rg -n "toolchain_manifest" src/aletheia_forensis | head -n 50
+find src/aletheia_forensis -maxdepth 2 -type d -iname "toolchain*" -print

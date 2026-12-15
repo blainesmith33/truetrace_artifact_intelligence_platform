@@ -1,0 +1,25 @@
+mkdir -p work/bin
+
+cat > work/bin/run_both.sh <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+
+PY="${PYTHON:-.venv/bin/python}"
+MOD="aletheia_forensis.run_library"
+
+ROOT_BASE="/run/media/deck/20 TB"
+MOVIES="${ROOT_BASE}/Movies"
+TV="${ROOT_BASE}/TV Shows"
+
+echo "== Aletheia Forensis: Movies run =="
+PYTHONPATH=src "$PY" -m "$MOD" --root "$MOVIES"
+
+echo
+echo "== Aletheia Forensis: TV Shows run =="
+PYTHONPATH=src "$PY" -m "$MOD" --root "$TV"
+
+echo
+echo "DONE"
+EOF
+
+chmod +x work/bin/run_both.sh

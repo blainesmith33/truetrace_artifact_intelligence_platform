@@ -1,0 +1,14 @@
+{
+  "schema_version": "NamingTemplateSchema:1",
+  "components": [
+    { "field": "title" },
+    { "literal": " (" },
+    { "field": "year" },
+    { "literal": ")" },
+    { "optional": [
+        { "literal": " [" },
+        { "field": "pq_level" },
+        { "literal": "]" }
+    ]}
+  ]
+}

@@ -1,0 +1,2 @@
+ls -la
+find . -maxdepth 2 -type f -iname "setup.py" -o -iname "setup.cfg" -o -iname "pyproject.toml"

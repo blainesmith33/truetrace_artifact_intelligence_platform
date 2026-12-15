@@ -1,0 +1,2 @@
+eo = EvidenceObject.from_file(...)
+persist_evidence_object_immutable(...)

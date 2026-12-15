@@ -1,0 +1,1 @@
+rg -n "idempotent|write-once|collision|determinism mismatch" src/aletheia_forensis | head -n 80
