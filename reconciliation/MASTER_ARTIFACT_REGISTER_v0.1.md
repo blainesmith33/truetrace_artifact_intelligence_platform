@@ -166,3 +166,14 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - Confirmed implementation changes: toolchain_manifest_id propagation across ArchiveEntry, UnresolvedItemEntry, presentation rows, lists, CatalogOutput and NamingProposal; object-level stop-state validation; canonical tuple ordering; ArchiveEntry ID excludes metadata; five schemas and two tests updated.
 - Cross-chat gaps remain: naming.py does not implement all 6a naming hardening rules; 6a and 7a default profile vocabularies differ; runtime JSON Schema validation is not demonstrated; same v1 schema IDs were changed incompatibly; UnresolvedItemEntry allows RESOLVED; ArchiveEntry has no explicit stop_state; NamingProposal lacks complete schema/Safety binding; builder tuples remain input-order dependent; template/profile mismatch is not rejected; manifest ID is not resolved; metadata remains mutable.
 - Detailed record: reconciliation/artifact-reconciliation/7a-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 8a artifact-level recovery (2026-12-14)
+
+- Conversation 8a reviewed through its final handoff, freeze and tree-state discussion; source ID 69754a0c-53b8-8333-b60f-6db5bb1f0f5f.
+- Seven standalone hardening/handoff documents extracted verbatim under reconciliation/artifact-reconciliation/8a-recovered/.
+- Design topics recovered: AdvisoryPacket, RetrievalSet caching, quality containment, raw-log non-authority, schema compatibility, stop-state algebra, evidence snapshot binding, determinism envelope, authoritative/descriptive separation, Subsystem 5 supremacy, leakage matrix, packet structural invariants, F1–F10 taxonomy, inertness proof hooks, interface allow-list and external audit mapping.
+- No advisory source code, schemas, validators, RetrievalSet cache, memory store, LoRA pipeline, tests, CI or runtime hooks were created in 8a.
+- The user-supplied tree remained 51 directories / 328 files; no advisory module/schema/validator/store existed.
+- The final 8b handoff labels a short project summary “Charter verbatim” but omits the complete Charter; it also condenses the six hardening artifacts. The full transcript and extracted artifacts are required for implementation.
+- Material unresolved design issues are documented in 8a-ARTIFACT-RECONCILIATION.md.
