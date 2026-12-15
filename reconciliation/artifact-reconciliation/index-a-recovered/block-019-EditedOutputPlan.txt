@@ -1,0 +1,23 @@
+EditedOutputPlan {
+  schema_version
+  plan_id
+
+  source_file_hash
+  identity_id
+
+  proposed_operations[] {
+    operation_type              // cut | mute | blur
+    start_ms
+    end_ms
+    method                      // ffmpeg, filter graph, etc.
+  }
+
+  output_description
+  reversibility_statement
+
+  supporting_edit_timeline_id
+  supporting_evidence_ids[]
+
+  policy_snapshot_id
+  created_utc
+}

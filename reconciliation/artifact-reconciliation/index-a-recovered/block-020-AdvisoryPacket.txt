@@ -1,0 +1,32 @@
+AdvisoryPacket {
+  schema_version              // "AdvisoryPacket/1.0"
+  advisory_id                 // hash of canonical serialization
+
+  advisory_scope              // identity | quality | dedupe | archive | filtering | general
+
+  question_context            // what the human/system asked
+
+  retrieval_set_id            // cached retrieval snapshot (if any)
+
+  hypotheses[] {
+    hypothesis_text
+    confidence_estimate        // 0.0 – 1.0 (advisory only)
+    supporting_sources[] {
+      source_id
+      excerpt_hash
+      citation
+    }
+    conflicts_with_authoritative // true | false
+  }
+
+  suggested_next_evidence[] {
+    description
+    rationale
+    target_subsystem           // usually Subsystem 1
+  }
+
+  non_authoritative_disclaimer // REQUIRED, explicit
+
+  policy_snapshot_id
+  created_utc
+}

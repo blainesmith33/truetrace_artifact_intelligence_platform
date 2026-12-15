@@ -1,0 +1,35 @@
+PROJECT: Aletheia Forensis
+
+SUBSYSTEM: Subsystem 4 — Duplicate & Mislabel Detection
+CHAT: Subsystem 4b — Implementation
+
+PHASE:
+- DESIGN COMPLETE AND LOCKED
+- THIS CHAT IS FOR IMPLEMENTATION ONLY
+
+AUTHORITATIVE REFERENCES:
+1. Project Charter (verbatim)
+2. Global Governance Addenda (Steps 1–8, LOCKED)
+3. Toolchain Manifest (LOCKED)
+4. Subsystem 4 Design Spec (final state of Subsystem 4 design chat)
+
+SCOPE OF THIS CHAT:
+- Implement duplicate tier classification logic
+- Implement mislabel detection (descriptive only)
+- Implement DuplicateObject creation and validation
+- Implement dry-run correction plan generation
+- Integrate with Safety & Approval subsystem
+
+OUT OF SCOPE:
+- Identity resolution
+- Quality assessment or ranking
+- Filesystem mutation
+- Approval execution
+- Advisory-driven decisions
+
+RULE:
+If implementation reveals a design defect, ambiguity, or missing requirement:
+- STOP implementation immediately
+- Return to the Subsystem 4 design chat
+- Apply an explicit design amendment
+- Only then resume work here

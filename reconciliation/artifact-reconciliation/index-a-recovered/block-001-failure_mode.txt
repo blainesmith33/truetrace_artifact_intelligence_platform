@@ -1,0 +1,5 @@
+failure_mode {
+  code        // e.g. STREAM_UNREADABLE, HASH_MISMATCH, TIMEBASE_UNCERTAIN
+  severity    // INFO | DEGRADED | FATAL
+  description
+}

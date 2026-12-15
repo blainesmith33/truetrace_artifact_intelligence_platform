@@ -1,0 +1,30 @@
+PROJECT: Aletheia Forensis
+
+SUBSYSTEM: Evidence & Fingerprinting Engine
+CHAT: Subsystem 1b — Implementation
+
+PHASE:
+- Design is COMPLETE and LOCKED
+- This chat is for IMPLEMENTATION ONLY
+
+AUTHORITATIVE REFERENCES:
+1. Project Charter (verbatim)
+2. Global Governance Addenda (Steps 1–8, locked)
+3. Subsystem 1 Design Spec (final state of Subsystem 1 chat)
+
+SCOPE OF THIS CHAT:
+- Code implementation only
+- No design changes
+- No new concepts
+- No governance discussion
+- No speculative refactoring
+
+OUT OF SCOPE:
+- Altering evidence definitions
+- Revisiting authority rules
+- Introducing new evidence types
+- Changing stop-state semantics
+
+RULE:
+If implementation reveals a design defect, STOP and return to the original
+Subsystem 1 design chat to amend the spec explicitly before proceeding.

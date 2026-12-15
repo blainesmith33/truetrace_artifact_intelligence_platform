@@ -1,0 +1,17 @@
+CutDescriptor {
+  cut_descriptor_id           // stable hash
+
+  base_release                // theatrical_release | home_video | broadcast
+
+  modification_type           // theatrical | extended | director_cut | censored | tv_cut | restored | alternate_edit | fan_edit
+
+  authority_level              // studio | broadcaster | third_party | unknown
+
+  delta_runtime_ms             // signed integer (relative to base)
+
+  delta_segments[] {           // optional
+    start_ms
+    end_ms
+    description
+  }
+}

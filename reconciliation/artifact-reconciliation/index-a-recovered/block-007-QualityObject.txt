@@ -1,0 +1,28 @@
+QualityObject {
+  schema_version              // "QualityObject/1.0"
+  quality_id                  // hash of canonical serialization
+
+  identity_id                 // IdentityObject.identity_id
+  file_reference              // source file hash
+
+  playback_quality {
+    pq_value                  // ENUM: HIGH | MEDIUM | LOW | UNKNOWN
+    pq_basis                  // rule-based explanation
+  }
+
+  evidence_completeness {
+    ec_score                  // 0.0 – 1.0
+    ec_penalties[] {
+      reason
+      penalty_value
+      evidence_ids[]
+    }
+  }
+
+  supporting_evidence_ids[]   // EvidenceObject IDs
+
+  comparison_notes            // optional, structured
+
+  policy_snapshot_id
+  created_utc
+}

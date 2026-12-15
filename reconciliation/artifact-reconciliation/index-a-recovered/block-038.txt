@@ -1,0 +1,33 @@
+PROJECT: Aletheia Forensis
+
+SUBSYSTEM: Subsystem 3 — Quality Assessment (PQ / EC)
+CHAT: Subsystem 3b — Implementation
+
+PHASE:
+- DESIGN COMPLETE AND LOCKED
+- THIS CHAT IS FOR IMPLEMENTATION ONLY
+
+AUTHORITATIVE REFERENCES:
+1. Project Charter (verbatim)
+2. Global Governance Addenda (Steps 1–8, LOCKED)
+3. Toolchain Manifest (LOCKED)
+4. Subsystem 3 Design Spec (final state of Subsystem 3 design chat)
+
+SCOPE OF THIS CHAT:
+- Implement Quality Assessment logic as specified
+- Implement PQ and EC calculation
+- Implement deterministic comparison outcomes
+- Implement QualityObject persistence and validation
+
+OUT OF SCOPE:
+- Changing quality definitions
+- Introducing new quality signals
+- Modifying PQ / EC semantics
+- Using advisory or metadata-driven signals
+
+RULE:
+If implementation reveals a design defect, ambiguity, or missing requirement:
+- STOP implementation immediately
+- Return to the Subsystem 3 design chat
+- Apply an explicit design amendment
+- Only then resume work here

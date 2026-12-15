@@ -1,0 +1,48 @@
+EvidenceObject {
+  schema_version            // fixed: "EvidenceObject/1.0"
+
+  evidence_id               // stable content hash of canonical serialization
+
+  authority_tier            // ENUM: A | B
+
+  evidence_type             // ENUM (see below)
+
+  claim_type                // canonical claim asserted (runtime_ms, framecount, etc.)
+
+  mutual_exclusion_group    // string identifier for conflict detection
+
+  source_file_identity {
+    file_hash               // cryptographic hash of full file (e.g., BLAKE3)
+    file_size_bytes
+  }
+
+  extractor {
+    name
+    version
+    binary_hash
+    config_hash
+    determinism_claim       // ENUM: deterministic | platform_sensitive | heuristic
+  }
+
+  raw_signal {
+    raw_signal_hash         // hash of unparsed extractor output
+    raw_signal_locator      // pointer/path if retained
+  }
+
+  parsed_assertion {
+    value                   // typed value (number, string, struct)
+    units                   // if applicable
+    uncertainty             // numeric or bounded (e.g., ± ms)
+  }
+
+  confidence {
+    score                   // 0.0 – 1.0
+    basis                   // rule-based explanation
+  }
+
+  failure_modes[]           // structured, empty if none
+
+  created_utc               // ISO 8601
+
+  policy_snapshot_id        // hash of PolicySnapshot used at extraction time
+}

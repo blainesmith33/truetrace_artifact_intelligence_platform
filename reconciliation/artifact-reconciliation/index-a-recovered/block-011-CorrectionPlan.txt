@@ -1,0 +1,23 @@
+CorrectionPlan {
+  schema_version             // "CorrectionPlan/1.0"
+  plan_id                    // hash of canonical serialization
+
+  plan_type                  // rename | consolidate | mark_redundant | future
+
+  description                // human-readable summary
+
+  proposed_operations[] {
+    operation_type           // rename | move | tag | future
+    target
+    before
+    after
+  }
+
+  supporting_object_ids[]    // IdentityObject, DuplicateObject, QualityObject
+  supporting_evidence_ids[]  // EvidenceObject IDs
+
+  reversibility_statement    // explicit, required
+
+  policy_snapshot_id
+  created_utc
+}

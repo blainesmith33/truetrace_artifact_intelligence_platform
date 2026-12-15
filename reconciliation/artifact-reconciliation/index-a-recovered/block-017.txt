@@ -1,0 +1,3 @@
+ArchiveEntry → Identity → Evidence
+ArchiveEntry → Quality → Evidence
+ArchiveEntry → Dedupe → Evidence

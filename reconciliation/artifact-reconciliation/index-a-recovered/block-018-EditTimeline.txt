@@ -1,0 +1,22 @@
+EditTimeline {
+  schema_version              // "EditTimeline/1.0"
+  edit_timeline_id            // hash of canonical serialization
+
+  identity_id
+  file_hash
+
+  events[] {
+    start_ms
+    end_ms
+    action                     // skip | mute | blur
+    reason
+    confidence                 // 0.0 – 1.0
+    source                      // manual | advisory | hybrid
+    supporting_evidence_ids[]
+  }
+
+  profile_label                // e.g., "Family-Safe", "No Gore"
+
+  policy_snapshot_id
+  created_utc
+}

@@ -1,0 +1,1 @@
+(file_hash, extractor_binary_hash, config_hash, policy_snapshot_id)

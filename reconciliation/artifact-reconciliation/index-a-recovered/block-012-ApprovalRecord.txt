@@ -1,0 +1,14 @@
+ApprovalRecord {
+  schema_version
+  approval_id
+
+  plan_id
+  plan_hash
+
+  evidence_snapshot_ids[]    // exact EvidenceObject IDs at approval time
+  policy_snapshot_id
+
+  approver_identifier        // human-provided label
+  approval_phrase            // explicit confirmation text
+  approval_timestamp_utc
+}

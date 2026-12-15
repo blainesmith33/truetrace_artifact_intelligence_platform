@@ -1,0 +1,33 @@
+ArchiveEntry {
+  schema_version              // "ArchiveEntry/1.0"
+  archive_entry_id            // hash of canonical serialization
+
+  identity_id                 // IdentityObject.identity_id
+  canonical_identity {
+    title
+    release_year
+    cut_descriptor_id
+  }
+
+  canonical_files[] {
+    file_hash
+    quality_id (if applicable)
+    role                        // canonical | alternate | redundant
+  }
+
+  quality_summary {
+    pq_value
+    ec_score
+    comparison_notes
+  }
+
+  traceability {
+    identity_object_id
+    quality_object_ids[]
+    duplicate_object_ids[]
+    supporting_evidence_ids[]
+  }
+
+  policy_snapshot_id
+  created_utc
+}

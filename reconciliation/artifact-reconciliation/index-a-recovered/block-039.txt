@@ -1,0 +1,51 @@
+SUBSYSTEM STATUS UPDATE (LOCKED)
+
+PROJECT: Aletheia Forensis
+SUBSYSTEM: Subsystem 3 — Quality Assessment (Playback Quality / Evidence Completeness)
+CHAT ROLE: DESIGN / SPECIFICATION
+
+PHASE STATUS:
+- DESIGN COMPLETE
+- CONCEPTUAL SCOPE LOCKED
+- GOVERNANCE APPLIED
+
+DESIGN CONFIRMATIONS:
+- Quality assessment is strictly downstream of identity resolution
+- Quality is objective, explainable, and evidence-based
+- Playback Quality (PQ) is monotonic and never downgraded
+- Evidence Completeness (EC) is penalty-based and may change as evidence changes
+- Visual quality dominates audio quality; metadata is non-authoritative
+- Advisory outputs do NOT influence PQ or EC
+- Deterministic comparison rules are defined, including:
+  - Higher PQ wins
+  - EC breaks ties
+  - INDISTINGUISHABLE is a valid outcome
+- QualityObject schema and invariants are defined
+- Stop-state algebra is enforced where applicable
+- Evidence snapshot binding enforced (no raw logs as authority)
+- Schema compatibility rules enforced
+- Determinism envelope acknowledged
+- Toolchain Manifest requirement acknowledged
+- No open conceptual questions remain for this subsystem
+
+AUTHORITATIVE REFERENCES:
+- Project Charter (AUTHORITATIVE – DO NOT MODIFY)
+- Global Governance Addenda (Steps 1–8, LOCKED)
+- Toolchain Manifest (LOCKED)
+- Subsystem 3 design decisions contained in this chat
+
+RULES GOING FORWARD:
+- This chat is FROZEN for reference only
+- NO implementation work will occur here
+- NO design changes are permitted in this chat
+
+NEXT PHASE:
+- All implementation work will occur in a new chat:
+  “Subsystem 3b — Quality Assessment (PQ / EC) (Implementation)”
+
+ESCALATION RULE:
+If implementation reveals a design defect, ambiguity, or missing requirement:
+- STOP implementation
+- Return to this chat
+- Apply an explicit design amendment
+- Only then resume implementation in Chat 3b
