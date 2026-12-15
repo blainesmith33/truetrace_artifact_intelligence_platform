@@ -1,0 +1,9 @@
+{
+  "inputs": [
+    {
+      "artifact_id": "quality_snapshot_xxx",
+      "schema_id": "...",
+      "authoritative": true
+    }
+  ]
+}

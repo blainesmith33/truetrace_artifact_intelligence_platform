@@ -1,0 +1,15 @@
+src/aletheia_forensis/operator/
+├── __init__.py
+├── ids.py
+├── object.py
+├── build.py
+├── validate.py
+├── runner.py
+├── schemas/
+│   ├── DoctorReportSchema_1.json
+│   └── OperatorRunSchema_1.json
+└── tests/
+    ├── test_doctor_report_schema.py
+    ├── test_doctor_report_binding.py
+    ├── test_doctor_report_determinism.py
+    └── test_operator_inertness.py

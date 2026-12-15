@@ -1,0 +1,8 @@
+{
+  "determinism": {
+    "file_hashes": [...],
+    "schema_versions": [...],
+    "model_hash": null,
+    "advisory_retrieval_set_id": null
+  }
+}

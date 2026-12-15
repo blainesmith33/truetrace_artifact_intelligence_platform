@@ -1,0 +1,11 @@
+{
+  "findings": [
+    {
+      "finding_code": "DUPLICATE_CLUSTER_ACTIONABLE",
+      "severity": "ACTIONABLE",
+      "stop_state": "RESOLVED",
+      "authoritative_refs": ["dup_cluster_xxx"],
+      "recommended_action": "EMIT_CORRECTION_PLAN"
+    }
+  ]
+}

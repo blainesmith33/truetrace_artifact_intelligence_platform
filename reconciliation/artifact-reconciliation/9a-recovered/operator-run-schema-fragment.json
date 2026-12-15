@@ -1,0 +1,15 @@
+{
+  "schema_id": "https://aletheia-forensis/schemas/operator/OperatorRunSchema_1.json",
+  "schema_version": 1,
+  "operator_run_id": "oprun_xxx",
+
+  "evidence_snapshot_id": "evsnap_xxx",
+  "policy_snapshot_id": "polsnap_xxx",
+  "toolchain_manifest_id": "toolchain_xxx",
+
+  "doctor_reports": ["dr_xxx"],
+  "correction_plans": ["cp_xxx"],
+
+  "determinism": { ... },
+  "created_at": "..."
+}

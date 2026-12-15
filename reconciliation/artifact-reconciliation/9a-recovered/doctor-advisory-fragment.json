@@ -1,0 +1,8 @@
+{
+  "advisory_refs": [
+    {
+      "advisory_packet_id": "adv_xxx",
+      "used_for": "explanation_only"
+    }
+  ]
+}
