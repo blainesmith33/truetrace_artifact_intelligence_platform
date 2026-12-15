@@ -51,3 +51,8 @@ Source: `TrueTrace/5d. Safety, Dry-Run & Human Approval System_697f02cc-def0-832
 | rejection-v3.py | 7430 |
 | evaluator-v6.py | 7695 |
 | HANDOFF-5e.md | 8026 |
+
+
+## 5d understanding-first recovery — 2026-12-15
+
+Four historical archives preserved under `recovered_artifacts/697f02cc-def0-832d-9fb8-83cbdcda159d/`: incoming charter/evaluator contract, source tree and safety subtree, user source contract evidence, final status and 5e handoff. Evaluator is intended to select dry-run/approval request, stop or rejection from authoritative upstream inputs, never execute or mutate. Actual recovered final evaluator handles IDs-only plans and snapshot identifier consistency, returns UNKNOWN_PENDING for valid plans with no approval request, and does not resolve actions. Historical test failures and schema alignment gaps explicitly delegated to 5e. Earlier 32 payloads preserved; no green baseline or runtime certification. Next: 5e — Safety Evaluator Alignment & Test Repair.
