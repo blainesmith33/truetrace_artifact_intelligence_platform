@@ -1,0 +1,35 @@
+{
+  "$id": "CatalogOutputSchema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evidence_snapshot_id",
+    "policy_snapshot_id",
+    "archive",
+    "unresolved"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "CatalogOutputSchema:1"
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "archive": {
+      "$ref": "ArchiveListSchema:1"
+    },
+    "unresolved": {
+      "$ref": "UnresolvedListSchema:1"
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  }
+}
