@@ -1,0 +1,2 @@
+def _fake_id(ch: str) -> str:
+    return "blake3:" + (ch * 64)[:64

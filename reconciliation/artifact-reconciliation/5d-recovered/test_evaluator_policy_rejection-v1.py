@@ -1,0 +1,26 @@
+from __future__ import annotations
+
+from aletheia_forensis.safety.evaluator import evaluate_safety
+from aletheia_forensis.safety.evaluator_types import SafetyEvaluatorInputs
+
+
+def _fake_id(ch: str) -> str:
+    return "blake3:" + (ch * 64)[:64
+
+
+def test_placeholder_policy_rejection_is_not_triggered_by_default():
+    plan = {
+        "schema_version": "SafetyPlanSchema:1",
+        "policy_snapshot_id": _fake_id("p"),
+        "evidence_snapshot_id": _fake_id("e"),
+        "actions": [{"kind": "NOOP"}],
+    }
+    inputs = SafetyEvaluatorInputs(
+        policy_snapshot_id=_fake_id("p"),
+        evidence_snapshot_id=_fake_id("e"),
+        toolchain_manifest_id=None,
+        plan=plan,
+        upstream_artifacts=None,
+    )
+    res = evaluate_safety(inputs)
+    assert res.kind == "DRY_RUN"
