@@ -122,3 +122,14 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - No standalone JSON Schemas, concrete default profile definitions, renderer/sanitizer implementation or executable tests were demonstrated in the reviewed 6a transcript.
 - Five material reconciliation findings were recorded: stop-state enum drift; evidence-reference evolution; quality-outcome/catalog eligibility; ambiguity in the reused 6b handoff label; and naming-profile/template integration with Subsystems 4 and 5.
 - Full raw JSON message/branch reconciliation and payload-level hashing remain outstanding.
+
+
+## Subsystem 6b artifact-level recovery (2026-12-14)
+
+- Conversation 6b reviewed at active-branch Markdown level; source identity: 697f158e-8764-8328-816a-92e56734f455.
+- Nineteen numbered full-file implementation payloads extracted verbatim and preserved under reconciliation/artifact-reconciliation/6b-recovered/initial/.
+- Seven complete corrective/revision payloads plus one corrected complete object payload preserved separately under 6b-recovered/revisions/.
+- The user supplied the final working-tree snapshot (46 directories, 279 files) and reported the archive-local test command passing 19 tests.
+- No full repository test run, run_library integration test, or Safety-to-filesystem approval execution was shown.
+- Material gaps against 6a remain: archive object contracts are narrower than specified; NamingProposal lacks full file/action/justification/approval binding; runtime archive schema validation is not implemented in the final recorded code path; stop-state enforcement is not demonstrated; traceability and determinism-envelope fields are incomplete; canonical one-entry-per-identity invariants are not enforced.
+- Detailed record: reconciliation/artifact-reconciliation/6b-ARTIFACT-RECONCILIATION.md.
