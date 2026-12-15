@@ -35,3 +35,8 @@ No application source or tests exist in the current TrueTrace repository. These 
 - Recover missing full test files and resolve API/version lineage.
 - Reconcile physical occurrence identity with content identity and identity scope.
 - Reproduce tests in original source environment.
+
+
+## 4b governance-first recovery checkpoint — 2026-12-15
+
+54/54 visible messages matched Markdown; 88/88 fenced bodies matched raw by containment. Twenty existing candidates located, individual equivalence not certified (batch tool limit). Fifteen additional archival files: twelve user messages in evidence archive, three governing handoffs/specifications, ten source/test files and payload provenance index. Historical discrepancies retained. No implementation, canonical selection or runtime testing. Bounded governance-first continuation complete; next 4c.
