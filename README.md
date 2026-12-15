@@ -264,3 +264,8 @@ The current repository still contains no original application source or test sui
 ## Raw artifact extraction checkpoint (2026-12-14)
 
 All 48 raw JSON conversation exports have been structurally parsed, and 3,342 visible fenced payloads have been extracted with source message provenance under `reconciliation/payload-extraction/`. The original exports remain unchanged. Extracted payloads are candidates, not automatically complete files or current implementation. A limited credential-pattern scan found no matches in these fenced payload bodies; non-fenced text and attachments still require review. See `reconciliation/payload-extraction/INDEX_v0.1.md`.
+
+
+## Artifact-level recovery checkpoint (2026-12-14)
+
+The first dependency slice, Subsystem 1 (conversations 1a–1c), has been reconciled at artifact level. Twenty-three standalone historical source, schema, test and handoff candidates were reconstructed with provenance. Version conflicts are documented, including PolicySnapshot persistence revisions, EvidenceObject schema and package-layout variants, schema locations, hash helper names and BLAKE3 identifier formatting. These files are preserved as historical candidates and are not represented as current implementation. See `reconciliation/artifact-reconciliation/`.
