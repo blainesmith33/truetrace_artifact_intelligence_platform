@@ -1,0 +1,10 @@
+flowchart TD
+    A["Read-only library scan"] --> B["Evidence fingerprinting"]
+    B --> C["Movie and cut identity"]
+    C --> D["Objective quality assessment"]
+    D --> E["Duplicate and mislabel analysis"]
+    E --> F{"Evidence sufficient?"}
+    F -->|No| G["Explicit stop or unresolved item"]
+    F -->|Yes| H["Dry-run correction and archive plan"]
+    H --> I["Human review and approval"]
+    I --> J["Approved reversible action"]
