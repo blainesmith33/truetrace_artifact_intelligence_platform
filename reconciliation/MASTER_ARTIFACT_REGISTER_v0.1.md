@@ -133,3 +133,15 @@ Subsystem 4 findings include separate DuplicateObject, MislabelObject, Duplicate
 - No full repository test run, run_library integration test, or Safety-to-filesystem approval execution was shown.
 - Material gaps against 6a remain: archive object contracts are narrower than specified; NamingProposal lacks full file/action/justification/approval binding; runtime archive schema validation is not implemented in the final recorded code path; stop-state enforcement is not demonstrated; traceability and determinism-envelope fields are incomplete; canonical one-entry-per-identity invariants are not enforced.
 - Detailed record: reconciliation/artifact-reconciliation/6b-ARTIFACT-RECONCILIATION.md.
+
+
+## Subsystem 6c artifact-level recovery (2026-12-14)
+
+- Conversation 6c reviewed at active-branch Markdown level; source ID 697f28c0-4568-832f-bffc-f7abc0feb5fc.
+- Full Core v1.0 Project Charter copied verbatim from the opening user message into reconciliation/authoritative/ALETHEIA_FORENSIS_PROJECT_CHARTER_CORE_V1.0_VERBATIM.md.
+- The final 6c specification/handoff block was preserved exactly as issued in reconciliation/artifact-reconciliation/6c-SUBSYSTEM-6-SPEC-AS-ISSUED.md.
+- A separate 6c reconciliation record was created at reconciliation/artifact-reconciliation/6c-ARTIFACT-RECONCILIATION.md.
+- Conversation includes 7 initial hardening suggestions, Steps 8–30, 10 hostile audit vectors, and 4 meta-adversarial vectors. These are conceptual text, not executable artifacts.
+- No schemas, validators, code, tests or CI were created in 6c.
+- The final 6d handoff is incomplete as issued: the copy/paste spec omits the verbatim Project Charter and is a condensed derivative of the hardening steps.
+- Material unresolved issues include vocabulary/terminal-state mapping, advisory explanation contradictions, the absent closed terminology registry, the unproven “no ambiguity remains” claim, and missing rule-to-schema-validator-test mapping.
