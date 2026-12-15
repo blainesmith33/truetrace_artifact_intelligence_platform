@@ -1,0 +1,30 @@
+IdentityObject {
+  schema_version              // "IdentityObject/1.0"
+  identity_id                 // hash of canonical serialization
+
+  resolved_state              // RESOLVED | UNKNOWN | UNKNOWN_PENDING | CONFLICT | BLOCKED_HUMAN
+
+  identity {
+    title
+    release_year
+    cut_descriptor_id         // reference to CutDescriptor
+  }
+
+  confidence {
+    score                      // 0.0 – 1.0
+    basis                      // rule-based explanation
+  }
+
+  supporting_evidence_ids[]   // EvidenceObject IDs
+
+  rejected_hypotheses[] {
+    identity_candidate
+    rejection_reason
+    evidence_ids[]
+  }
+
+  stop_state                  // mirrors resolved_state (from Step 2 algebra)
+
+  policy_snapshot_id
+  created_utc
+}

@@ -1,0 +1,20 @@
+## 🔒 LOCKED GOVERNANCE ADDENDUM
+
+APPROVAL INVALIDATION ON CHANGE (LOCKED)
+
+Any approval, consent, or authorization is valid ONLY for the exact
+combination of:
+- plan_id and plan_hash
+- evidence_snapshot_id
+- policy_snapshot_id
+
+If ANY of the above changes, the approval is AUTOMATICALLY INVALIDATED.
+
+Invalidation triggers include (non-exhaustive):
+- evidence added, removed, or modified
+- policy snapshot change
+- plan regeneration or edit
+- schema version change affecting the artifact
+
+Approvals MUST NOT carry forward.
+Any attempt to execute or rely on an invalidated approval MUST hard-fail.

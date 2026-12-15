@@ -1,0 +1,19 @@
+SUBSYSTEM STATUS UPDATE (LOCKED)
+
+Subsystem: <Subsystem Name>
+Phase: DESIGN COMPLETE
+
+Design Status:
+- Conceptual design is complete and locked
+- Global governance addenda (Steps 1–8) applied
+- No open questions or unresolved ambiguities
+- This chat is frozen for reference only
+
+Next Phase:
+- All implementation work will occur in a new chat:
+  "<Subsystem X>b — Implementation"
+
+RULE:
+No further design changes are permitted in this chat.
+Any required changes must be made via an explicit design amendment
+before implementation proceeds.

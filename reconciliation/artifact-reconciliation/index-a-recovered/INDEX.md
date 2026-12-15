@@ -1,81 +1,81 @@
-# Project Index A — historical artifact reconciliation
+# Project Index A — Foundational architecture and governance
 
-Source: `TrueTrace/Aletheia Forensis a_ The Reel Forensics Engine – Project Index_69754787-22fc-832d-b396-4abcd6a4e247.md`. 61 matched fenced payloads and 139 speaker turns preserved individually. 200 historical files. Editorial filenames; repeated material intentionally retained to preserve versions and context.
+Source: `TrueTrace/Aletheia Forensis a_ The Reel Forensics Engine – Project Index_69754787-22fc-832d-b396-4abcd6a4e247.md`. 61 matched fences and 139 heading-delimited speaker segments individually preserved. Editorial names; duplicated material intentional. Original export remains authoritative for exact turn boundaries.
 
 ## Findings
-- Original eight-subsystem architecture, universal charter, EvidenceObject and PolicySnapshot contracts, conflict semantics, subsystem design specifications, implementation roadmap, governance patches, closure and continuation templates, project index handoff, session recovery instructions, mission statement and one-page description preserved.
-- Named schema sketches are conceptual contracts, not executable schemas. Compare later subsystem implementations and amendments before choosing canonical versions.
-- Early stop-state algebra includes PENDING; later global governance uses UNKNOWN and UNKNOWN_PENDING and excludes aliases. Preserve both historical versions rather than silently normalize.
-- Early subsystem numbering differs from later exports: archive/catalog and filtering/editing move relative to termination, naming and operator subsystems. Historical status labels and closure declarations are not evidence of implementation completion.
-- Global amendments include evidence snapshot binding, schema compatibility, approval invalidation, advisory non-authority, determinism, descriptive-data separation and toolchain manifest. Their historical presence does not prove implementation enforcement.
-- Session instability and recovery discussion documents reported continuity issues, not a verified technical root cause.
-- Final project description and mission statement are historical positioning, not independent evidence that all stated capabilities were implemented.
-- All matched fences and speaker turns preserved, including repeated variants and command examples. No commands executed. Raw JSON equivalence and independent runtime conformance not established.
+- Original eight-subsystem scope, charter, forensic traceability spine, cross-subsystem contracts, conflict algebra, policy versioning, cut ontology, human review and advisory boundaries preserved.
+- Early contracts are pseudo-schema sketches, not executable validators. Later subsystem implementations and governance addenda must be reconciled against them; no single merged canonical schema inferred.
+- Governance blocks 22–31 preserve raw-log prohibition, schema strictness, exclusive stop states, immutable evidence binding, approval invalidation on change, advisory non-authority, determinism, authority classes and toolchain manifest. Earlier determinism formulations omit later mandatory manifest binding.
+- ApprovalRecord sketch references plural evidence_snapshot_ids described as exact EvidenceObjects, whereas later governance mandates immutable evidence_snapshot_id and evidence_id references. Resolve distinction rather than silently normalize.
+- Historical numbering assigns archive/catalog to 6 and editing to 7; later exports assign termination to 6, archive to 7 and editing to 11. Preserve chronology, not aliases assumed equivalent.
+- Status locks, implementation handoffs and reusable templates preserved, including claims all eight designs complete. These are historical declarations, not proof of implementation or conformance. Placeholder template fields remain historical text.
+- Session instability/freeze and recovery handoff preserved. Historical one-page description and mission statement describe intended capabilities, not verified operational status.
+- No new executable implementation established by this recovery; no commands executed. Raw JSON equivalence and independent runtime verification remain open.
 
 ## Provenance
 | File | Source opening line |
 |---|---:|
-| block-000-EvidenceObject.txt | 968 |
-| block-001-failure_mode.txt | 1055 |
-| block-002-PolicySnapshot.txt | 1104 |
-| block-003.txt | 1631 |
-| block-004.txt | 1734 |
-| block-005-IdentityObject.txt | 1765 |
-| block-006-CutDescriptor.txt | 1806 |
-| block-007-QualityObject.txt | 2017 |
-| block-008.txt | 2057 |
-| block-009-DuplicateObject.txt | 2277 |
-| block-010-MislabelReport.txt | 2381 |
-| block-011-CorrectionPlan.txt | 2565 |
-| block-012-ApprovalRecord.txt | 2620 |
-| block-013-ArchiveEntry.txt | 2804 |
-| block-014-UnresolvedItemEntry.txt | 2844 |
-| block-015.txt | 2870 |
-| block-016.txt | 2889 |
-| block-017.txt | 2946 |
-| block-018-EditTimeline.txt | 3096 |
-| block-019-EditedOutputPlan.txt | 3144 |
-| block-020-AdvisoryPacket.txt | 3354 |
-| block-021.txt | 5791 |
-| block-022.txt | 5797 |
-| block-023.txt | 5904 |
-| block-024.txt | 5949 |
-| block-025.txt | 6001 |
-| block-026.txt | 6063 |
-| block-027.txt | 6130 |
-| block-028.txt | 6247 |
-| block-029.txt | 6307 |
-| block-030.txt | 6368 |
-| block-031.txt | 6441 |
-| block-032.txt | 6792 |
-| block-033.txt | 6833 |
-| block-034.txt | 6956 |
-| block-035.txt | 7058 |
-| block-036.txt | 7229 |
-| block-037.txt | 7324 |
-| block-038.txt | 7376 |
-| block-039.txt | 7459 |
-| block-040.txt | 7520 |
-| block-041.txt | 7639 |
-| block-042.txt | 7704 |
-| block-043.txt | 7979 |
-| block-044.txt | 8078 |
-| block-045.txt | 8095 |
-| block-046.txt | 8100 |
-| block-047.txt | 8105 |
-| block-048.txt | 8110 |
-| block-049.txt | 8115 |
-| block-050.txt | 8173 |
-| block-051.txt | 8210 |
-| block-052.txt | 8247 |
-| block-053.txt | 8284 |
-| block-054.txt | 8321 |
-| block-055.txt | 8382 |
-| block-056.txt | 8876 |
-| block-057.txt | 8885 |
-| block-058.txt | 8925 |
-| block-059.txt | 9104 |
-| block-060.txt | 9249 |
+| block-00-EvidenceObject.txt | 968 |
+| block-01-failure_mode.txt | 1055 |
+| block-02-PolicySnapshot.txt | 1104 |
+| block-03-historical-payload.txt | 1631 |
+| block-04-historical-payload.txt | 1734 |
+| block-05-IdentityObject.txt | 1765 |
+| block-06-CutDescriptor.txt | 1806 |
+| block-07-QualityObject.txt | 2017 |
+| block-08-historical-payload.txt | 2057 |
+| block-09-DuplicateObject.txt | 2277 |
+| block-10-MislabelReport.txt | 2381 |
+| block-11-CorrectionPlan.txt | 2565 |
+| block-12-ApprovalRecord.txt | 2620 |
+| block-13-ArchiveEntry.txt | 2804 |
+| block-14-UnresolvedItemEntry.txt | 2844 |
+| block-15-historical-payload.txt | 2870 |
+| block-16-historical-payload.txt | 2889 |
+| block-17-historical-payload.txt | 2946 |
+| block-18-EditTimeline.txt | 3096 |
+| block-19-EditedOutputPlan.txt | 3144 |
+| block-20-AdvisoryPacket.txt | 3354 |
+| block-21-historical-payload.txt | 5791 |
+| block-22-historical-payload.txt | 5797 |
+| block-23-historical-payload.txt | 5904 |
+| block-24-historical-payload.txt | 5949 |
+| block-25-historical-payload.txt | 6001 |
+| block-26-historical-payload.txt | 6063 |
+| block-27-historical-payload.txt | 6130 |
+| block-28-historical-payload.txt | 6247 |
+| block-29-historical-payload.txt | 6307 |
+| block-30-historical-payload.txt | 6368 |
+| block-31-historical-payload.txt | 6441 |
+| block-32-historical-payload.txt | 6792 |
+| block-33-historical-payload.txt | 6833 |
+| block-34-historical-payload.txt | 6956 |
+| block-35-historical-payload.txt | 7058 |
+| block-36-historical-payload.txt | 7229 |
+| block-37-historical-payload.txt | 7324 |
+| block-38-historical-payload.txt | 7376 |
+| block-39-historical-payload.txt | 7459 |
+| block-40-historical-payload.txt | 7520 |
+| block-41-historical-payload.txt | 7639 |
+| block-42-historical-payload.txt | 7704 |
+| block-43-historical-payload.txt | 7979 |
+| block-44-historical-payload.txt | 8078 |
+| block-45-historical-payload.txt | 8095 |
+| block-46-historical-payload.txt | 8100 |
+| block-47-historical-payload.txt | 8105 |
+| block-48-historical-payload.txt | 8110 |
+| block-49-historical-payload.txt | 8115 |
+| block-50-historical-payload.txt | 8173 |
+| block-51-historical-payload.txt | 8210 |
+| block-52-historical-payload.txt | 8247 |
+| block-53-historical-payload.txt | 8284 |
+| block-54-historical-payload.txt | 8321 |
+| block-55-historical-payload.txt | 8382 |
+| block-56-historical-payload.txt | 8876 |
+| block-57-historical-payload.txt | 8885 |
+| block-58-historical-payload.txt | 8925 |
+| block-59-historical-payload.txt | 9104 |
+| block-60-historical-payload.txt | 9249 |
 | turns/turn-001-user.md | 10 |
 | turns/turn-002-user.md | 74 |
 | turns/turn-003-assistant.md | 292 |

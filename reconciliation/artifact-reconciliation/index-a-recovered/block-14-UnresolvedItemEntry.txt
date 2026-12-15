@@ -1,0 +1,15 @@
+UnresolvedItemEntry {
+  schema_version
+  unresolved_id
+
+  file_hash
+  original_filename
+
+  stop_state                  // UNKNOWN | UNKNOWN_PENDING | CONFLICT | BLOCKED_HUMAN | HALT_STRUCTURAL
+
+  reason_summary               // human-readable explanation
+  blocking_object_ids[]        // IdentityObject / EvidenceObject IDs
+
+  policy_snapshot_id
+  created_utc
+}

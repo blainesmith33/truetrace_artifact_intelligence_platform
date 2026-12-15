@@ -1,0 +1,26 @@
+PROJECT: Aletheia Forensis
+
+SUBSYSTEM: 9 — <exact subsystem name>
+
+PHASE: IMPLEMENTATION CONTINUATION (RECOVERY)
+
+CONTEXT:
+- Subsystem design is complete and locked.
+- Previous chat (9n) became UI-unstable.
+- We are resuming implementation from disk state only.
+
+REPOSITORY TREE:
+<paste output of tree command>
+
+FILE CURRENT STATE:
+<paste full file from disk>
+
+GOAL:
+Add structured logging to full media_library ingestion pipeline.
+Logging must:
+- Be deterministic
+- Not affect functional output
+- Respect governance rules
+- Be safe for large directories
+
+Proceed with analysis and modification plan.

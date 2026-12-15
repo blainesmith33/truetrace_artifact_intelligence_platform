@@ -1,0 +1,23 @@
+DuplicateObject {
+  schema_version              // "DuplicateObject/1.0"
+  duplicate_id                // hash of canonical serialization
+
+  duplicate_state             // DUPLICATE | NOT_DUPLICATE | UNKNOWN
+
+  duplicate_tier               // TIER_1 | TIER_2 | TIER_3 | NONE
+
+  involved_files[] {
+    file_hash
+    identity_id (if resolved)
+  }
+
+  supporting_evidence_ids[]   // EvidenceObject IDs
+
+  confidence {
+    score
+    basis
+  }
+
+  policy_snapshot_id
+  created_utc
+}

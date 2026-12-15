@@ -1,0 +1,20 @@
+MislabelReport {
+  schema_version
+  report_id
+
+  file_hash
+
+  claimed_identity            // from filename/folder
+  resolved_identity           // from IdentityObject
+
+  conflict_description
+  supporting_evidence_ids[]
+
+  confidence {
+    score
+    basis
+  }
+
+  policy_snapshot_id
+  created_utc
+}

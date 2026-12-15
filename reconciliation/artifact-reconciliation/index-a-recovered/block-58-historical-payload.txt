@@ -1,0 +1,6 @@
+SESSION STATUS: UNSTABLE — FROZEN
+
+This chat encountered context instability during final full-file replacement.
+Design is complete.
+Implementation state must be reconstructed in 9o from the repository.
+No further work will occur in this chat.

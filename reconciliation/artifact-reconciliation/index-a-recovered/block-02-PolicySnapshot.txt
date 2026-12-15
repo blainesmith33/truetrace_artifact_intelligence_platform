@@ -1,0 +1,52 @@
+PolicySnapshot {
+  schema_version            // fixed: "PolicySnapshot/1.0"
+
+  policy_snapshot_id        // stable hash of canonical serialization
+
+  created_utc
+
+  runtime_tolerances {
+    identity_ms
+    duplicate_ms
+  }
+
+  fingerprint_thresholds {
+    perceptual_match_min
+    perceptual_conflict_min
+  }
+
+  confidence_thresholds {
+    identity_accept
+    identity_ambiguous
+    conflict_trigger
+  }
+
+  conflict_semantics {
+    min_authority_tier       // A or B
+    min_confidence           // numeric threshold
+    requires_mutual_exclusion_group_match (true)
+  }
+
+  quality_rules {
+    pq_bins                  // High / Medium / Low thresholds
+    pq_monotonic             // true
+    ec_penalty_missing_evidence
+    ec_penalty_conflict
+  }
+
+  duplicate_rules {
+    tier3_requires_identity_resolved (true)
+    tier3_required_signal_count
+  }
+
+  halt_conditions {
+    on_authoritative_conflict (true)
+    on_policy_mismatch (true)
+    on_evidence_gap_unresolvable (true)
+  }
+
+  advisory_rules {
+    advisory_never_authoritative (true)
+    advisory_conflict_behavior (record_and_defer)
+  }
+}
